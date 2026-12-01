@@ -59,6 +59,22 @@
   .said { border-left: 5px solid var(--accent); padding: 4px 0 4px 14px; font-size: 20px; min-height: 3em; }
   .said .label { display: block; color: var(--muted); font-size: 14px; margin-bottom: 2px; }
 
+  .parked { background: var(--surface); border: 2px solid var(--accent); border-radius: 22px; overflow: hidden; }
+  .parked[hidden] { display: none; }
+  .parked img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--line); }
+  .parked .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px; }
+  .parked .kicker { color: var(--accent); font-size: 14px; font-weight: 700; }
+  .parked .paddr { font-size: 22px; font-weight: 700; }
+  .parked .pmeta { color: var(--muted); }
+  .parked .phead { margin-top: 4px; }
+  .parked .actions { display: grid; grid-template-columns: 2fr 1fr; gap: 10px; margin-top: 12px; }
+  .linkbtn {
+    display: flex; align-items: center; justify-content: center; padding: 16px; border-radius: 14px;
+    background: var(--primary); color: var(--on-primary); font-weight: 700; font-size: 19px; text-decoration: none;
+  }
+  .linkbtn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .grid .span2 { grid-column: 1 / -1; }
+  .secondary:disabled { opacity: .45; }
   .error { color: var(--warn); font-weight: 700; }
   .error:empty { display: none; }
 
@@ -150,6 +166,20 @@
     </div>
   </section>
 
+  <section class="parked" id="parked" hidden aria-live="polite">
+    <img id="pkPhoto" alt="" loading="lazy">
+    <div class="body">
+      <span class="kicker">You've stopped near</span>
+      <span class="paddr" id="pkAddr"></span>
+      <span class="pmeta" id="pkMeta"></span>
+      <span class="phead" id="pkHead"></span>
+      <div class="actions">
+        <a class="linkbtn" id="pkLink" target="_blank" rel="noopener">View listing</a>
+        <button class="secondary" id="pkClose">Dismiss</button>
+      </div>
+    </div>
+  </section>
+
   <div class="said"><span class="label">Last briefing</span><span id="said">Nothing yet.</span></div>
   <div class="error" id="error"></div>
 
@@ -162,6 +192,7 @@
     <button class="secondary" id="copyBtn">Copy track</button>
     <button class="secondary" id="repeatBtn">Say it again</button>
     <button class="secondary" id="resetBtn">Reset briefings</button>
+    <button class="secondary span2" id="pullBtn" disabled>Pull over (simulation)</button>
   </div>
 
   <section>
@@ -391,6 +422,7 @@ const S = {
   pos: null, anchor: null, heading: null, gpsHeading: false, source: "off",
   watchId: null, simTimer: null, announced: new Set(), lastSaid: "",
   recording: false, track: [], wakeLock: null,
+  history: [], parked: null, parkedAt: null, dismissedAt: null, parkedShownKey: "", parkedSpoken: new Set(), simPaused: false,
   minBeds: 0, trigger: 100, propType: "any",
 };
 const matches = l => (l.bedrooms || 0) >= S.minBeds && (S.propType === "any" || l.propertyType === S.propType);
@@ -403,9 +435,65 @@ function onPosition(p) {
   else if (distance(S.anchor, p) > 10) { if (!S.gpsHeading) S.heading = bearing(S.anchor, p); S.anchor = p; }
 
   S.pos = p;
+  updateParked(p);
   if (S.recording && S.source === "gps") S.track.push([+p.lat.toFixed(6), +p.lng.toFixed(6)]);
   evaluate();
   render();
+}
+
+/* ========================== Stopped near a listing ========================== */
+const PARK_RADIUS = 60;     // metres: how close the home has to be
+const STILL_FOR = 6000;     // ms of not moving before it counts as stopped
+const STILL_WITHIN = 15;    // metres of wobble allowed while stopped (GPS drifts)
+const MOVE_AWAY = 30;       // metres before the card hides again
+
+function isStationary(p) {
+  if (p.speed != null && p.speed > 1.5) return false;
+  if (!S.history.length || Date.now() - S.history[0].t < STILL_FOR) return false;
+  return S.history.every(h => distance(h, p) < STILL_WITHIN);
+}
+
+function updateParked(p) {
+  const now = Date.now();
+  S.history.push({ t: now, lat: p.lat, lng: p.lng });
+  S.history = S.history.filter(h => now - h.t <= STILL_FOR + 2000);
+
+  if (S.parked && distance(S.parkedAt, p) > MOVE_AWAY) { S.parked = null; S.parkedAt = null; }
+  if (S.dismissedAt) { // stay hidden after Dismiss until the car moves on
+    if (distance(S.dismissedAt, p) > MOVE_AWAY) S.dismissedAt = null; else return;
+  }
+  if (S.parked || !isStationary(p)) return;
+
+  const hit = LISTINGS.filter(matches)
+    .map(l => ({ l, d: distance(p, l) }))
+    .filter(c => c.d <= PARK_RADIUS)
+    .sort((a, b) => a.d - b.d)[0];
+  if (!hit) return;
+  S.parked = hit.l; S.parkedAt = p;
+  if (!S.parkedSpoken.has(hit.l.id)) {
+    S.parkedSpoken.add(hit.l.id);
+    speech.say(`You've stopped near ${hit.l.spokenAddress || hit.l.address}. The listing is on screen.`);
+  }
+}
+
+function renderParked() {
+  const l = S.parked, card = $("parked");
+  const key = l ? l.id : "";
+  if (key === S.parkedShownKey) return; // only touch the DOM when it changes, so the photo doesn't reload
+  S.parkedShownKey = key;
+  card.hidden = !l;
+  if (!l) return;
+  const img = $("pkPhoto");
+  img.hidden = !l.photo;
+  if (l.photo) { img.src = l.photo; img.alt = `Photo of ${l.address}`; img.onerror = () => { img.hidden = true; }; }
+  $("pkAddr").textContent = l.address + (l.suburb ? `, ${l.suburb}` : "");
+  $("pkMeta").textContent = [l.bedrooms && `${l.bedrooms} bed`, l.bathrooms && `${l.bathrooms} bath`,
+    l.landArea && `${l.landArea.toLocaleString("en-NZ")} m²`, l.priceDisplay || shortSale(l.saleMethod)].filter(Boolean).join(" · ");
+  $("pkHead").textContent = l.headline || "";
+  $("pkHead").hidden = !l.headline;
+  const link = $("pkLink");
+  link.hidden = !l.url;
+  if (l.url) link.href = l.url;
 }
 
 function candidates() {
@@ -443,6 +531,10 @@ function shortSale(s) {
 }
 
 function render() {
+  renderParked();
+  const pull = $("pullBtn");
+  pull.disabled = S.source !== "sim";
+  pull.textContent = S.simPaused ? "Drive on (simulation)" : "Pull over (simulation)";
   const live = S.source !== "off";
   $("dot").className = "dot" + (S.source === "gps" ? " live" : S.source === "sim" ? " sim" : "");
   $("srcText").textContent = { off: "Not tracking", gps: "GPS", sim: "Simulating" }[S.source];
@@ -528,7 +620,9 @@ function startSim() {
   let cur = pts[0], i = 1;
   S.source = "sim"; S.anchor = null; S.heading = bearing(pts[0], pts[1]);
   onPosition({ ...cur, heading: S.heading, speed: SIM_SPEED_MPS, accuracy: 5 });
+  S.simPaused = false;
   S.simTimer = setInterval(() => {
+    if (S.simPaused) { onPosition({ ...cur, heading: S.heading, speed: 0, accuracy: 5 }); return; }
     let remaining = SIM_SPEED_MPS; const prev = cur;
     while (remaining > 0 && i < pts.length) {
       const d = distance(cur, pts[i]);
@@ -544,7 +638,7 @@ function startSim() {
 function stopAll() {
   if (S.watchId != null) navigator.geolocation.clearWatch(S.watchId);
   clearInterval(S.simTimer);
-  S.watchId = null; S.simTimer = null; S.source = "off";
+  S.watchId = null; S.simTimer = null; S.source = "off"; S.simPaused = false; S.history = [];
   S.wakeLock?.release?.().catch(() => {}); S.wakeLock = null;
 }
 
@@ -566,7 +660,9 @@ $("copyBtn").onclick = async () => {
   catch { showError("Couldn't copy. Clipboard access needs HTTPS and a tap."); }
 };
 $("repeatBtn").onclick = () => { speech.unlock(); if (S.lastSaid) speech.say(S.lastSaid); };
-$("resetBtn").onclick = () => { S.announced.clear(); S.lastSaid = ""; render(); };
+$("resetBtn").onclick = () => { S.announced.clear(); S.parkedSpoken.clear(); S.lastSaid = ""; render(); };
+$("pullBtn").onclick = () => { S.simPaused = !S.simPaused; render(); };
+$("pkClose").onclick = () => { S.dismissedAt = S.parkedAt || S.pos; S.parked = null; render(); };
 $("minBeds").onchange = e => { S.minBeds = +e.target.value; render(); };
 $("trigger").onchange = e => { S.trigger = +e.target.value; render(); };
 $("propType").onchange = e => { S.propType = e.target.value; render(); };

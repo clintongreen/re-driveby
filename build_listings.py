@@ -13,6 +13,7 @@ import json, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 API = "https://platform.realestate.co.nz/search/v1/listings"
+MEDIA = "https://mediaserver.realestate.co.nz"
 SUBURBS = {722: "Cockle Bay", 470: "Howick"}  # suburb IDs used by the website's search
 SKIP_TYPES = {"Retirement Living", "Multiple Properties"}
 
@@ -62,6 +63,14 @@ def price_reduced(history):
     return bool(before and after and after < before)
 
 
+def first_photo(photos):
+    """URL of the listing's lead photo at a size that suits a phone card."""
+    if not photos:
+        return None
+    p = min(photos, key=lambda x: x.get("order", 99))
+    return f"{MEDIA}{p['base-url']}.crop.658x493.jpg?options=compress" if p.get("base-url") else None
+
+
 def convert(item):
     a = item["attributes"]
     ad = a.get("address") or {}
@@ -88,6 +97,8 @@ def convert(item):
         "priceReduced": price_reduced(a.get("price-history")),
         "openHomes": [{"start": o["start"], "end": o["end"]} for o in a.get("open-homes") or []],
         "headline": a.get("header"),
+        "priceDisplay": a.get("price-display"),
+        "photo": first_photo(a.get("photos")),
         "url": a.get("website-full-url"),
     }
     return {k: v for k, v in out.items() if v not in (None, [], "")}
