@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0203A3">
+<title>Drive-by | realestate.co.nz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* realestate.co.nz brand: navy #020FA6 / #0203A3 and sky blue #0098FF, taken from the public logo */
+    --bg: #F3F6FB; --surface: #FFFFFF; --line: #D5DCEB; --ink: #10154A;
+    --muted: #59608A; --accent: #0098FF; --on-accent: #FFFFFF; --primary: #0203A3; --on-primary: #FFFFFF;
+    --brand-word: #020FA6; --ok: #1F8A4C; --warn: #B3261E;
+    color-scheme: light;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0D1245; --surface: #161C5A; --line: #2A3178; --ink: #F2F4FF;
+      --muted: #A7AEDD; --accent: #0098FF; --on-accent: #0D1245; --primary: #0098FF; --on-primary: #0D1245;
+      --brand-word: #FFFFFF; --ok: #6FCF97; --warn: #FF8A80;
+      color-scheme: dark;
+    }
+  }
+  *, *::before, *::after { box-sizing: inherit; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px; line-height: 1.4;
+  }
+  main { max-width: 560px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 18px; }
+
+  .brand { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--brand-word); }
+  .logo { height: 28px; width: auto; display: block; }
+  .brand .product { font-size: 15px; font-weight: 700; color: var(--accent); }
+  .status { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 15px; }
+  .status b { color: var(--ink); }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--muted); margin-right: 8px; vertical-align: 1px; }
+  .dot.live { background: var(--ok); }
+  .dot.sim { background: var(--accent); }
+
+  .hero {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+    padding: 20px; display: grid; grid-template-columns: 104px 1fr; gap: 18px; align-items: center;
+  }
+  .arrow { width: 104px; height: 104px; transition: transform .5s ease; }
+  .arrow path { fill: var(--accent); }
+  .arrow circle { fill: none; stroke: var(--line); stroke-width: 3; }
+  .dist { font-size: 58px; font-weight: 700; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .addr { font-size: 21px; font-weight: 700; margin-top: 8px; }
+  .meta { color: var(--muted); margin-top: 2px; }
+
+  .said { border-left: 5px solid var(--accent); padding: 4px 0 4px 14px; font-size: 20px; min-height: 3em; }
+  .said .label { display: block; color: var(--muted); font-size: 14px; margin-bottom: 2px; }
+
+  .error { color: var(--warn); font-weight: 700; }
+  .error:empty { display: none; }
+
+  button { font: inherit; cursor: pointer; }
+  button:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .primary {
+    width: 100%; padding: 22px; border: 0; border-radius: 18px;
+    background: var(--primary); color: var(--on-primary); font-size: 23px; font-weight: 700;
+  }
+  .primary.stop { background: var(--surface); color: var(--ink); border: 2px solid var(--line); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .secondary {
+    padding: 14px 10px; border: 1px solid var(--line); background: var(--surface);
+    color: var(--ink); border-radius: 12px; font-size: 16px;
+  }
+  .secondary[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+
+  h2 { font-size: 17px; margin: 0 0 6px; }
+  ul.nearby { list-style: none; margin: 0; padding: 0; }
+  ul.nearby li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  ul.nearby li:last-child { border-bottom: 0; }
+  ul.nearby .d { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+  ul.nearby .spoken { color: var(--muted); }
+  .empty { color: var(--muted); }
+
+  .settings { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  @media (max-width: 420px) { .settings { grid-template-columns: 1fr 1fr; } .settings label:first-child { grid-column: 1 / -1; } }
+  .settings label { display: flex; flex-direction: column; gap: 4px; color: var(--muted); font-size: 14px; }
+  select { font: inherit; font-size: 16px; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+  .voice { color: var(--muted); font-size: 14px; }
+  .voicebox { display: flex; flex-direction: column; gap: 10px; }
+  .voicebox h2 { margin: 0; }
+  .voicerow { display: grid; grid-template-columns: 2fr 1fr; gap: 10px; }
+  .voicerow label { display: flex; flex-direction: column; gap: 4px; color: var(--muted); font-size: 14px; min-width: 0; }
+  .voicerow select { width: 100%; }
+  .wide { width: 100%; }
+
+  @media (prefers-reduced-motion: reduce) { .arrow { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="brand">
+    <svg class="logo" role="img" aria-label="realestate.co.nz" viewBox="0 0 207 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2252_63052)">
+<path d="M162.473 22.4598C161.524 22.4598 160.746 21.6927 160.746 20.7564C160.746 19.8202 161.524 19.053 162.473 19.053C163.442 19.053 164.2 19.8202 164.2 20.7564C164.2 21.6927 163.442 22.4598 162.473 22.4598Z" fill="#0098FF"/>
+<path d="M169.749 22.51C167.193 22.51 165.174 20.6374 165.174 18.0666C165.174 15.4958 167.193 13.6233 169.749 13.6233C171.546 13.6233 173.098 14.6097 173.841 16.0751L171.787 17.1648C171.441 16.382 170.698 15.8027 169.749 15.8027C168.504 15.8027 167.555 16.7577 167.555 18.0666C167.555 19.3786 168.504 20.3306 169.749 20.3306C170.698 20.3306 171.441 19.7513 171.787 18.9684L173.841 20.0581C173.098 21.5236 171.546 22.51 169.749 22.51Z" fill="#0098FF"/>
+<path d="M179.325 22.51C176.823 22.51 174.785 20.5529 174.785 18.0666C174.785 15.5804 176.823 13.6233 179.325 13.6233C181.83 13.6233 183.865 15.5804 183.865 18.0666C183.865 20.5529 181.827 22.51 179.325 22.51ZM179.325 20.3306C180.57 20.3306 181.465 19.3755 181.465 18.0666C181.465 16.7546 180.567 15.8027 179.325 15.8027C178.084 15.8027 177.166 16.7577 177.166 18.0666C177.166 19.3755 178.081 20.3306 179.325 20.3306Z" fill="#0098FF"/>
+<path d="M186.446 22.4598C185.497 22.4598 184.719 21.6927 184.719 20.7564C184.719 19.8202 185.497 19.053 186.446 19.053C187.414 19.053 188.173 19.8202 188.173 20.7564C188.173 21.6927 187.414 22.4598 186.446 22.4598Z" fill="#0098FF"/>
+<path d="M189.875 13.808H192.24V14.7787C192.688 14.0961 193.586 13.6201 194.71 13.6201C196.799 13.6201 198.044 15.12 198.044 17.3307V22.3189H195.679V17.7221C195.679 16.4947 195.142 15.7463 194.158 15.7463C193.069 15.7463 192.24 16.5291 192.24 18.1637V22.3189H189.875V13.808Z" fill="#0098FF"/>
+<path d="M199.717 20.4997L203.758 15.9186H199.771V13.8081H206.816V15.6462L202.793 20.2085H206.955V22.319H199.72V20.4997H199.717Z" fill="#0098FF"/>
+<path d="M39.5586 22.2625V9.63707H42.8509V12.1703C42.8509 12.1703 42.9652 11.7977 43.1874 11.4063C43.416 11.0023 43.7557 10.5765 43.9367 10.4074C44.5463 9.83748 45.3844 9.48364 46.248 9.48364C46.4448 9.48364 46.7083 9.48991 47.0036 9.54314C47.0639 9.55253 47.1211 9.56193 47.1814 9.57758C47.2417 9.59011 47.2989 9.60263 47.3528 9.61829L47.4132 9.63394C47.5783 9.68091 47.7338 9.74041 47.8767 9.80304C48.1116 9.91263 48.4132 10.0661 48.7307 10.3134L47.3782 12.903C47.3782 12.903 47.2862 12.8749 47.2671 12.8717C47.0131 12.7934 46.7591 12.7371 46.502 12.7026C46.2829 12.6682 46.0575 12.6525 45.8289 12.6525C44.2129 12.6525 43.0858 13.7892 42.8858 15.6241C42.8636 15.8277 42.8509 16.0343 42.8509 16.2379V22.2657H39.5586V22.2625Z" fill="currentColor"/>
+<path d="M55.4875 22.5445C51.4872 22.5445 48.6934 19.8328 48.6934 15.9468C48.6934 12.1861 51.592 9.34912 55.4336 9.34912C58.5671 9.34912 61.7293 11.2686 61.7293 15.5585C61.7293 15.8435 61.7293 16.1629 61.6912 16.6263H51.8619L51.8809 16.7891C52.0841 18.4738 53.5445 19.6073 55.5129 19.6073C56.948 19.6073 58.2115 19.0249 58.9291 18.0416L61.361 19.8296C60.0974 21.5581 57.9671 22.5445 55.4875 22.5445ZM55.332 11.9794C54.0366 11.9794 52.3921 12.5994 52.0174 14.3436L51.9793 14.5221H58.4751L58.4401 14.3467C58.1417 12.9063 56.9226 11.9794 55.332 11.9794Z" fill="currentColor"/>
+<path d="M69.3193 22.5445C66.0079 22.5445 63.3125 19.5854 63.3125 15.9468C63.3125 12.3082 66.0079 9.34912 69.3193 9.34912C71.0369 9.34912 72.3894 10.1852 72.9704 11.0181L73.2434 11.4064V9.63407H76.5357V22.2595H73.2434V20.4872L72.9704 20.8755C72.3894 21.7084 71.0369 22.5445 69.3193 22.5445ZM70.0781 12.2894C68.0779 12.2894 66.627 13.83 66.627 15.9499C66.627 18.0698 68.0779 19.6104 70.0781 19.6104C72.0783 19.6104 73.5292 18.0698 73.5292 15.9499C73.5292 13.83 72.0783 12.2894 70.0781 12.2894Z" fill="currentColor"/>
+<path d="M82.6126 3.45605H79.3203V22.2596H82.6126V3.45605Z" fill="currentColor"/>
+<path d="M91.6672 22.5445C87.6669 22.5445 84.873 19.8328 84.873 15.9468C84.873 12.1861 87.7717 9.34912 91.6132 9.34912C94.7468 9.34912 97.909 11.2686 97.909 15.5585C97.909 15.8435 97.909 16.1629 97.8709 16.6263H88.0415L88.0606 16.7891C88.2638 18.4738 89.7242 19.6073 91.6926 19.6073C93.1277 19.6073 94.3912 19.0249 95.1088 18.0416L97.5407 19.8296C96.2739 21.5581 94.1436 22.5445 91.6672 22.5445ZM91.5085 11.9794C90.2131 11.9794 88.5686 12.5994 88.1939 14.3436L88.1558 14.5221H94.6516L94.6167 14.3467C94.3182 12.9063 93.0991 11.9794 91.5085 11.9794Z" fill="currentColor"/>
+<path d="M104.607 22.5445C102.306 22.5445 100.467 21.7272 99.4102 20.2367L101.642 18.3642C102.258 19.2598 103.353 19.789 104.611 19.789C105.576 19.789 106.201 19.3662 106.201 18.7118C106.201 18.0448 105.747 17.7098 104.338 17.3309L103.363 17.096C101.086 16.5105 99.8102 15.0575 99.861 13.1099C99.9086 10.896 101.874 9.35229 104.636 9.35229C106.503 9.35229 107.998 10.0412 108.966 11.3501L106.833 13.0566C106.22 12.3521 105.446 11.9795 104.585 11.9795C103.861 11.9795 103.128 12.3302 103.128 13.0034C103.128 13.6109 103.572 14.0117 104.522 14.2559L105.747 14.616C108.303 15.2893 109.439 16.4792 109.439 18.4801C109.436 20.8348 107.404 22.5445 104.607 22.5445Z" fill="currentColor"/>
+<path d="M117.53 22.4161C115.184 22.4161 112.676 21.2262 112.676 17.8851V12.4429H110.625V9.63721H112.676V6.0957H115.968V9.63721H119.661V12.4429H115.968V17.1899C115.968 18.8308 116.679 19.5322 118.343 19.5322C118.838 19.5322 119.273 19.4758 119.661 19.3568V22.1687C119.08 22.3378 118.4 22.4161 117.53 22.4161Z" fill="currentColor"/>
+<path d="M127.032 22.5445C123.721 22.5445 121.025 19.5854 121.025 15.9468C121.025 12.3082 123.721 9.34912 127.032 9.34912C128.75 9.34912 130.102 10.1852 130.683 11.0181L130.956 11.4064V9.63407H134.249V22.2595H130.956V20.4872L130.683 20.8755C130.105 21.7084 128.75 22.5445 127.032 22.5445ZM127.794 12.2894C125.794 12.2894 124.343 13.83 124.343 15.9499C124.343 18.0698 125.794 19.6104 127.794 19.6104C129.794 19.6104 131.245 18.0698 131.245 15.9499C131.245 13.83 129.791 12.2894 127.794 12.2894Z" fill="currentColor"/>
+<path d="M143.177 22.4161C140.831 22.4161 138.322 21.2262 138.322 17.8851V12.4429H136.271V9.63721H138.322V6.0957H141.615V9.63721H145.307V12.4429H141.615V17.1899C141.615 18.8308 142.326 19.5322 143.99 19.5322C144.485 19.5322 144.92 19.4758 145.307 19.3568V22.1687C144.729 22.3378 144.047 22.4161 143.177 22.4161Z" fill="currentColor"/>
+<path d="M153.517 22.5445C149.517 22.5445 146.723 19.8328 146.723 15.9468C146.723 12.1861 149.621 9.34912 153.463 9.34912C156.596 9.34912 159.759 11.2686 159.759 15.5585C159.759 15.8435 159.759 16.1629 159.72 16.6263H149.891L149.91 16.7891C150.113 18.4738 151.574 19.6073 153.542 19.6073C154.977 19.6073 156.241 19.0249 156.958 18.0416L159.39 19.8296C158.124 21.5581 155.993 22.5445 153.517 22.5445ZM153.358 11.9794C152.063 11.9794 150.418 12.5994 150.044 14.3436L150.005 14.5221H156.501L156.466 14.3467C156.168 12.9063 154.949 11.9794 153.358 11.9794Z" fill="currentColor"/>
+<path d="M24.6463 16.595C24.6876 16.2568 24.713 15.9155 24.713 15.5742C24.713 10.5797 20.8936 6.81274 15.8266 6.81274C10.7627 6.81274 6.94336 10.5797 6.94336 15.5742C6.94336 15.9155 6.96558 16.2568 7.00686 16.595H24.6463ZM15.8266 9.90022C18.5601 9.90022 20.6777 11.5066 21.3508 13.8989H10.2992C10.9754 11.5097 13.093 9.90022 15.8266 9.90022Z" fill="currentColor"/>
+<path d="M21.707 18.8933C20.6212 20.8504 18.5607 22.0653 16.2938 22.0653C13.9635 22.0653 11.9316 20.7815 10.8839 18.8933H7.48047C8.71866 22.5256 12.1983 25.1528 16.2938 25.1528C19.5576 25.1528 22.5419 23.4869 24.2278 20.7658L21.707 18.8933Z" fill="currentColor"/>
+<path d="M12.2044 0.355957V3.44343H28.5072V22.4755C28.5072 25.8041 25.761 28.5127 22.3861 28.5127H3.08938V18.8902H-0.0410156V31.6002H22.3893C27.4913 31.6002 31.6408 27.5076 31.6408 22.4755V0.355957H12.2044Z" fill="#0098FF"/>
+<path d="M9.36166 0.355915C8.92671 0.355915 8.50128 0.387228 8.0822 0.443592C5.79631 0.806824 3.74853 2.11258 2.98339 3.97571C2.97387 3.99763 2.96434 4.01955 2.95799 4.04147V0.741065H-0.0390625V16.5918H3.09134V9.6246C3.09134 6.2146 5.90425 3.44026 9.36166 3.44026H9.88233V0.352783H9.36166V0.355915Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_2252_63052">
+<rect width="207" height="31" fill="white" transform="translate(0 0.5)"/>
+</clipPath>
+</defs>
+</svg>
+    <span class="product">Drive-by</span>
+  </header>
+  <div class="status">
+    <span><span class="dot" id="dot"></span><b id="srcText">Not tracking</b> <span id="acc"></span></span>
+    <span id="speed"></span>
+  </div>
+
+  <section class="hero" aria-live="polite">
+    <svg class="arrow" id="arrow" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="46"/>
+      <path d="M50 12 L74 76 L50 63 L26 76 Z"/>
+    </svg>
+    <div>
+      <div class="dist" id="dist">–</div>
+      <div class="addr" id="addr">Tap Start to begin</div>
+      <div class="meta" id="meta">Homes that match will be read out as you approach.</div>
+    </div>
+  </section>
+
+  <div class="said"><span class="label">Last briefing</span><span id="said">Nothing yet.</span></div>
+  <div class="error" id="error"></div>
+
+  <button class="primary" id="startBtn">Start</button>
+
+  <div class="grid">
+    <button class="secondary" id="simBtn">Simulate drive</button>
+    <button class="secondary" id="dropBtn">Drop test home here</button>
+    <button class="secondary" id="recBtn" aria-pressed="false">Record track</button>
+    <button class="secondary" id="copyBtn">Copy track</button>
+    <button class="secondary" id="repeatBtn">Say it again</button>
+    <button class="secondary" id="resetBtn">Reset briefings</button>
+  </div>
+
+  <section>
+    <h2>Nearby matches</h2>
+    <ul class="nearby" id="nearby"><li class="empty">No position yet.</li></ul>
+  </section>
+
+  <section class="settings">
+    <label>Property type
+      <select id="propType">
+        <option value="any">Any</option><option value="house">Houses</option>
+        <option value="townhouse">Townhouses</option><option value="apartment">Apartments</option>
+      </select>
+    </label>
+    <label>Bedrooms
+      <select id="minBeds">
+        <option value="0">Any</option><option value="2">2+</option>
+        <option value="3">3+</option><option value="4">4+</option>
+      </select>
+    </label>
+    <label>Read out within
+      <select id="trigger">
+        <option value="100" selected>100 m</option><option value="150">150 m</option>
+        <option value="200">200 m</option><option value="300">300 m</option>
+      </select>
+    </label>
+  </section>
+  <div class="voice" id="dataInfo">Loading listings…</div>
+  <section class="voicebox">
+    <div class="voicerow">
+      <label>Voice
+        <select id="voiceSel" aria-describedby="voiceCount"><option>Loading voices…</option></select>
+      </label>
+      <label>Speed
+        <select id="rateSel">
+          <option value="0.85">Slower</option><option value="1">Normal</option>
+          <option value="1.1">Faster</option><option value="1.2">Fastest</option>
+        </select>
+      </label>
+    </div>
+    <button class="secondary wide" id="previewBtn">Preview voice</button>
+    <div class="voice" id="voiceCount"></div>
+    <div class="voice">More voices: Android Settings, then General management, then Text-to-speech. Choose Speech Services by Google and install English (Australia), then reload this page.</div>
+  </section>
+</main>
+
+<script>
+/* ==========================================================================
+   DEMO DATA — replace with the real listings on your demo street.
+   Dates are ISO strings in real data; the samples are generated relative to
+   today so the briefings always make sense when you test.
+   saleMethod.type: auction | tender | deadline (with date)
+                    asking | enquiriesOver (with price) | negotiation
+   ========================================================================== */
+function inDays(days, h = 18, m = 0) {
+  const d = new Date(); d.setDate(d.getDate() + days); d.setHours(h, m, 0, 0); return d.toISOString();
+}
+function minutesFromNow(mins) { return new Date(Date.now() + mins * 60000).toISOString(); }
+
+// Listings come from listings.json (built by build_listings.py), loaded at startup.
+let LISTINGS = [];
+let LISTINGS_META = null;
+
+// Demo route, built from OpenStreetMap street geometry: north up Alexander Street, right onto
+// Churchill Road, left into Montgomery Crescent and round it, right onto Churchill Road,
+// left onto John Gill Road, right onto Advene Road, right onto Judkins Crescent.
+// Replace with a recorded track after your first test lap.
+const DEMO_ROUTE = [[-36.901663, 174.942951], [-36.900372, 174.944008], [-36.900208, 174.944078], [-36.899658, 174.944097], [-36.899639, 174.945334], [-36.899664, 174.945447], [-36.899558, 174.945515], [-36.899429, 174.945577], [-36.898956, 174.945697], [-36.898869, 174.945722], [-36.898795, 174.945786], [-36.898724, 174.945932], [-36.898716, 174.946053], [-36.898747, 174.946187], [-36.898798, 174.946266], [-36.898859, 174.94634], [-36.899084, 174.946426], [-36.899175, 174.946467], [-36.899253, 174.946515], [-36.899346, 174.946608], [-36.899421, 174.946772], [-36.899467, 174.94697], [-36.899518, 174.947192], [-36.899577, 174.947291], [-36.899673, 174.947361], [-36.90045, 174.947562], [-36.90055, 174.947639], [-36.901431, 174.947287], [-36.901509, 174.947237], [-36.90158, 174.94717], [-36.901673, 174.947259], [-36.901696, 174.947279], [-36.901789, 174.947359], [-36.901868, 174.947386], [-36.902009, 174.947424], [-36.903219, 174.947359], [-36.903215, 174.947231], [-36.90321, 174.947043], [-36.903219, 174.946872], [-36.903252, 174.94673], [-36.90339, 174.946374], [-36.90341, 174.946283], [-36.903329, 174.946257], [-36.902874, 174.946111], [-36.902749, 174.946037], [-36.90265, 174.94595], [-36.902548, 174.945829], [-36.902473, 174.945696], [-36.902417, 174.945563], [-36.902193, 174.944786], [-36.902167, 174.944521], [-36.902187, 174.944282], [-36.902222, 174.944135], [-36.902316, 174.943928], [-36.902423, 174.94377], [-36.902548, 174.943654], [-36.902702, 174.943544], [-36.902847, 174.943499], [-36.903551, 174.943486]];
+const SIM_SPEED_MPS = 20 / 3.6; // 20 km/h, filming speed
+
+/* ========================== Geo helpers ========================== */
+const toRad = d => d * Math.PI / 180, toDeg = r => r * 180 / Math.PI;
+function distance(a, b) {
+  const R = 6371000, dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function bearing(a, b) {
+  const p1 = toRad(a.lat), p2 = toRad(b.lat), dl = toRad(b.lng - a.lng);
+  const y = Math.sin(dl) * Math.cos(p2), x = Math.cos(p1) * Math.sin(p2) - Math.sin(p1) * Math.cos(p2) * Math.cos(dl);
+  return (toDeg(Math.atan2(y, x)) + 360) % 360;
+}
+const relative = (target, heading) => ((target - heading + 540) % 360) - 180; // -180..180, negative = left
+// Side of the road from lateral offset, so a house 150 m ahead still reads as "left" or "right".
+function sideOf(rel, d = 100) {
+  if (rel == null) return null;
+  const offset = d * Math.sin(toRad(rel)); // metres to the side, negative = left
+  if (offset < -8) return "left"; if (offset > 8) return "right"; return "ahead";
+}
+
+/* ========================== Speech formatting ========================== */
+function spokenPrice(n) {
+  if (n >= 1e6) { const m = Math.round(n / 1e4) / 100; return `${m} million dollars`; }
+  return `${Math.round(n / 1000)} thousand dollars`;
+}
+function spokenTime(iso) {
+  const d = new Date(iso); let h = d.getHours(); const m = d.getMinutes();
+  const ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12;
+  return m ? `${h}:${String(m).padStart(2, "0")} ${ap}` : `${h} ${ap}`;
+}
+function dayPhrase(iso) {
+  if (!iso || isNaN(new Date(iso))) return null;
+  const d = new Date(iso), now = new Date();
+  const a = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const b = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const diff = Math.round((b - a) / 864e5);
+  const wd = d.toLocaleDateString("en-NZ", { weekday: "long" });
+  if (diff < 0) return null;
+  if (diff === 0) return "today";
+  if (diff === 1) return "tomorrow";
+  if (diff < 7) return `on ${wd}`;
+  if (diff < 14) return `next ${wd}`;
+  return `on ${d.getDate()} ${d.toLocaleDateString("en-NZ", { month: "long" })}`;
+}
+function whenPhrase(iso) {
+  const day = dayPhrase(iso); if (!day) return null;
+  const d = new Date(iso); const hasTime = d.getHours() || d.getMinutes();
+  return hasTime ? `${day} at ${spokenTime(iso)}` : day;
+}
+function saleSentence(s) {
+  if (!s) return null;
+  switch (s.type) {
+    case "auction":  { const w = whenPhrase(s.date); return w ? `Going to auction ${w}.` : "For sale by auction."; }
+    case "tender":   { const w = whenPhrase(s.date); return w ? `Tenders close ${w}.` : "For sale by tender."; }
+    case "deadline": { const w = whenPhrase(s.date); return w ? `Deadline sale, closing ${w}.` : "Deadline sale."; }
+    case "asking":        return `Asking price ${spokenPrice(s.price)}.`;
+    case "enquiriesOver": return `Enquiries over ${spokenPrice(s.price)}.`;
+    case "negotiation":   return "Price by negotiation.";
+    case "poa":           return "Price on application.";
+    case "display":       return s.text ? `${s.text}.` : null;
+    default: return null;
+  }
+}
+function extraSentence(l) {
+  const now = Date.now();
+  for (const oh of l.openHomes || (l.openHome ? [l.openHome] : [])) {
+    const st = new Date(oh.start).getTime(), en = new Date(oh.end).getTime();
+    if (now >= st && now <= en) return `Open home on now, until ${spokenTime(oh.end)}.`;
+    if (st > now && st - now <= 60 * 60000) return `Open home starts at ${spokenTime(oh.start)}.`;
+  }
+  if (l.priceReduced) return "The price was recently reduced.";
+  if (l.listedDate) {
+    const age = (now - new Date(l.listedDate).getTime()) / 864e5;
+    if (age >= 0 && age < 1) return "Listed today.";
+    if (age >= 0 && age < 7) return "Just listed this week.";
+  }
+  if (l.highlight) return l.highlight.charAt(0).toUpperCase() + l.highlight.slice(1) + ".";
+  return null;
+}
+function briefing(l, rel, d) {
+  const opener = { left: "Coming up on your left", right: "Coming up on your right", ahead: "Just ahead" }[sideOf(rel, d)] || "Nearby";
+  let headline;
+  if (l.propertyType === "section" || !l.bedrooms) {
+    headline = l.landArea ? `${l.landArea.toLocaleString("en-NZ")} square metre ${l.propertyType || "property"}` : `${l.propertyType || "property"} for sale`;
+    headline = headline.charAt(0).toUpperCase() + headline.slice(1);
+  } else {
+    headline = `${l.bedrooms}-bedroom`;
+    if (l.bathrooms) headline += `, ${l.bathrooms}-bathroom`;
+    headline += ` ${l.propertyType || "home"}`;
+    if (l.landArea) headline += ` on ${l.landArea.toLocaleString("en-NZ")} square metres`;
+  }
+  return [`${opener}, ${l.spokenAddress || l.address}.`, headline + ".", saleSentence(l.saleMethod), extraSentence(l)]
+    .filter(Boolean).join(" ");
+}
+
+/* ========================== Speech queue ========================== */
+const store = { // the chosen voice and speed are remembered on this phone
+  get(k) { try { return localStorage.getItem("driveby." + k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem("driveby." + k, v); } catch { /* not critical */ } },
+};
+const speech = {
+  voice: null, voices: [], rate: +(store.get("rate") || 1), queue: [], busy: false, timer: null, seq: 0,
+  loadVoices() {
+    const all = speechSynthesis.getVoices();
+    if (!all.length) return;
+    const english = all.filter(v => v.lang.toLowerCase().startsWith("en"));
+    const rank = v => { const i = ["en-NZ", "en-AU", "en-GB", "en-IE", "en-ZA"].indexOf(v.lang.replace("_", "-")); return i < 0 ? 9 : i; };
+    this.voices = (english.length ? english : all).slice().sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
+    const saved = store.get("voice");
+    this.voice = this.voices.find(v => v.voiceURI === saved) || this.voices[0] || null;
+    const sel = $("voiceSel");
+    sel.innerHTML = this.voices.map((v, i) =>
+      `<option value="${i}">${esc(v.name)} (${esc(v.lang)})${v.localService ? "" : " (online)"}</option>`).join("");
+    sel.value = String(this.voices.indexOf(this.voice));
+    $("voiceCount").textContent = `${this.voices.length} English voice${this.voices.length === 1 ? "" : "s"} on this device`;
+  },
+  setVoice(i) { this.voice = this.voices[i] || null; if (this.voice) store.set("voice", this.voice.voiceURI); },
+  setRate(r) { this.rate = r; store.set("rate", r); },
+  say(text) { this.queue.push(text); this.pump(); },
+  pump() {
+    if (this.busy || !this.queue.length) return;
+    const u = new SpeechSynthesisUtterance(this.queue.shift());
+    if (this.voice) { u.voice = this.voice; u.lang = this.voice.lang; } else { u.lang = "en-NZ"; }
+    u.rate = this.rate;
+    const id = ++this.seq;
+    const done = () => {
+      if (id !== this.seq) return; // a cancelled utterance finishing late
+      clearTimeout(this.timer); this.busy = false; this.pump();
+      if (!this.busy && S.pos) { evaluate(); render(); }
+    };
+    u.onend = done; u.onerror = done;
+    this.timer = setTimeout(done, 20000); // Android sometimes drops onend
+    this.busy = true;
+    speechSynthesis.speak(u);
+  },
+  interrupt(text) { // stop whatever is playing and say this now
+    this.unlocked = true; this.seq++; clearTimeout(this.timer);
+    this.queue = []; this.busy = false; speechSynthesis.cancel();
+    this.say(text);
+  },
+  unlock() { // must run inside a tap on Android Chrome
+    if (this.unlocked) return; this.unlocked = true;
+    speechSynthesis.cancel(); this.say("Ready.");
+  },
+};
+
+function previewText() {
+  // Prefer a real nearby home so the preview sounds like the demo.
+  const sample = (S.pos && candidates()[0]?.l) || LISTINGS.find(l => l.saleMethod?.type === "auction") || LISTINGS[0];
+  return sample ? briefing(sample, 60, 80)
+    : "Coming up on your left, 12 Example Road. 3-bedroom house on 650 square metres. Going to auction on Saturday.";
+}
+
+/* ========================== App state ========================== */
+const $ = id => document.getElementById(id);
+const S = {
+  pos: null, anchor: null, heading: null, gpsHeading: false, source: "off",
+  watchId: null, simTimer: null, announced: new Set(), lastSaid: "",
+  recording: false, track: [], wakeLock: null,
+  minBeds: 0, trigger: 100, propType: "any",
+};
+const matches = l => (l.bedrooms || 0) >= S.minBeds && (S.propType === "any" || l.propertyType === S.propType);
+
+function onPosition(p) {
+  // Heading: trust the GPS heading when moving, otherwise derive it from movement.
+  if (p.heading != null && !isNaN(p.heading) && (p.speed ?? 0) > 2) { S.heading = p.heading; S.gpsHeading = true; }
+  else S.gpsHeading = false;
+  if (!S.anchor) S.anchor = p;
+  else if (distance(S.anchor, p) > 10) { if (!S.gpsHeading) S.heading = bearing(S.anchor, p); S.anchor = p; }
+
+  S.pos = p;
+  if (S.recording && S.source === "gps") S.track.push([+p.lat.toFixed(6), +p.lng.toFixed(6)]);
+  evaluate();
+  render();
+}
+
+function candidates() {
+  if (!S.pos) return [];
+  return LISTINGS.filter(matches).map(l => {
+    const d = distance(S.pos, l);
+    const rel = S.heading == null ? null : relative(bearing(S.pos, l), S.heading);
+    return { l, d, rel };
+  }).sort((a, b) => a.d - b.d);
+}
+
+function evaluate() {
+  // In busy streets, only pick the next home once the current briefing has finished,
+  // so the queue never builds up and every briefing is about a house you can still see.
+  if (speech.busy || speech.queue.length) return;
+  for (const c of candidates()) {
+    if (S.announced.has(c.l.id) || c.d > S.trigger) continue;
+    if (c.rel != null && Math.abs(c.rel) > 110) continue; // already behind you
+    S.announced.add(c.l.id);
+    S.lastSaid = briefing(c.l, c.rel, c.d);
+    speech.say(S.lastSaid);
+    break; // one new briefing per position update
+  }
+}
+
+/* ========================== Rendering ========================== */
+const fmtDist = d => d < 1000 ? `${Math.round(d / 10) * 10} m` : `${(d / 1000).toFixed(1)} km`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const shortPrice = p => p >= 1e6 ? `$${(Math.round(p / 1e4) / 100)}m` : `$${Math.round(p / 1000)}k`;
+function shortSale(s) {
+  return { auction: "Auction", tender: "Tender", deadline: "Deadline sale", negotiation: "By negotiation",
+           asking: s?.price ? shortPrice(s.price) : "Asking price",
+           enquiriesOver: s?.price ? `EO ${shortPrice(s.price)}` : "Enquiries over",
+           poa: "POA", display: s?.text || "" }[s?.type] || "";
+}
+
+function render() {
+  const live = S.source !== "off";
+  $("dot").className = "dot" + (S.source === "gps" ? " live" : S.source === "sim" ? " sim" : "");
+  $("srcText").textContent = { off: "Not tracking", gps: "GPS", sim: "Simulating" }[S.source];
+  $("acc").textContent = S.pos?.accuracy != null && S.source === "gps" ? `±${Math.round(S.pos.accuracy)} m` : "";
+  $("speed").textContent = live && S.pos?.speed != null ? `${Math.round(S.pos.speed * 3.6)} km/h` : "";
+
+  const start = $("startBtn");
+  start.textContent = S.source === "gps" ? "Stop" : "Start";
+  start.classList.toggle("stop", S.source === "gps");
+  $("simBtn").textContent = S.source === "sim" ? "Stop simulation" : "Simulate drive";
+  $("recBtn").setAttribute("aria-pressed", String(S.recording));
+  $("recBtn").textContent = S.recording ? `Recording (${S.track.length})` : "Record track";
+  $("said").textContent = S.lastSaid || "Nothing yet.";
+
+  const list = candidates();
+  const next = list.find(c => !S.announced.has(c.l.id) && (c.rel == null || Math.abs(c.rel) <= 100)) || list[0];
+  if (next) {
+    $("dist").textContent = fmtDist(next.d);
+    $("addr").textContent = next.l.address;
+    $("meta").textContent = [`${next.l.bedrooms} bed`, next.l.bathrooms && `${next.l.bathrooms} bath`, shortSale(next.l.saleMethod)]
+      .filter(Boolean).join(", ");
+    const rot = next.rel != null ? next.rel : bearing(S.pos, next.l);
+    $("arrow").style.transform = `rotate(${rot}deg)`;
+  } else if (S.pos) {
+    $("dist").textContent = "–";
+    $("addr").textContent = "No matching homes";
+    $("meta").textContent = "Try fewer bedrooms in the settings below.";
+  }
+
+  $("nearby").innerHTML = list.length
+    ? list.slice(0, 6).map(c => {
+        const side = sideOf(c.rel, c.d);
+        const spoken = S.announced.has(c.l.id);
+        return `<li class="${spoken ? "spoken" : ""}"><span>${esc(c.l.address)}${side ? `, ${side}` : ""}${spoken ? " (read out)" : ""}</span><span class="d">${fmtDist(c.d)}</span></li>`;
+      }).join("")
+    : `<li class="empty">${S.pos ? "No matching homes." : "No position yet."}</li>`;
+}
+
+/* ========================== Tracking ========================== */
+function showError(msg) { $("error").textContent = msg || ""; }
+
+async function keepAwake() {
+  try { if ("wakeLock" in navigator) S.wakeLock = await navigator.wakeLock.request("screen"); } catch (e) { /* not critical */ }
+}
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && S.source !== "off") keepAwake();
+});
+
+const LOCATION_BLOCKED = "Location is blocked for this page. Tap the icon left of the web address, then Permissions, and turn Location on. If it's already on, check Android Settings, then Apps, then Chrome, then Permissions, then Location, and make sure phone location is switched on. Then tap Start again.";
+
+// Clear the blocked message as soon as location is allowed in Chrome's site settings.
+navigator.permissions?.query({ name: "geolocation" }).then(p => {
+  p.onchange = () => { if (p.state !== "denied" && $("error").textContent === LOCATION_BLOCKED) showError(""); };
+}).catch(() => {});
+
+async function startGps() {
+  if (!window.isSecureContext) { showError("Location needs HTTPS. Open this page from an https:// address."); return; }
+  if (!("geolocation" in navigator)) { showError("This browser doesn't support location."); return; }
+  // Chrome won't ask again once location is denied, so say how to fix it instead of failing silently.
+  try {
+    const p = await navigator.permissions?.query({ name: "geolocation" });
+    if (p?.state === "denied") { stopAll(); showError(LOCATION_BLOCKED); render(); return; }
+  } catch { /* Permissions API not available: fall through and let the browser ask */ }
+  stopAll();
+  showError("");
+  S.source = "gps"; S.anchor = null;
+  S.watchId = navigator.geolocation.watchPosition(
+    pos => onPosition({ lat: pos.coords.latitude, lng: pos.coords.longitude, heading: pos.coords.heading,
+                        speed: pos.coords.speed, accuracy: pos.coords.accuracy }),
+    err => {
+      if (err.code === 1) { stopAll(); showError(LOCATION_BLOCKED); render(); }
+      else if (err.code === 2) showError("No GPS fix yet. Move somewhere with a clear view of the sky.");
+    },
+    { enableHighAccuracy: true, maximumAge: 1000, timeout: 20000 }
+  );
+  keepAwake();
+  render();
+}
+
+function startSim() {
+  stopAll(); showError("");
+  const pts = DEMO_ROUTE.map(([lat, lng]) => ({ lat, lng }));
+  let cur = pts[0], i = 1;
+  S.source = "sim"; S.anchor = null; S.heading = bearing(pts[0], pts[1]);
+  onPosition({ ...cur, heading: S.heading, speed: SIM_SPEED_MPS, accuracy: 5 });
+  S.simTimer = setInterval(() => {
+    let remaining = SIM_SPEED_MPS; const prev = cur;
+    while (remaining > 0 && i < pts.length) {
+      const d = distance(cur, pts[i]);
+      if (d <= remaining) { remaining -= d; cur = pts[i]; i++; }
+      else { const f = remaining / d; cur = { lat: cur.lat + (pts[i].lat - cur.lat) * f, lng: cur.lng + (pts[i].lng - cur.lng) * f }; remaining = 0; }
+    }
+    onPosition({ ...cur, heading: bearing(prev, cur), speed: SIM_SPEED_MPS, accuracy: 5 });
+    if (i >= pts.length) { stopAll(); render(); }
+  }, 1000);
+  keepAwake();
+}
+
+function stopAll() {
+  if (S.watchId != null) navigator.geolocation.clearWatch(S.watchId);
+  clearInterval(S.simTimer);
+  S.watchId = null; S.simTimer = null; S.source = "off";
+  S.wakeLock?.release?.().catch(() => {}); S.wakeLock = null;
+}
+
+/* ========================== Controls ========================== */
+$("startBtn").onclick = () => { speech.unlock(); S.source === "gps" ? (stopAll(), render()) : startGps(); };
+$("simBtn").onclick = () => { speech.unlock(); S.source === "sim" ? (stopAll(), render()) : startSim(); };
+$("dropBtn").onclick = () => {
+  if (!S.pos) { showError("Start tracking first, then drop a test home where you're standing."); return; }
+  const n = LISTINGS.filter(l => l.id.startsWith("T")).length + 1;
+  LISTINGS.push({ id: `T${n}`, address: `Test home ${n}`, lat: S.pos.lat, lng: S.pos.lng,
+    propertyType: "house", bedrooms: 3, bathrooms: 2, landArea: 600,
+    saleMethod: { type: "auction", date: inDays(6, 13) }, listedDate: new Date().toISOString() });
+  showError(""); speech.say(`Test home ${n} dropped. Walk 200 metres away, then come back.`); render();
+};
+$("recBtn").onclick = () => { S.recording = !S.recording; if (S.recording) S.track = []; render(); };
+$("copyBtn").onclick = async () => {
+  if (!S.track.length) { showError("Nothing recorded yet. Tap Record track, then Start, and walk or drive the route."); return; }
+  try { await navigator.clipboard.writeText(JSON.stringify(S.track)); showError(""); speech.say(`Copied ${S.track.length} points.`); }
+  catch { showError("Couldn't copy. Clipboard access needs HTTPS and a tap."); }
+};
+$("repeatBtn").onclick = () => { speech.unlock(); if (S.lastSaid) speech.say(S.lastSaid); };
+$("resetBtn").onclick = () => { S.announced.clear(); S.lastSaid = ""; render(); };
+$("minBeds").onchange = e => { S.minBeds = +e.target.value; render(); };
+$("trigger").onchange = e => { S.trigger = +e.target.value; render(); };
+$("propType").onchange = e => { S.propType = e.target.value; render(); };
+
+async function loadListings() {
+  try {
+    const res = await fetch("listings.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    LISTINGS = data.listings || data;
+    LISTINGS_META = data;
+    const when = data.generated ? new Date(data.generated).toLocaleDateString("en-NZ", { day: "numeric", month: "long" }) : "";
+    $("dataInfo").textContent = `${LISTINGS.length} listings${data.suburbs ? " in " + data.suburbs.join(" and ") : ""}${when ? ", updated " + when : ""}`;
+  } catch (e) {
+    $("dataInfo").textContent = "";
+    showError("Couldn't load listings.json. Put it in the same folder as this page and open the page over https.");
+  }
+  render();
+}
+loadListings();
+
+$("voiceSel").onchange = e => { speech.setVoice(+e.target.value); speech.interrupt(previewText()); };
+$("rateSel").value = String(speech.rate);
+if ($("rateSel").value !== String(speech.rate)) $("rateSel").value = "1";
+$("rateSel").onchange = e => { speech.setRate(+e.target.value); speech.interrupt(previewText()); };
+$("previewBtn").onclick = () => speech.interrupt(previewText());
+
+speech.loadVoices();
+speechSynthesis.onvoiceschanged = () => speech.loadVoices();
+render();
+</script>
+</body>
+</html>
