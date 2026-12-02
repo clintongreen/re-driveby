@@ -71,6 +71,53 @@ def first_photo(photos):
     return f"{MEDIA}{p['base-url']}.crop.658x493.jpg?options=compress" if p.get("base-url") else None
 
 
+def tidy(text):
+    """Collapse the messy separators the address data sometimes has ('//', ' / ', double spaces)."""
+    text = re.sub(r"\s*/+\s*", "/", text or "")
+    text = re.sub(r"\s*,\s*", ", ", text)
+    return re.sub(r"\s+", " ", text).strip(" ,/")
+
+
+def speak_part(text):
+    """Make a number or lot reference sound right: 13A -> 13 A, 1-5 -> 1 to 5, & -> and."""
+    text = re.sub(r"(?i)\blot-", "Lot ", text)
+    text = re.sub(r"(\d)\s*-\s*(\d)", r"\1 to \2", text)
+    text = text.replace("&", " and ")
+    text = re.sub(r"(\d)([A-Za-z])\b", lambda m: f"{m.group(1)} {m.group(2).upper()}", text)
+    text = re.sub(r"(?i)^apt\.?\s*", "Apartment ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def addresses(unit, number, street):
+    """Return (display address, spoken address, street name) from the API's address parts."""
+    unit, number, street = tidy(unit), tidy(number), tidy(street)
+    # Some records put the street number in the street field ("Lot 3 /" + "3 Libby Lane").
+    m = re.match(r"^(\d+[A-Za-z]?)\s+(.+)$", street)
+    if m:  # NZ street names don't start with a number, so this is the house number
+        number, street = tidy(f"{number}/{m.group(1)}" if number else m.group(1)), m.group(2)
+    if unit:
+        number = f"{unit}/{number}"
+    number = tidy(number)
+    # "13/A" means 13A, not unit 13 of house A
+    number = re.sub(r"^(\d+)/([A-Za-z])$", r"\1\2", number)
+    display = f"{number} {street}".strip()
+
+    pre, _, main = number.rpartition("/") if "/" in number else ("", "", number)
+    if not pre and ", " in number:  # "Lot 4, 3"
+        pre, main = number.split(", ", 1)
+    main_spoken = speak_part(main)
+    if pre:
+        pre_spoken = speak_part(pre)
+        if re.match(r"^[A-Za-z]?\d+[A-Za-z]?$", pre):  # 2, 203, G02 -> Unit 2
+            pre_spoken = f"Unit {pre_spoken}"
+        elif re.match(r"^[\d,\s&-]+$", pre):  # 1-5, "5, 7, 8 & 9" -> Units ...
+            pre_spoken = f"Units {pre_spoken}"
+        spoken = f"{pre_spoken}, {main_spoken} {street}"
+    else:
+        spoken = f"{main_spoken} {street}"
+    return display, spoken, street
+
+
 def convert(item):
     a = item["attributes"]
     ad = a.get("address") or {}
@@ -78,13 +125,12 @@ def convert(item):
         return None
     if not ad.get("latitude") or not ad.get("longitude"):
         return None  # off-plan lots and hidden addresses have no position
-    unit, number, street = ad.get("unit-number") or "", ad.get("street-number") or "", ad.get("street") or ""
-    address = f"{unit + '/' if unit else ''}{number} {street}".strip()
-    spoken = f"{'Unit ' + unit + ', ' if unit else ''}{number} {street}".strip()
+    address, spoken, street = addresses(ad.get("unit-number"), ad.get("street-number"), ad.get("street"))
     out = {
         "id": item["id"],
         "address": address,
         "spokenAddress": spoken,
+        "street": street,
         "suburb": (ad.get("suburb-slug") or "").replace("-", " ").title(),
         "lat": float(ad["latitude"]),
         "lng": float(ad["longitude"]),

@@ -1,15 +1,16 @@
 {
- "generated": "2026-12-01T19:54:03+00:00",
+ "generated": "2026-12-02T00:56:22+00:00",
  "suburbs": [
   "Cockle Bay",
   "Howick"
  ],
- "count": 194,
+ "count": 193,
  "listings": [
   {
    "id": "43162764",
    "address": "12B Bledisloe Street",
-   "spokenAddress": "12B Bledisloe Street",
+   "spokenAddress": "12 B Bledisloe Street",
+   "street": "Bledisloe Street",
    "suburb": "Cockle Bay",
    "lat": -36.905361,
    "lng": 174.9381059,
@@ -38,6 +39,7 @@
    "id": "43160851",
    "address": "33 Trelawn Place",
    "spokenAddress": "33 Trelawn Place",
+   "street": "Trelawn Place",
    "suburb": "Cockle Bay",
    "lat": -36.9055345,
    "lng": 174.9428266,
@@ -101,6 +103,7 @@
    "id": "43175145",
    "address": "34 Litten Road",
    "spokenAddress": "34 Litten Road",
+   "street": "Litten Road",
    "suburb": "Cockle Bay",
    "lat": -36.9020356,
    "lng": 174.9404448,
@@ -149,6 +152,7 @@
    "id": "43141608",
    "address": "16 Montgomery Crescent",
    "spokenAddress": "16 Montgomery Crescent",
+   "street": "Montgomery Crescent",
    "suburb": "Cockle Bay",
    "lat": -36.8986011,
    "lng": 174.9464191,
@@ -189,6 +193,7 @@
    "id": "43164665",
    "address": "67 Cockle Bay Road",
    "spokenAddress": "67 Cockle Bay Road",
+   "street": "Cockle Bay Road",
    "suburb": "Cockle Bay",
    "lat": -36.89758682251,
    "lng": 174.94772338867,
@@ -253,6 +258,7 @@
    "id": "43170451",
    "address": "19 Judkins Crescent",
    "spokenAddress": "19 Judkins Crescent",
+   "street": "Judkins Crescent",
    "suburb": "Cockle Bay",
    "lat": -36.9023853,
    "lng": 174.9442678,
@@ -293,6 +299,7 @@
    "id": "43152568",
    "address": "72 Pah Road",
    "spokenAddress": "72 Pah Road",
+   "street": "Pah Road",
    "suburb": "Cockle Bay",
    "lat": -36.904598236084,
    "lng": 174.95202636719,
@@ -380,7 +387,8 @@
   {
    "id": "43042276",
    "address": "59A Churchill Road",
-   "spokenAddress": "59A Churchill Road",
+   "spokenAddress": "59 A Churchill Road",
+   "street": "Churchill Road",
    "suburb": "Cockle Bay",
    "lat": -36.9020986,
    "lng": 174.9466576,
@@ -407,7 +415,8 @@
   {
    "id": "43027857",
    "address": "3a Pah Road",
-   "spokenAddress": "3a Pah Road",
+   "spokenAddress": "3 A Pah Road",
+   "street": "Pah Road",
    "suburb": "Cockle Bay",
    "lat": -36.9007104,
    "lng": 174.9489077,
@@ -476,6 +485,7 @@
    "id": "43000362",
    "address": "58 Churchill Road",
    "spokenAddress": "58 Churchill Road",
+   "street": "Churchill Road",
    "suburb": "Cockle Bay",
    "lat": -36.901401519775,
    "lng": 174.94694519043,
@@ -591,6 +601,7 @@
    "id": "43173365",
    "address": "121 Pah Road",
    "spokenAddress": "121 Pah Road",
+   "street": "Pah Road",
    "suburb": "Cockle Bay",
    "lat": -36.9040055,
    "lng": 174.9536456,
@@ -621,7 +632,8 @@
   {
    "id": "43172800",
    "address": "110A Litten Road",
-   "spokenAddress": "110A Litten Road",
+   "spokenAddress": "110 A Litten Road",
+   "street": "Litten Road",
    "suburb": "Cockle Bay",
    "lat": -36.8978777,
    "lng": 174.9437799,
@@ -657,6 +669,7 @@
    "id": "43170649",
    "address": "51 Granger Road",
    "spokenAddress": "51 Granger Road",
+   "street": "Granger Road",
    "suburb": "Cockle Bay",
    "lat": -36.8960424,
    "lng": 174.9435066,
@@ -679,6 +692,7 @@
    "id": "43168316",
    "address": "9 Alexander Street",
    "spokenAddress": "9 Alexander Street",
+   "street": "Alexander Street",
    "suburb": "Cockle Bay",
    "lat": -36.9003221,
    "lng": 174.9438836,
@@ -711,6 +725,7 @@
    "id": "43164874",
    "address": "21 Coates Road",
    "spokenAddress": "21 Coates Road",
+   "street": "Coates Road",
    "suburb": "Cockle Bay",
    "lat": -36.898785,
    "lng": 174.9421286,
@@ -742,7 +757,8 @@
   {
    "id": "43162578",
    "address": "19C Paparoa Road",
-   "spokenAddress": "19C Paparoa Road",
+   "spokenAddress": "19 C Paparoa Road",
+   "street": "Paparoa Road",
    "suburb": "Cockle Bay",
    "lat": -36.904090881348,
    "lng": 174.93577575684,
@@ -795,6 +811,7 @@
    "id": "43159235",
    "address": "62 Selwyn Road",
    "spokenAddress": "62 Selwyn Road",
+   "street": "Selwyn Road",
    "suburb": "Cockle Bay",
    "lat": -36.8940588,
    "lng": 174.9382447,
@@ -817,6 +834,7 @@
    "id": "43157454",
    "address": "2 The Glebe",
    "spokenAddress": "2 The Glebe",
+   "street": "The Glebe",
    "suburb": "Cockle Bay",
    "lat": -36.8957691,
    "lng": 174.9350034,
@@ -847,7 +865,8 @@
   {
    "id": "43154949",
    "address": "17A Reydon Place",
-   "spokenAddress": "17A Reydon Place",
+   "spokenAddress": "17 A Reydon Place",
+   "street": "Reydon Place",
    "suburb": "Cockle Bay",
    "lat": -36.9066249,
    "lng": 174.9425663,
@@ -870,6 +889,7 @@
    "id": "43153858",
    "address": "7 Kerry Dell",
    "spokenAddress": "7 Kerry Dell",
+   "street": "Kerry Dell",
    "suburb": "Cockle Bay",
    "lat": -36.901763916016,
    "lng": 174.93605041504,
@@ -949,6 +969,7 @@
    "id": "43133634",
    "address": "1/10 View Road",
    "spokenAddress": "Unit 1, 10 View Road",
+   "street": "View Road",
    "suburb": "Cockle Bay",
    "lat": -36.9087385,
    "lng": 174.9498289,
@@ -969,6 +990,7 @@
    "id": "43132483",
    "address": "49 Cockle Bay Road",
    "spokenAddress": "49 Cockle Bay Road",
+   "street": "Cockle Bay Road",
    "suburb": "Cockle Bay",
    "lat": -36.8968174,
    "lng": 174.9476709,
@@ -997,6 +1019,7 @@
    "id": "43099808",
    "address": "151 Pah Road",
    "spokenAddress": "151 Pah Road",
+   "street": "Pah Road",
    "suburb": "Cockle Bay",
    "lat": -36.9026799,
    "lng": 174.9535035,
@@ -1024,7 +1047,8 @@
   {
    "id": "43095371",
    "address": "1/1A Bledisloe Street",
-   "spokenAddress": "1/1A Bledisloe Street",
+   "spokenAddress": "Unit 1, 1 A Bledisloe Street",
+   "street": "Bledisloe Street",
    "suburb": "Cockle Bay",
    "lat": -36.9046879,
    "lng": 174.9368674,
@@ -1056,6 +1080,7 @@
    "id": "43093257",
    "address": "2/44 Judkins Crescent",
    "spokenAddress": "Unit 2, 44 Judkins Crescent",
+   "street": "Judkins Crescent",
    "suburb": "Cockle Bay",
    "lat": -36.9022068,
    "lng": 174.9455861,
@@ -1083,6 +1108,7 @@
    "id": "43055235",
    "address": "83 Advene Road",
    "spokenAddress": "83 Advene Road",
+   "street": "Advene Road",
    "suburb": "Cockle Bay",
    "lat": -36.903480529785,
    "lng": 174.94665527344,
@@ -1250,6 +1276,7 @@
    "id": "43037035",
    "address": "16 Fenton Terrace",
    "spokenAddress": "16 Fenton Terrace",
+   "street": "Fenton Terrace",
    "suburb": "Cockle Bay",
    "lat": -36.8977136,
    "lng": 174.9450237,
@@ -1272,6 +1299,7 @@
    "id": "43008137",
    "address": "1 Rangitoto View Road",
    "spokenAddress": "1 Rangitoto View Road",
+   "street": "Rangitoto View Road",
    "suburb": "Cockle Bay",
    "lat": -36.8944613,
    "lng": 174.9456702,
@@ -1294,6 +1322,7 @@
    "id": "42935695",
    "address": "2/40 Robbies Road",
    "spokenAddress": "Unit 2, 40 Robbies Road",
+   "street": "Robbies Road",
    "suburb": "Cockle Bay",
    "lat": -36.9050472,
    "lng": 174.9482874,
@@ -1320,7 +1349,8 @@
   {
    "id": "43179310",
    "address": "40B Finnerty Avenue",
-   "spokenAddress": "40B Finnerty Avenue",
+   "spokenAddress": "40 B Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.895011901855,
    "lng": 174.91778564453,
@@ -1359,7 +1389,8 @@
   {
    "id": "43157600",
    "address": "46A Rodney Street",
-   "spokenAddress": "46A Rodney Street",
+   "spokenAddress": "46 A Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.9038432,
    "lng": 174.9289382,
@@ -1386,8 +1417,9 @@
   },
   {
    "id": "43178117",
-   "address": "Lot 5//38 Andrew Road",
-   "spokenAddress": "Unit Lot 5/, 38 Andrew Road",
+   "address": "Lot 5/38 Andrew Road",
+   "spokenAddress": "Lot 5, 38 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.905735015869,
    "lng": 174.92282104492,
@@ -1427,6 +1459,7 @@
    "id": "43178337",
    "address": "47 Gibraltar Street",
    "spokenAddress": "47 Gibraltar Street",
+   "street": "Gibraltar Street",
    "suburb": "Howick",
    "lat": -36.902168273926,
    "lng": 174.93017578125,
@@ -1466,6 +1499,7 @@
    "id": "43175865",
    "address": "1/21 Rodney Street",
    "spokenAddress": "Unit 1, 21 Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.9039684,
    "lng": 174.9311499,
@@ -1494,6 +1528,14 @@
     {
      "start": "2026-11-29T14:00:00+13:00",
      "end": "2026-11-29T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-05T14:00:00+13:00",
+     "end": "2026-12-05T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-06T14:00:00+13:00",
+     "end": "2026-12-06T14:30:00+13:00"
     }
    ],
    "headline": "High standards \u2013 better than the rest",
@@ -1504,7 +1546,8 @@
   {
    "id": "43168249",
    "address": "55A Union Road",
-   "spokenAddress": "55A Union Road",
+   "spokenAddress": "55 A Union Road",
+   "street": "Union Road",
    "suburb": "Howick",
    "lat": -36.9053939,
    "lng": 174.9267007,
@@ -1513,56 +1556,20 @@
    "bathrooms": 2,
    "landArea": 426,
    "saleMethod": {
-    "type": "auction",
-    "date": "2026-12-01T18:00:00+13:00"
+    "type": "negotiation"
    },
    "listedDate": "2026-11-10T12:29:36+13:00",
    "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-28T13:00:00+13:00",
-     "end": "2026-11-28T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-29T13:00:00+13:00",
-     "end": "2026-11-29T13:30:00+13:00"
-    }
-   ],
    "headline": "Hard Yards Have Been Done!",
-   "priceDisplay": "Auction",
+   "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43168249/a8892ead9611bca320e1ff49aaa48230.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43168249/residential/sale/55a-union-road-howick"
   },
   {
-   "id": "43157414",
-   "address": "2/214 Moore Street",
-   "spokenAddress": "Unit 2, 214 Moore Street",
-   "suburb": "Howick",
-   "lat": -36.9044969,
-   "lng": 174.9276263,
-   "propertyType": "house",
-   "bedrooms": 3,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-10-27T12:34:08+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-28T15:30:00+13:00",
-     "end": "2026-11-28T16:00:00+13:00"
-    }
-   ],
-   "headline": "Simply IRRESISTIBLE",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43157414/4a6f4be9c045bf5090055b31254c280f.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43157414/residential/sale/2-214-moore-street-howick"
-  },
-  {
    "id": "43154619",
-   "address": "1//724 Chapel Road",
-   "spokenAddress": "Unit 1/, 724 Chapel Road",
+   "address": "1/724 Chapel Road",
+   "spokenAddress": "Unit 1, 724 Chapel Road",
+   "street": "Chapel Road",
    "suburb": "Howick",
    "lat": -36.924655914307,
    "lng": 174.92063903809,
@@ -1640,8 +1647,9 @@
   },
   {
    "id": "43155176",
-   "address": "31B  Patons Road",
-   "spokenAddress": "31B  Patons Road",
+   "address": "31B Patons Road",
+   "spokenAddress": "31 B Patons Road",
+   "street": "Patons Road",
    "suburb": "Howick",
    "lat": -36.892990112305,
    "lng": 174.91932678223,
@@ -1708,6 +1716,7 @@
    "id": "43095188",
    "address": "3 Salas Place",
    "spokenAddress": "3 Salas Place",
+   "street": "Salas Place",
    "suburb": "Howick",
    "lat": -36.90601348877,
    "lng": 174.92556762695,
@@ -1790,8 +1799,9 @@
   },
   {
    "id": "43097278",
-   "address": "Lots 1-4//38 Andrew Road",
-   "spokenAddress": "Unit Lots 1-4/, 38 Andrew Road",
+   "address": "Lots 1-4/38 Andrew Road",
+   "spokenAddress": "Lots 1 to 4, 38 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.90571975708,
    "lng": 174.92282104492,
@@ -2028,8 +2038,9 @@
   },
   {
    "id": "43097274",
-   "address": "Lot 1//38 Andrew Road",
-   "spokenAddress": "Unit Lot 1/, 38 Andrew Road",
+   "address": "Lot 1/38 Andrew Road",
+   "spokenAddress": "Lot 1, 38 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.90571975708,
    "lng": 174.92282104492,
@@ -2211,7 +2222,8 @@
   {
    "id": "43180901",
    "address": "14F Cosy Place",
-   "spokenAddress": "14F Cosy Place",
+   "spokenAddress": "14 F Cosy Place",
+   "street": "Cosy Place",
    "suburb": "Howick",
    "lat": -36.9050355,
    "lng": 174.9280228,
@@ -2250,7 +2262,8 @@
   {
    "id": "43139683",
    "address": "13A Edgar Pearce Place",
-   "spokenAddress": "13A Edgar Pearce Place",
+   "spokenAddress": "13 A Edgar Pearce Place",
+   "street": "Edgar Pearce Place",
    "suburb": "Howick",
    "lat": -36.9073635,
    "lng": 174.927744,
@@ -2290,6 +2303,7 @@
    "id": "43175867",
    "address": "2/21 Rodney Street",
    "spokenAddress": "Unit 2, 21 Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.9039785,
    "lng": 174.9311366,
@@ -2318,6 +2332,14 @@
     {
      "start": "2026-11-29T14:00:00+13:00",
      "end": "2026-11-29T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-05T14:00:00+13:00",
+     "end": "2026-12-05T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-06T14:00:00+13:00",
+     "end": "2026-12-06T14:30:00+13:00"
     }
    ],
    "headline": "Exceptional value \u2013 enough said",
@@ -2327,8 +2349,9 @@
   },
   {
    "id": "43170929",
-   "address": "Lots 1-5//68 Andrew Road",
-   "spokenAddress": "Unit Lots 1-5/, 68 Andrew Road",
+   "address": "Lots 1-5/68 Andrew Road",
+   "spokenAddress": "Lots 1 to 5, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.906848907471,
    "lng": 174.92607116699,
@@ -2382,7 +2405,8 @@
   {
    "id": "43159099",
    "address": "1/543 Pakuranga Road",
-   "spokenAddress": "1/543 Pakuranga Road",
+   "spokenAddress": "Unit 1, 543 Pakuranga Road",
+   "street": "Pakuranga Road",
    "suburb": "Howick",
    "lat": -36.8990867,
    "lng": 174.9136073,
@@ -2409,6 +2433,7 @@
    "id": "43158748",
    "address": "24 Howe Street",
    "spokenAddress": "24 Howe Street",
+   "street": "Howe Street",
    "suburb": "Howick",
    "lat": -36.8942785,
    "lng": 174.9260452,
@@ -2460,6 +2485,7 @@
    "id": "43098145",
    "address": "2/20 Abercrombie Street",
    "spokenAddress": "Unit 2, 20 Abercrombie Street",
+   "street": "Abercrombie Street",
    "suburb": "Howick",
    "lat": -36.8990552,
    "lng": 174.9322458,
@@ -2598,8 +2624,9 @@
   },
   {
    "id": "43180521",
-   "address": "55B  Nelson Street",
-   "spokenAddress": "55B  Nelson Street",
+   "address": "55B Nelson Street",
+   "spokenAddress": "55 B Nelson Street",
+   "street": "Nelson Street",
    "suburb": "Howick",
    "lat": -36.897792816162,
    "lng": 174.92395019531,
@@ -2644,6 +2671,7 @@
    "id": "43109853",
    "address": "19 Willoughby Avenue",
    "spokenAddress": "19 Willoughby Avenue",
+   "street": "Willoughby Avenue",
    "suburb": "Howick",
    "lat": -36.8981563,
    "lng": 174.9138559,
@@ -2666,6 +2694,7 @@
    "id": "43119644",
    "address": "63 Willoughby Avenue",
    "spokenAddress": "63 Willoughby Avenue",
+   "street": "Willoughby Avenue",
    "suburb": "Howick",
    "lat": -36.8983103,
    "lng": 174.9185881,
@@ -2697,6 +2726,7 @@
    "id": "43018314",
    "address": "32 Moore Street",
    "spokenAddress": "32 Moore Street",
+   "street": "Moore Street",
    "suburb": "Howick",
    "lat": -36.8962011,
    "lng": 174.9317122,
@@ -3520,6 +3550,7 @@
    "id": "42984058",
    "address": "25 Wellington Street",
    "spokenAddress": "25 Wellington Street",
+   "street": "Wellington Street",
    "suburb": "Howick",
    "lat": -36.8942667,
    "lng": 174.9291512,
@@ -3540,6 +3571,7 @@
    "id": "43141492",
    "address": "38 Juliet Avenue",
    "spokenAddress": "38 Juliet Avenue",
+   "street": "Juliet Avenue",
    "suburb": "Howick",
    "lat": -36.8957451,
    "lng": 174.9156266,
@@ -3554,12 +3586,12 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-11-28T11:00:00+13:00",
-     "end": "2026-11-28T11:45:00+13:00"
+     "start": "2026-12-05T11:00:00+13:00",
+     "end": "2026-12-05T11:30:00+13:00"
     },
     {
-     "start": "2026-11-29T11:00:00+13:00",
-     "end": "2026-11-29T11:45:00+13:00"
+     "start": "2026-12-06T11:00:00+13:00",
+     "end": "2026-12-06T11:30:00+13:00"
     }
    ],
    "headline": "999m\u00b2 Power-Site - Subdivide, Live or Landbank",
@@ -3570,7 +3602,8 @@
   {
    "id": "43176291",
    "address": "Lot 4/39 Ridge Road",
-   "spokenAddress": "Lot 4/39 Ridge Road",
+   "spokenAddress": "Lot 4, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8923625,
    "lng": 174.9254006,
@@ -3589,8 +3622,9 @@
   },
   {
    "id": "43154653",
-   "address": "1 & 2//39 Gibraltar Street",
-   "spokenAddress": "Unit 1 & 2/, 39 Gibraltar Street",
+   "address": "1 & 2/39 Gibraltar Street",
+   "spokenAddress": "Units 1 and 2, 39 Gibraltar Street",
+   "street": "Gibraltar Street",
    "suburb": "Howick",
    "lat": -36.902286529541,
    "lng": 174.93043518066,
@@ -3636,7 +3670,8 @@
   {
    "id": "43154814",
    "address": "1/27 Vincent Street",
-   "spokenAddress": "1/27 Vincent Street",
+   "spokenAddress": "Unit 1, 27 Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.900379180908,
    "lng": 174.92123413086,
@@ -3708,6 +3743,7 @@
    "id": "43148500",
    "address": "18 Vida Place",
    "spokenAddress": "18 Vida Place",
+   "street": "Vida Place",
    "suburb": "Howick",
    "lat": -36.8949877,
    "lng": 174.9198385,
@@ -3756,6 +3792,7 @@
    "id": "43123202",
    "address": "3/73 Howe Street",
    "spokenAddress": "Unit 3, 73 Howe Street",
+   "street": "Howe Street",
    "suburb": "Howick",
    "lat": -36.8969444,
    "lng": 174.9272701,
@@ -3769,8 +3806,12 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-11-29T14:00:00+13:00",
-     "end": "2026-11-29T14:30:00+13:00"
+     "start": "2026-12-05T14:15:00+13:00",
+     "end": "2026-12-05T14:45:00+13:00"
+    },
+    {
+     "start": "2026-12-06T14:00:00+13:00",
+     "end": "2026-12-06T14:30:00+13:00"
     }
    ],
    "headline": "JUST BRING THE FURNITURE - ITS ALL BEEN DONE",
@@ -3782,6 +3823,7 @@
    "id": "43118406",
    "address": "9 Andrew Road",
    "spokenAddress": "9 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.9048901,
    "lng": 174.9201728,
@@ -3918,6 +3960,7 @@
    "id": "43105905",
    "address": "Lot 4, 3 Libby Lane",
    "spokenAddress": "Lot 4, 3 Libby Lane",
+   "street": "Libby Lane",
    "suburb": "Howick",
    "lat": -36.900650024414,
    "lng": 174.92013549805,
@@ -4062,8 +4105,9 @@
   },
   {
    "id": "43105371",
-   "address": "Lot 1,2,3/3 Libby Lane",
-   "spokenAddress": "Unit Lot 1,2,3, 3 Libby Lane",
+   "address": "Lot 1, 2, 3/3 Libby Lane",
+   "spokenAddress": "Lot 1, 2, 3, 3 Libby Lane",
+   "street": "Libby Lane",
    "suburb": "Howick",
    "lat": -36.9006489,
    "lng": 174.9201306,
@@ -4084,6 +4128,7 @@
    "id": "43107877",
    "address": "5 Griffstan Lane",
    "spokenAddress": "5 Griffstan Lane",
+   "street": "Griffstan Lane",
    "suburb": "Howick",
    "lat": -36.9055098,
    "lng": 174.920404,
@@ -4222,8 +4267,9 @@
   },
   {
    "id": "43078651",
-   "address": "1//19 Howe Street",
-   "spokenAddress": "Unit 1/, 19 Howe Street",
+   "address": "1/19 Howe Street",
+   "spokenAddress": "Unit 1, 19 Howe Street",
+   "street": "Howe Street",
    "suburb": "Howick",
    "lat": -36.894203186035,
    "lng": 174.92556762695,
@@ -4373,7 +4419,8 @@
   {
    "id": "43049272",
    "address": "6B Libby Lane",
-   "spokenAddress": "6B Libby Lane",
+   "spokenAddress": "6 B Libby Lane",
+   "street": "Libby Lane",
    "suburb": "Howick",
    "lat": -36.9008191,
    "lng": 174.9207895,
@@ -4399,8 +4446,9 @@
   },
   {
    "id": "43036259",
-   "address": "Lot 1//54 Rodney Street",
-   "spokenAddress": "Unit Lot 1/, 54 Rodney Street",
+   "address": "Lot 1/54 Rodney Street",
+   "spokenAddress": "Lot 1, 54 Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.90372467041,
    "lng": 174.92831420898,
@@ -4714,7 +4762,8 @@
   {
    "id": "42997079",
    "address": "24A Finnerty Avenue",
-   "spokenAddress": "24A Finnerty Avenue",
+   "spokenAddress": "24 A Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.893474578857,
    "lng": 174.91676330566,
@@ -5022,7 +5071,8 @@
   {
    "id": "43051293",
    "address": "3/15 O'Halloran Road",
-   "spokenAddress": "3/15 O'Halloran Road",
+   "spokenAddress": "Unit 3, 15 O'Halloran Road",
+   "street": "O'Halloran Road",
    "suburb": "Howick",
    "lat": -36.893455505371,
    "lng": 174.92202758789,
@@ -5126,6 +5176,7 @@
    "id": "43010730",
    "address": "34 Abercrombie Street",
    "spokenAddress": "34 Abercrombie Street",
+   "street": "Abercrombie Street",
    "suburb": "Howick",
    "lat": -36.8983577,
    "lng": 174.9314519,
@@ -5166,6 +5217,7 @@
    "id": "42863978",
    "address": "15 Fencible Drive",
    "spokenAddress": "15 Fencible Drive",
+   "street": "Fencible Drive",
    "suburb": "Howick",
    "lat": -36.8962011,
    "lng": 174.9317122,
@@ -5504,7 +5556,8 @@
   {
    "id": "42863981",
    "address": "38B Moore Street",
-   "spokenAddress": "38B Moore Street",
+   "spokenAddress": "38 B Moore Street",
+   "street": "Moore Street",
    "suburb": "Howick",
    "lat": -36.8962011,
    "lng": 174.9317122,
@@ -5619,7 +5672,8 @@
   {
    "id": "42863980",
    "address": "34A Moore Street",
-   "spokenAddress": "34A Moore Street",
+   "spokenAddress": "34 A Moore Street",
+   "street": "Moore Street",
    "suburb": "Howick",
    "lat": -36.8962011,
    "lng": 174.9317122,
@@ -5864,6 +5918,7 @@
    "id": "43184282",
    "address": "76 Ridge Road",
    "spokenAddress": "76 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8943496,
    "lng": 174.9243483,
@@ -5895,7 +5950,8 @@
   {
    "id": "43183191",
    "address": "2/132 Wellington Street",
-   "spokenAddress": "2/132 Wellington Street",
+   "spokenAddress": "Unit 2, 132 Wellington Street",
+   "street": "Wellington Street",
    "suburb": "Howick",
    "lat": -36.9001575,
    "lng": 174.9270477,
@@ -5927,6 +5983,7 @@
    "id": "43182008",
    "address": "17 Union Road",
    "spokenAddress": "17 Union Road",
+   "street": "Union Road",
    "suburb": "Howick",
    "lat": -36.9058452,
    "lng": 174.9299443,
@@ -5954,7 +6011,8 @@
   {
    "id": "43180040",
    "address": "32A Nelson Street",
-   "spokenAddress": "32A Nelson Street",
+   "spokenAddress": "32 A Nelson Street",
+   "street": "Nelson Street",
    "suburb": "Howick",
    "lat": -36.8963272,
    "lng": 174.9244329,
@@ -5985,7 +6043,8 @@
   {
    "id": "43179717",
    "address": "40A Finnerty Avenue",
-   "spokenAddress": "40A Finnerty Avenue",
+   "spokenAddress": "40 A Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.8947013,
    "lng": 174.9172153,
@@ -6016,7 +6075,8 @@
   {
    "id": "43179309",
    "address": "40A Finnerty Avenue",
-   "spokenAddress": "40A Finnerty Avenue",
+   "spokenAddress": "40 A Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.895042419434,
    "lng": 174.91772460938,
@@ -6055,7 +6115,8 @@
   {
    "id": "43176181",
    "address": "22B Finnerty Avenue",
-   "spokenAddress": "22B Finnerty Avenue",
+   "spokenAddress": "22 B Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.8933575,
    "lng": 174.9167477,
@@ -6103,7 +6164,8 @@
   {
    "id": "43175642",
    "address": "52B Moore Street",
-   "spokenAddress": "52B Moore Street",
+   "spokenAddress": "52 B Moore Street",
+   "street": "Moore Street",
    "suburb": "Howick",
    "lat": -36.8970573,
    "lng": 174.9309035,
@@ -6131,7 +6193,8 @@
   {
    "id": "43175229",
    "address": "2/10 Elliot Street",
-   "spokenAddress": "2/10 Elliot Street",
+   "spokenAddress": "Unit 2, 10 Elliot Street",
+   "street": "Elliot Street",
    "suburb": "Howick",
    "lat": -36.8973399,
    "lng": 174.9223783,
@@ -6179,6 +6242,7 @@
    "id": "43174010",
    "address": "3/10 Vincent Street",
    "spokenAddress": "Unit 3, 10 Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.8987457,
    "lng": 174.9212061,
@@ -6209,6 +6273,7 @@
    "id": "43172763",
    "address": "5/68 Andrew Road",
    "spokenAddress": "Unit 5, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.9068508,
    "lng": 174.9260692,
@@ -6238,7 +6303,8 @@
   {
    "id": "43171910",
    "address": "1-5/68 Andrew Road",
-   "spokenAddress": "Unit 1-5, 68 Andrew Road",
+   "spokenAddress": "Units 1 to 5, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.9068508,
    "lng": 174.9260692,
@@ -6267,8 +6333,9 @@
   },
   {
    "id": "43170938",
-   "address": "Lot 5//68 Andrew Road",
-   "spokenAddress": "Unit Lot 5/, 68 Andrew Road",
+   "address": "Lot 5/68 Andrew Road",
+   "spokenAddress": "Lot 5, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.9068508,
    "lng": 174.9260692,
@@ -6321,8 +6388,9 @@
   },
   {
    "id": "43170937",
-   "address": "Lot 4//68 Andrew Road",
-   "spokenAddress": "Unit Lot 4/, 68 Andrew Road",
+   "address": "Lot 4/68 Andrew Road",
+   "spokenAddress": "Lot 4, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.906848907471,
    "lng": 174.92607116699,
@@ -6375,8 +6443,9 @@
   },
   {
    "id": "43170936",
-   "address": "Lot 3//68 Andrew Road",
-   "spokenAddress": "Unit Lot 3/, 68 Andrew Road",
+   "address": "Lot 3/68 Andrew Road",
+   "spokenAddress": "Lot 3, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.906848907471,
    "lng": 174.92607116699,
@@ -6429,8 +6498,9 @@
   },
   {
    "id": "43170935",
-   "address": "Lot 2//68 Andrew Road",
-   "spokenAddress": "Unit Lot 2/, 68 Andrew Road",
+   "address": "Lot 2/68 Andrew Road",
+   "spokenAddress": "Lot 2, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.906848907471,
    "lng": 174.92607116699,
@@ -6483,8 +6553,9 @@
   },
   {
    "id": "43170934",
-   "address": "Lot 1//68 Andrew Road",
-   "spokenAddress": "Unit Lot 1/, 68 Andrew Road",
+   "address": "Lot 1/68 Andrew Road",
+   "spokenAddress": "Lot 1, 68 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.906848907471,
    "lng": 174.92607116699,
@@ -6538,7 +6609,8 @@
   {
    "id": "43169157",
    "address": "10C Vincent Street",
-   "spokenAddress": "10C Vincent Street",
+   "spokenAddress": "10 C Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.8987457,
    "lng": 174.9212061,
@@ -6561,6 +6633,7 @@
    "id": "43168297",
    "address": "7 Angelo Avenue",
    "spokenAddress": "7 Angelo Avenue",
+   "street": "Angelo Avenue",
    "suburb": "Howick",
    "lat": -36.898029327393,
    "lng": 174.91152954102,
@@ -6598,14 +6671,6 @@
     {
      "start": "2026-11-29T15:00:00+13:00",
      "end": "2026-11-29T15:30:00+13:00"
-    },
-    {
-     "start": "2026-12-05T15:00:00+13:00",
-     "end": "2026-12-05T15:30:00+13:00"
-    },
-    {
-     "start": "2026-12-06T15:00:00+13:00",
-     "end": "2026-12-06T15:30:00+13:00"
     }
    ],
    "headline": "Family Home on 693sqm (MOL) Land         ",
@@ -6616,7 +6681,8 @@
   {
    "id": "43166898",
    "address": "Lot 4/39 Ridge Road",
-   "spokenAddress": "Unit Lot 4, 39 Ridge Road",
+   "spokenAddress": "Lot 4, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8923625,
    "lng": 174.9254006,
@@ -6636,7 +6702,8 @@
   {
    "id": "43166897",
    "address": "Lot 2-3/39 Ridge Road",
-   "spokenAddress": "Unit Lot 2-3, 39 Ridge Road",
+   "spokenAddress": "Lot 2 to 3, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8923625,
    "lng": 174.9254006,
@@ -6657,6 +6724,7 @@
    "id": "43163772",
    "address": "1/54 Rodney Street",
    "spokenAddress": "Unit 1, 54 Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.9037383,
    "lng": 174.9283024,
@@ -6676,7 +6744,8 @@
   {
    "id": "43160360",
    "address": "39B Rodney Street",
-   "spokenAddress": "39B Rodney Street",
+   "spokenAddress": "39 B Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.9034793,
    "lng": 174.9297693,
@@ -6691,12 +6760,12 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-11-28T15:30:00+13:00",
-     "end": "2026-11-28T16:00:00+13:00"
+     "start": "2026-12-05T15:30:00+13:00",
+     "end": "2026-12-05T16:00:00+13:00"
     },
     {
-     "start": "2026-11-29T15:30:00+13:00",
-     "end": "2026-11-29T16:00:00+13:00"
+     "start": "2026-12-06T15:30:00+13:00",
+     "end": "2026-12-06T16:00:00+13:00"
     }
    ],
    "headline": "Ignore Purchase Price -  Must Sell in 2026!",
@@ -6708,6 +6777,7 @@
    "id": "43160321",
    "address": "1/54 Rodney Street",
    "spokenAddress": "Unit 1, 54 Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.9037383,
    "lng": 174.9283024,
@@ -6727,7 +6797,8 @@
   {
    "id": "43157440",
    "address": "39A Rodney Street",
-   "spokenAddress": "39A Rodney Street",
+   "spokenAddress": "39 A Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.9036656,
    "lng": 174.9296958,
@@ -6754,7 +6825,8 @@
   {
    "id": "43157432",
    "address": "16A Baird Street",
-   "spokenAddress": "16A Baird Street",
+   "spokenAddress": "16 A Baird Street",
+   "street": "Baird Street",
    "suburb": "Howick",
    "lat": -36.9014545,
    "lng": 174.9316321,
@@ -6781,7 +6853,8 @@
   {
    "id": "43156555",
    "address": "31C Patons Road",
-   "spokenAddress": "31C Patons Road",
+   "spokenAddress": "31 C Patons Road",
+   "street": "Patons Road",
    "suburb": "Howick",
    "lat": -36.8928751,
    "lng": 174.9192893,
@@ -6808,7 +6881,8 @@
   {
    "id": "43154927",
    "address": "113A Ridge Road",
-   "spokenAddress": "113A Ridge Road",
+   "spokenAddress": "113 A Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8963823,
    "lng": 174.9216135,
@@ -6840,6 +6914,7 @@
    "id": "43153219",
    "address": "39 Ridge Road",
    "spokenAddress": "39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8924942,
    "lng": 174.92541797,
@@ -6902,7 +6977,8 @@
   {
    "id": "43152966",
    "address": "6C O'Halloran Road",
-   "spokenAddress": "6C O'Halloran Road",
+   "spokenAddress": "6 C O'Halloran Road",
+   "street": "O'Halloran Road",
    "suburb": "Howick",
    "lat": -36.8931473,
    "lng": 174.9231257,
@@ -6942,6 +7018,7 @@
    "id": "43152440",
    "address": "129 Cook Street",
    "spokenAddress": "129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027808,
    "lng": 174.93364325,
@@ -7000,7 +7077,8 @@
   {
    "id": "43149718",
    "address": "3/10 Vincent Street",
-   "spokenAddress": "3/10 Vincent Street",
+   "spokenAddress": "Unit 3, 10 Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.898746490479,
    "lng": 174.92120361328,
@@ -7031,6 +7109,7 @@
    "id": "43146984",
    "address": "119 Moore Street",
    "spokenAddress": "119 Moore Street",
+   "street": "Moore Street",
    "suburb": "Howick",
    "lat": -36.9002651,
    "lng": 174.9277718,
@@ -7059,6 +7138,7 @@
    "id": "43146908",
    "address": "13 Finnerty Avenue",
    "spokenAddress": "13 Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.8929186,
    "lng": 174.9163707,
@@ -7097,8 +7177,9 @@
   },
   {
    "id": "43140907",
-   "address": "2/127  Ridge Road",
-   "spokenAddress": "2/127  Ridge Road",
+   "address": "2/127 Ridge Road",
+   "spokenAddress": "Unit 2, 127 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.897632598877,
    "lng": 174.92056274414,
@@ -7162,6 +7243,7 @@
    "id": "43137082",
    "address": "1/82 Ridge Road",
    "spokenAddress": "Unit 1, 82 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8944788,
    "lng": 174.9237362,
@@ -7192,6 +7274,7 @@
    "id": "43135104",
    "address": "27 Haseler Crescent",
    "spokenAddress": "27 Haseler Crescent",
+   "street": "Haseler Crescent",
    "suburb": "Howick",
    "lat": -36.8895245,
    "lng": 174.9227467,
@@ -7231,6 +7314,7 @@
    "id": "43132911",
    "address": "2/125 Ridge Road",
    "spokenAddress": "Unit 2, 125 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8973396,
    "lng": 174.9207342,
@@ -7250,7 +7334,8 @@
   {
    "id": "43130016",
    "address": "2/112 Moore Street",
-   "spokenAddress": "2/112 Moore Street",
+   "spokenAddress": "Unit 2, 112 Moore Street",
+   "street": "Moore Street",
    "suburb": "Howick",
    "lat": -36.9009913,
    "lng": 174.9284251,
@@ -7272,6 +7357,7 @@
    "id": "43126894",
    "address": "2/10 Vincent Street",
    "spokenAddress": "Unit 2, 10 Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.8987457,
    "lng": 174.9212061,
@@ -7290,8 +7376,9 @@
   },
   {
    "id": "43123244",
-   "address": "7//58 Gibraltar Street",
-   "spokenAddress": "Unit 7/, 58 Gibraltar Street",
+   "address": "7/58 Gibraltar Street",
+   "spokenAddress": "Unit 7, 58 Gibraltar Street",
+   "street": "Gibraltar Street",
    "suburb": "Howick",
    "lat": -36.902610778809,
    "lng": 174.92864990234,
@@ -7417,8 +7504,9 @@
   },
   {
    "id": "43123241",
-   "address": "5,7,8 & 9//58 Gibraltar Street",
-   "spokenAddress": "Unit 5,7,8 & 9/, 58 Gibraltar Street",
+   "address": "5, 7, 8 & 9/58 Gibraltar Street",
+   "spokenAddress": "Units 5, 7, 8 and 9, 58 Gibraltar Street",
+   "street": "Gibraltar Street",
    "suburb": "Howick",
    "lat": -36.902271270752,
    "lng": 174.92880249023,
@@ -7495,8 +7583,9 @@
   },
   {
    "id": "43123242",
-   "address": "5//58 Gibraltar Street",
-   "spokenAddress": "Unit 5/, 58 Gibraltar Street",
+   "address": "5/58 Gibraltar Street",
+   "spokenAddress": "Unit 5, 58 Gibraltar Street",
+   "street": "Gibraltar Street",
    "suburb": "Howick",
    "lat": -36.902481079102,
    "lng": 174.92872619629,
@@ -7622,8 +7711,9 @@
   },
   {
    "id": "43123246",
-   "address": "8//58 Gibraltar Street",
-   "spokenAddress": "Unit 8/, 58 Gibraltar Street",
+   "address": "8/58 Gibraltar Street",
+   "spokenAddress": "Unit 8, 58 Gibraltar Street",
+   "street": "Gibraltar Street",
    "suburb": "Howick",
    "lat": -36.902671813965,
    "lng": 174.92861938477,
@@ -7752,6 +7842,7 @@
    "id": "43122893",
    "address": "4/10 Vincent Street",
    "spokenAddress": "Unit 4, 10 Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.8987457,
    "lng": 174.9212061,
@@ -7772,6 +7863,7 @@
    "id": "43122816",
    "address": "7/10 Vincent Street",
    "spokenAddress": "Unit 7, 10 Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.8987457,
    "lng": 174.9212061,
@@ -7792,6 +7884,7 @@
    "id": "43120549",
    "address": "3/10 Vincent Street",
    "spokenAddress": "Unit 3, 10 Vincent Street",
+   "street": "Vincent Street",
    "suburb": "Howick",
    "lat": -36.8987457,
    "lng": 174.9212061,
@@ -7824,6 +7917,7 @@
    "id": "43119182",
    "address": "203/24 Wellington Street",
    "spokenAddress": "Unit 203, 24 Wellington Street",
+   "street": "Wellington Street",
    "suburb": "Howick",
    "lat": -36.8942212,
    "lng": 174.9303117,
@@ -7838,8 +7932,8 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-11-28T12:00:00+13:00",
-     "end": "2026-11-28T12:30:00+13:00"
+     "start": "2026-12-05T12:00:00+13:00",
+     "end": "2026-12-05T12:30:00+13:00"
     }
    ],
    "headline": "Single Level & Double Internal Garage",
@@ -7850,7 +7944,8 @@
   {
    "id": "43118013",
    "address": "Lot 5/129 Cook Street",
-   "spokenAddress": "Lot 5/129 Cook Street",
+   "spokenAddress": "Lot 5, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.902774810791,
    "lng": 174.93354797363,
@@ -7892,7 +7987,8 @@
   {
    "id": "43117655",
    "address": "26A Finnerty Avenue",
-   "spokenAddress": "26A Finnerty Avenue",
+   "spokenAddress": "26 A Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.8937316,
    "lng": 174.9167831,
@@ -7911,8 +8007,9 @@
   },
   {
    "id": "43113922",
-   "address": "6//8 Baird Street",
-   "spokenAddress": "Unit 6/, 8 Baird Street",
+   "address": "6/8 Baird Street",
+   "spokenAddress": "Unit 6, 8 Baird Street",
+   "street": "Baird Street",
    "suburb": "Howick",
    "lat": -36.901359558105,
    "lng": 174.93251037598,
@@ -7949,8 +8046,9 @@
   },
   {
    "id": "43113920",
-   "address": "4//8 Baird Street",
-   "spokenAddress": "Unit 4/, 8 Baird Street",
+   "address": "4/8 Baird Street",
+   "spokenAddress": "Unit 4, 8 Baird Street",
+   "street": "Baird Street",
    "suburb": "Howick",
    "lat": -36.901359558105,
    "lng": 174.93251037598,
@@ -7986,9 +8084,49 @@
    "url": "https://www.realestate.co.nz/43113920/residential/sale/4-8-baird-street-howick"
   },
   {
+   "id": "43113917",
+   "address": "2/8 Baird Street",
+   "spokenAddress": "Unit 2, 8 Baird Street",
+   "street": "Baird Street",
+   "suburb": "Howick",
+   "lat": -36.901371002197,
+   "lng": 174.9324798584,
+   "propertyType": "apartment",
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-08-25T16:23:23+12:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-09-19T10:00:00+12:00",
+     "end": "2026-09-19T10:30:00+12:00"
+    },
+    {
+     "start": "2026-09-26T10:30:00+12:00",
+     "end": "2026-09-26T11:00:00+12:00"
+    },
+    {
+     "start": "2026-10-03T10:30:00+13:00",
+     "end": "2026-10-03T11:00:00+13:00"
+    },
+    {
+     "start": "2026-10-10T10:30:00+13:00",
+     "end": "2026-10-10T11:00:00+13:00"
+    }
+   ],
+   "headline": "Boutique Development in the Heart of Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43113917/03945508712894a043b8ffb0dc812031.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43113917/residential/sale/2-8-baird-street-howick"
+  },
+  {
    "id": "43113916",
-   "address": "1//8 Baird Street",
-   "spokenAddress": "Unit 1/, 8 Baird Street",
+   "address": "1/8 Baird Street",
+   "spokenAddress": "Unit 1, 8 Baird Street",
+   "street": "Baird Street",
    "suburb": "Howick",
    "lat": -36.901371002197,
    "lng": 174.9324798584,
@@ -8025,47 +8163,10 @@
    "url": "https://www.realestate.co.nz/43113916/residential/sale/1-8-baird-street-howick"
   },
   {
-   "id": "43113917",
-   "address": "2//8 Baird Street",
-   "spokenAddress": "Unit 2/, 8 Baird Street",
-   "suburb": "Howick",
-   "lat": -36.901371002197,
-   "lng": 174.9324798584,
-   "propertyType": "apartment",
-   "bedrooms": 1,
-   "bathrooms": 1,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-08-25T16:23:23+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-09-19T10:00:00+12:00",
-     "end": "2026-09-19T10:30:00+12:00"
-    },
-    {
-     "start": "2026-09-26T10:30:00+12:00",
-     "end": "2026-09-26T11:00:00+12:00"
-    },
-    {
-     "start": "2026-10-03T10:30:00+13:00",
-     "end": "2026-10-03T11:00:00+13:00"
-    },
-    {
-     "start": "2026-10-10T10:30:00+13:00",
-     "end": "2026-10-10T11:00:00+13:00"
-    }
-   ],
-   "headline": "Boutique Development in the Heart of Howick",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43113917/03945508712894a043b8ffb0dc812031.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43113917/residential/sale/2-8-baird-street-howick"
-  },
-  {
    "id": "43113921",
-   "address": "5//8 Baird Street",
-   "spokenAddress": "Unit 5/, 8 Baird Street",
+   "address": "5/8 Baird Street",
+   "spokenAddress": "Unit 5, 8 Baird Street",
+   "street": "Baird Street",
    "suburb": "Howick",
    "lat": -36.901359558105,
    "lng": 174.93251037598,
@@ -8102,8 +8203,9 @@
   },
   {
    "id": "43113918",
-   "address": "3//8 Baird Street",
-   "spokenAddress": "Unit 3/, 8 Baird Street",
+   "address": "3/8 Baird Street",
+   "spokenAddress": "Unit 3, 8 Baird Street",
+   "street": "Baird Street",
    "suburb": "Howick",
    "lat": -36.901371002197,
    "lng": 174.9324798584,
@@ -8140,8 +8242,9 @@
   },
   {
    "id": "43110615",
-   "address": "1//173 Wellington Street",
-   "spokenAddress": "Unit 1/, 173 Wellington Street",
+   "address": "1/173 Wellington Street",
+   "spokenAddress": "Unit 1, 173 Wellington Street",
+   "street": "Wellington Street",
    "suburb": "Howick",
    "lat": -36.903526306152,
    "lng": 174.92436218262,
@@ -8259,7 +8362,8 @@
   {
    "id": "43110489",
    "address": "26C Finnerty Avenue",
-   "spokenAddress": "26C Finnerty Avenue",
+   "spokenAddress": "26 C Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.8937316,
    "lng": 174.9167831,
@@ -8279,7 +8383,8 @@
   {
    "id": "43110432",
    "address": "70A Patons Road",
-   "spokenAddress": "70A Patons Road",
+   "spokenAddress": "70 A Patons Road",
+   "street": "Patons Road",
    "suburb": "Howick",
    "lat": -36.8949999,
    "lng": 174.9177152,
@@ -8310,7 +8415,8 @@
   {
    "id": "43109558",
    "address": "26D Finnerty Avenue",
-   "spokenAddress": "26D Finnerty Avenue",
+   "spokenAddress": "26 D Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
    "lat": -36.8937316,
    "lng": 174.9167831,
@@ -8331,6 +8437,7 @@
    "id": "43105903",
    "address": "Lot 5, 3 Libby Lane",
    "spokenAddress": "Lot 5, 3 Libby Lane",
+   "street": "Libby Lane",
    "suburb": "Howick",
    "lat": -36.900650024414,
    "lng": 174.92013549805,
@@ -8474,40 +8581,10 @@
    "url": "https://www.realestate.co.nz/43105903/residential/sale/lot-5-3-libby-lane-howick"
   },
   {
-   "id": "43105361",
-   "address": "Lot 3 / 3 Libby Lane",
-   "spokenAddress": "Lot 3 / 3 Libby Lane",
-   "suburb": "Howick",
-   "lat": -36.9006489,
-   "lng": 174.9201306,
-   "propertyType": "townhouse",
-   "bedrooms": 3,
-   "bathrooms": 2,
-   "landArea": 130,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-08-12T13:42:51+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-21T11:00:00+13:00",
-     "end": "2026-11-21T11:30:00+13:00"
-    },
-    {
-     "start": "2026-11-22T11:00:00+13:00",
-     "end": "2026-11-22T11:30:00+13:00"
-    }
-   ],
-   "headline": "Brand-New in the Heart of Howick",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43105361/bd0dc94ff04127de51c126e6ec44fa70.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43105361/residential/sale/lot-3-3-libby-lane-howick"
-  },
-  {
    "id": "43105365",
-   "address": "Lot 2 / 3 Libby Lane",
-   "spokenAddress": "Lot 2 / 3 Libby Lane",
+   "address": "Lot 2/3 Libby Lane",
+   "spokenAddress": "Lot 2, 3 Libby Lane",
+   "street": "Libby Lane",
    "suburb": "Howick",
    "lat": -36.9006489,
    "lng": 174.9201306,
@@ -8536,9 +8613,42 @@
    "url": "https://www.realestate.co.nz/43105365/residential/sale/lot-2-3-libby-lane-howick"
   },
   {
+   "id": "43105361",
+   "address": "Lot 3/3 Libby Lane",
+   "spokenAddress": "Lot 3, 3 Libby Lane",
+   "street": "Libby Lane",
+   "suburb": "Howick",
+   "lat": -36.9006489,
+   "lng": 174.9201306,
+   "propertyType": "townhouse",
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "landArea": 130,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-08-12T13:42:51+12:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-11-21T11:00:00+13:00",
+     "end": "2026-11-21T11:30:00+13:00"
+    },
+    {
+     "start": "2026-11-22T11:00:00+13:00",
+     "end": "2026-11-22T11:30:00+13:00"
+    }
+   ],
+   "headline": "Brand-New in the Heart of Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43105361/bd0dc94ff04127de51c126e6ec44fa70.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43105361/residential/sale/lot-3-3-libby-lane-howick"
+  },
+  {
    "id": "43105370",
-   "address": "Lot 1 / 3 Libby Lane",
-   "spokenAddress": "Lot 1 / 3 Libby Lane",
+   "address": "Lot 1/3 Libby Lane",
+   "spokenAddress": "Lot 1, 3 Libby Lane",
+   "street": "Libby Lane",
    "suburb": "Howick",
    "lat": -36.9006489,
    "lng": 174.9201306,
@@ -8569,7 +8679,8 @@
   {
    "id": "43104595",
    "address": "1A Eaglen Place",
-   "spokenAddress": "1A Eaglen Place",
+   "spokenAddress": "1 A Eaglen Place",
+   "street": "Eaglen Place",
    "suburb": "Howick",
    "lat": -36.9054091,
    "lng": 174.9223265,
@@ -8601,6 +8712,7 @@
    "id": "43103488",
    "address": "2/59 Howe Street",
    "spokenAddress": "Unit 2, 59 Howe Street",
+   "street": "Howe Street",
    "suburb": "Howick",
    "lat": -36.8964512,
    "lng": 174.926091,
@@ -8627,6 +8739,7 @@
    "id": "43102908",
    "address": "8 Baird Street",
    "spokenAddress": "8 Baird Street",
+   "street": "Baird Street",
    "suburb": "Howick",
    "lat": -36.901348114014,
    "lng": 174.93251037598,
@@ -8663,8 +8776,9 @@
   },
   {
    "id": "43102803",
-   "address": "64C  Union Road",
-   "spokenAddress": "64C  Union Road",
+   "address": "64C Union Road",
+   "spokenAddress": "64 C Union Road",
+   "street": "Union Road",
    "suburb": "Howick",
    "lat": -36.905818939209,
    "lng": 174.9261932373,
@@ -8749,6 +8863,7 @@
    "id": "43098922",
    "address": "6/39 Ridge Road",
    "spokenAddress": "Unit 6, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8923625,
    "lng": 174.9254006,
@@ -8779,6 +8894,7 @@
    "id": "43098911",
    "address": "4/39 Ridge Road",
    "spokenAddress": "Unit 4, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8923625,
    "lng": 174.9254006,
@@ -8809,6 +8925,7 @@
    "id": "43098904",
    "address": "1/39 Ridge Road",
    "spokenAddress": "Unit 1, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8923625,
    "lng": 174.9254006,
@@ -8837,8 +8954,9 @@
   },
   {
    "id": "43097814",
-   "address": "Lot 4//43 O'Halloran Road",
-   "spokenAddress": "Unit Lot 4/, 43 O'Halloran Road",
+   "address": "Lot 4/43 O'Halloran Road",
+   "spokenAddress": "Lot 4, 43 O'Halloran Road",
+   "street": "O'Halloran Road",
    "suburb": "Howick",
    "lat": -36.894886016846,
    "lng": 174.92066955566,
@@ -9316,8 +9434,9 @@
   },
   {
    "id": "43097812",
-   "address": "Lot 3//43 O'Halloran Road",
-   "spokenAddress": "Unit Lot 3/, 43 O'Halloran Road",
+   "address": "Lot 3/43 O'Halloran Road",
+   "spokenAddress": "Lot 3, 43 O'Halloran Road",
+   "street": "O'Halloran Road",
    "suburb": "Howick",
    "lat": -36.894886016846,
    "lng": 174.92066955566,
@@ -9798,6 +9917,7 @@
    "id": "43097750",
    "address": "78 Cook Street",
    "spokenAddress": "78 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.898554,
    "lng": 174.934475,
@@ -9816,8 +9936,9 @@
   },
   {
    "id": "43097276",
-   "address": "Lot 3//38 Andrew Road",
-   "spokenAddress": "Unit Lot 3/, 38 Andrew Road",
+   "address": "Lot 3/38 Andrew Road",
+   "spokenAddress": "Lot 3, 38 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.90571975708,
    "lng": 174.92282104492,
@@ -9954,8 +10075,9 @@
   },
   {
    "id": "43097277",
-   "address": "Lot 4//38 Andrew Road",
-   "spokenAddress": "Unit Lot 4/, 38 Andrew Road",
+   "address": "Lot 4/38 Andrew Road",
+   "spokenAddress": "Lot 4, 38 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.90571975708,
    "lng": 174.92282104492,
@@ -10032,8 +10154,9 @@
   },
   {
    "id": "43097275",
-   "address": "Lot 2//38 Andrew Road",
-   "spokenAddress": "Unit Lot 2/, 38 Andrew Road",
+   "address": "Lot 2/38 Andrew Road",
+   "spokenAddress": "Lot 2, 38 Andrew Road",
+   "street": "Andrew Road",
    "suburb": "Howick",
    "lat": -36.90571975708,
    "lng": 174.92282104492,
@@ -10112,6 +10235,7 @@
    "id": "43096888",
    "address": "34 Angelo Avenue",
    "spokenAddress": "34 Angelo Avenue",
+   "street": "Angelo Avenue",
    "suburb": "Howick",
    "lat": -36.8966343,
    "lng": 174.9131417,
@@ -10142,8 +10266,9 @@
   },
   {
    "id": "43096540",
-   "address": "Lot 5//39 Ridge Road",
-   "spokenAddress": "Unit Lot 5/, 39 Ridge Road",
+   "address": "Lot 5/39 Ridge Road",
+   "spokenAddress": "Lot 5, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.892360687256,
    "lng": 174.92539978027,
@@ -10163,7 +10288,8 @@
   {
    "id": "43095594",
    "address": "46B Elliot Street",
-   "spokenAddress": "46B Elliot Street",
+   "spokenAddress": "46 B Elliot Street",
+   "street": "Elliot Street",
    "suburb": "Howick",
    "lat": -36.899524688721,
    "lng": 174.92393493652,
@@ -10226,7 +10352,8 @@
   {
    "id": "43094822",
    "address": "Lot 6/129 Cook Street",
-   "spokenAddress": "Lot 6/129 Cook Street",
+   "spokenAddress": "Lot 6, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.902774810791,
    "lng": 174.93354797363,
@@ -10337,6 +10464,7 @@
    "id": "43093438",
    "address": "G02/1 Willoughby Avenue",
    "spokenAddress": "Unit G02, 1 Willoughby Avenue",
+   "street": "Willoughby Avenue",
    "suburb": "Howick",
    "lat": -36.8975835,
    "lng": 174.9122574,
@@ -10356,7 +10484,8 @@
   {
    "id": "43089432",
    "address": "Lot 3/129 Cook Street",
-   "spokenAddress": "Lot 3/129 Cook Street",
+   "spokenAddress": "Lot 3, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.902774810791,
    "lng": 174.93354797363,
@@ -10423,6 +10552,7 @@
    "id": "43089158",
    "address": "125 Ridge Road",
    "spokenAddress": "125 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8973396,
    "lng": 174.9207342,
@@ -10467,8 +10597,9 @@
   },
   {
    "id": "43088199",
-   "address": "Lot 3//39 Ridge Road",
-   "spokenAddress": "Unit Lot 3/, 39 Ridge Road",
+   "address": "Lot 3/39 Ridge Road",
+   "spokenAddress": "Lot 3, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.892360687256,
    "lng": 174.92539978027,
@@ -10489,6 +10620,7 @@
    "id": "43087527",
    "address": "7/78 Cook Street",
    "spokenAddress": "Unit 7, 78 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.898554,
    "lng": 174.934475,
@@ -10508,7 +10640,8 @@
   {
    "id": "43086739",
    "address": "41E Nelson Street",
-   "spokenAddress": "41E Nelson Street",
+   "spokenAddress": "41 E Nelson Street",
+   "street": "Nelson Street",
    "suburb": "Howick",
    "lat": -36.8976883,
    "lng": 174.9229448,
@@ -10570,8 +10703,9 @@
   },
   {
    "id": "43084484",
-   "address": "Lot 2//39 Ridge Road",
-   "spokenAddress": "Unit Lot 2/, 39 Ridge Road",
+   "address": "Lot 2/39 Ridge Road",
+   "spokenAddress": "Lot 2, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.892360687256,
    "lng": 174.92539978027,
@@ -10591,7 +10725,8 @@
   {
    "id": "43083323",
    "address": "Lot 2/129 Cook Street",
-   "spokenAddress": "Lot 2/129 Cook Street",
+   "spokenAddress": "Lot 2, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.902774810791,
    "lng": 174.93354797363,
@@ -10712,8 +10847,9 @@
   },
   {
    "id": "43082642",
-   "address": "Lot 7, 129 Cook Street",
+   "address": "Lot 7/129 Cook Street",
    "spokenAddress": "Lot 7, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027732,
    "lng": 174.9335474,
@@ -10732,8 +10868,9 @@
   },
   {
    "id": "43082638",
-   "address": "Lot 6, 129 Cook Street",
+   "address": "Lot 6/129 Cook Street",
    "spokenAddress": "Lot 6, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027732,
    "lng": 174.9335474,
@@ -10752,8 +10889,9 @@
   },
   {
    "id": "43082635",
-   "address": "Lot 5, 129 Cook Street",
+   "address": "Lot 5/129 Cook Street",
    "spokenAddress": "Lot 5, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027732,
    "lng": 174.9335474,
@@ -10772,8 +10910,9 @@
   },
   {
    "id": "43082633",
-   "address": "Lot 4, 129 Cook Street",
+   "address": "Lot 4/129 Cook Street",
    "spokenAddress": "Lot 4, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027732,
    "lng": 174.9335474,
@@ -10792,8 +10931,9 @@
   },
   {
    "id": "43082631",
-   "address": "Lot 3, 129 Cook Street",
+   "address": "Lot 3/129 Cook Street",
    "spokenAddress": "Lot 3, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027732,
    "lng": 174.9335474,
@@ -10812,8 +10952,9 @@
   },
   {
    "id": "43082630",
-   "address": "Lot 2, 129 Cook Street",
+   "address": "Lot 2/129 Cook Street",
    "spokenAddress": "Lot 2, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027732,
    "lng": 174.9335474,
@@ -10832,8 +10973,9 @@
   },
   {
    "id": "43082627",
-   "address": "Lot 1, 129 Cook Street",
+   "address": "Lot 1/129 Cook Street",
    "spokenAddress": "Lot 1, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9027732,
    "lng": 174.9335474,
@@ -10853,7 +10995,8 @@
   {
    "id": "43081221",
    "address": "Lot 7/129 Cook Street",
-   "spokenAddress": "Lot 7/129 Cook Street",
+   "spokenAddress": "Lot 7, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.902774810791,
    "lng": 174.93354797363,
@@ -10991,7 +11134,8 @@
   {
    "id": "43081220",
    "address": "Lot 1/129 Cook Street",
-   "spokenAddress": "Lot 1/129 Cook Street",
+   "spokenAddress": "Lot 1, 129 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.902774810791,
    "lng": 174.93354797363,
@@ -11105,7 +11249,8 @@
   {
    "id": "43080632",
    "address": "10/53 Drake Street",
-   "spokenAddress": "10/53 Drake Street",
+   "spokenAddress": "Unit 10, 53 Drake Street",
+   "street": "Drake Street",
    "suburb": "Howick",
    "lat": -36.8992429,
    "lng": 174.9314214,
@@ -11124,8 +11269,9 @@
   },
   {
    "id": "43079914",
-   "address": "Lot 4//39 Ridge Road",
-   "spokenAddress": "Unit Lot 4/, 39 Ridge Road",
+   "address": "Lot 4/39 Ridge Road",
+   "spokenAddress": "Lot 4, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.892360687256,
    "lng": 174.92539978027,
@@ -11144,8 +11290,9 @@
   },
   {
    "id": "43075701",
-   "address": "Lot 1//39 Ridge Road",
-   "spokenAddress": "Unit Lot 1/, 39 Ridge Road",
+   "address": "Lot 1/39 Ridge Road",
+   "spokenAddress": "Lot 1, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.892360687256,
    "lng": 174.92539978027,
@@ -11166,6 +11313,7 @@
    "id": "43070822",
    "address": "4/78 Cook Street",
    "spokenAddress": "Unit 4, 78 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.898554,
    "lng": 174.934475,
@@ -11184,8 +11332,9 @@
   },
   {
    "id": "43069368",
-   "address": "Lots 1-6//39 Ridge Road",
-   "spokenAddress": "Unit Lots 1-6/, 39 Ridge Road",
+   "address": "Lots 1-6/39 Ridge Road",
+   "spokenAddress": "Lots 1 to 6, 39 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.892360687256,
    "lng": 174.92539978027,
@@ -11206,6 +11355,7 @@
    "id": "43067473",
    "address": "1/78 Cook Street",
    "spokenAddress": "Unit 1, 78 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.898554,
    "lng": 174.934475,
@@ -11232,6 +11382,7 @@
    "id": "43056635",
    "address": "2/127 Ridge Road",
    "spokenAddress": "Unit 2, 127 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8976093,
    "lng": 174.9205334,
@@ -11251,7 +11402,8 @@
   {
    "id": "43048751",
    "address": "Lots 1 & 4/54 Rodney Street",
-   "spokenAddress": "Unit Lots 1 & 4, 54 Rodney Street",
+   "spokenAddress": "Lots 1 and 4, 54 Rodney Street",
+   "street": "Rodney Street",
    "suburb": "Howick",
    "lat": -36.90372467041,
    "lng": 174.92831420898,
@@ -11541,7 +11693,8 @@
   {
    "id": "43048672",
    "address": "17A Patons Road",
-   "spokenAddress": "17A Patons Road",
+   "spokenAddress": "17 A Patons Road",
+   "street": "Patons Road",
    "suburb": "Howick",
    "lat": -36.8921357,
    "lng": 174.9205939,
@@ -11563,7 +11716,8 @@
   {
    "id": "43038602",
    "address": "19A & D Vida Place",
-   "spokenAddress": "19A & D Vida Place",
+   "spokenAddress": "19 A and D Vida Place",
+   "street": "Vida Place",
    "suburb": "Howick",
    "lat": -36.8955259,
    "lng": 174.9191865,
@@ -11591,7 +11745,8 @@
   {
    "id": "43009464",
    "address": "1-8/134 Wellington Street",
-   "spokenAddress": "Unit 1-8, 134 Wellington Street",
+   "spokenAddress": "Units 1 to 8, 134 Wellington Street",
+   "street": "Wellington Street",
    "suburb": "Howick",
    "lat": -36.9002407,
    "lng": 174.9266604,
@@ -11616,8 +11771,9 @@
   },
   {
    "id": "43008926",
-   "address": "2/14  Freyberg Place",
-   "spokenAddress": "2/14  Freyberg Place",
+   "address": "2/14 Freyberg Place",
+   "spokenAddress": "Unit 2, 14 Freyberg Place",
+   "street": "Freyberg Place",
    "suburb": "Howick",
    "lat": -36.895732879639,
    "lng": 174.91520690918,
@@ -11651,8 +11807,9 @@
   },
   {
    "id": "43008925",
-   "address": "1/14  Freyberg Place",
-   "spokenAddress": "1/14  Freyberg Place",
+   "address": "1/14 Freyberg Place",
+   "spokenAddress": "Unit 1, 14 Freyberg Place",
+   "street": "Freyberg Place",
    "suburb": "Howick",
    "lat": -36.89567565918,
    "lng": 174.91514587402,
@@ -11716,6 +11873,7 @@
    "id": "43008427",
    "address": "3/78 Cook Street",
    "spokenAddress": "Unit 3, 78 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.898554,
    "lng": 174.934475,
@@ -11736,6 +11894,7 @@
    "id": "42985447",
    "address": "7/44 Drake Street",
    "spokenAddress": "Unit 7, 44 Drake Street",
+   "street": "Drake Street",
    "suburb": "Howick",
    "lat": -36.9002042,
    "lng": 174.9317643,
@@ -11757,6 +11916,7 @@
    "id": "42985446",
    "address": "2/44 Drake Street",
    "spokenAddress": "Unit 2, 44 Drake Street",
+   "street": "Drake Street",
    "suburb": "Howick",
    "lat": -36.9002042,
    "lng": 174.9317643,
@@ -11778,6 +11938,7 @@
    "id": "42973419",
    "address": "16 Bacot Place",
    "spokenAddress": "16 Bacot Place",
+   "street": "Bacot Place",
    "suburb": "Howick",
    "lat": -36.8931811,
    "lng": 174.9179455,
@@ -11800,6 +11961,7 @@
    "id": "42957889",
    "address": "6/61 Ridge Road",
    "spokenAddress": "Unit 6, 61 Ridge Road",
+   "street": "Ridge Road",
    "suburb": "Howick",
    "lat": -36.8937883,
    "lng": 174.9233697,
@@ -11821,6 +11983,7 @@
    "id": "42941385",
    "address": "9/58 Gibraltar Street",
    "spokenAddress": "Unit 9, 58 Gibraltar Street",
+   "street": "Gibraltar Street",
    "suburb": "Howick",
    "lat": -36.9027386,
    "lng": 174.9285671,
@@ -11841,6 +12004,7 @@
    "id": "42932970",
    "address": "1 Willoughby Avenue",
    "spokenAddress": "1 Willoughby Avenue",
+   "street": "Willoughby Avenue",
    "suburb": "Howick",
    "lat": -36.8975835,
    "lng": 174.9122574,
@@ -11872,7 +12036,8 @@
   {
    "id": "42930396",
    "address": "Apt 17/1 Willoughby Avenue",
-   "spokenAddress": "Unit Apt 17, 1 Willoughby Avenue",
+   "spokenAddress": "Apartment 17, 1 Willoughby Avenue",
+   "street": "Willoughby Avenue",
    "suburb": "Howick",
    "lat": -36.8975835,
    "lng": 174.9122574,
@@ -11892,7 +12057,8 @@
   {
    "id": "42903250",
    "address": "9 & 9A Sherie Place",
-   "spokenAddress": "9 & 9A Sherie Place",
+   "spokenAddress": "9 and 9 A Sherie Place",
+   "street": "Sherie Place",
    "suburb": "Howick",
    "lat": -36.9019019,
    "lng": 174.921874,
@@ -11923,7 +12089,8 @@
   {
    "id": "42864279",
    "address": "Lot 1 & 2/99 Cook Street",
-   "spokenAddress": "Unit Lot 1 & 2, 99 Cook Street",
+   "spokenAddress": "Lot 1 and 2, 99 Cook Street",
+   "street": "Cook Street",
    "suburb": "Howick",
    "lat": -36.9007507,
    "lng": 174.9342958,
@@ -11944,6 +12111,7 @@
    "id": "42649198",
    "address": "19 Drake Street",
    "spokenAddress": "19 Drake Street",
+   "street": "Drake Street",
    "suburb": "Howick",
    "lat": -36.900875,
    "lng": 174.933149,

@@ -65,6 +65,8 @@
   .parked .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px; }
   .parked .kicker { color: var(--accent); font-size: 14px; font-weight: 700; }
   .parked .paddr { font-size: 22px; font-weight: 700; }
+  .parked .pprice { font-size: 24px; font-weight: 700; color: var(--primary); }
+  @media (prefers-color-scheme: dark) { .parked .pprice { color: var(--accent); } }
   .parked .pmeta { color: var(--muted); }
   .parked .phead { margin-top: 4px; }
   .parked .actions { display: grid; grid-template-columns: 2fr 1fr; gap: 10px; margin-top: 12px; }
@@ -150,7 +152,7 @@
     <span class="product">Drive-by</span>
   </header>
   <div class="status">
-    <span><span class="dot" id="dot"></span><b id="srcText">Not tracking</b> <span id="acc"></span></span>
+    <span><span class="dot" id="dot"></span><b id="srcText">Not tracking</b> <span id="street"></span> <span id="acc"></span></span>
     <span id="speed"></span>
   </div>
 
@@ -171,6 +173,7 @@
     <div class="body">
       <span class="kicker">You've stopped near</span>
       <span class="paddr" id="pkAddr"></span>
+      <span class="pprice" id="pkPrice"></span>
       <span class="pmeta" id="pkMeta"></span>
       <span class="phead" id="pkHead"></span>
       <div class="actions">
@@ -435,10 +438,71 @@ function onPosition(p) {
   else if (distance(S.anchor, p) > 10) { if (!S.gpsHeading) S.heading = bearing(S.anchor, p); S.anchor = p; }
 
   S.pos = p;
+  if (S.source === "gps") S.lastFixAt = Date.now();
+  updateStreet(p);
   updateParked(p);
   if (S.recording && S.source === "gps") S.track.push([+p.lat.toFixed(6), +p.lng.toFixed(6)]);
   evaluate();
   render();
+}
+
+/* ========================== Which street am I on? ========================== */
+// roads.json (built by build_roads.py from OpenStreetMap) lets us snap the car to a street,
+// so only homes on that street are read out, not the ones backing onto it from the next road.
+const normStreet = s => (s || "").toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
+const streetOf = l => normStreet(l.street || l.address.replace(/^.*?\d+[A-Za-z]?\s+/, ""));
+const ROADS = { segs: [], grid: new Map(), CELL: 0.002, loaded: false };
+const cellKey = (lat, lng) => `${Math.floor(lat / ROADS.CELL)}:${Math.floor(lng / ROADS.CELL)}`;
+
+function indexRoads(ways) {
+  for (const w of ways) {
+    const name = normStreet(w.n);
+    for (let i = 1; i < w.c.length; i++) {
+      const a = { lat: w.c[i - 1][0], lng: w.c[i - 1][1] }, b = { lat: w.c[i][0], lng: w.c[i][1] };
+      const seg = { name, label: w.n, a, b, brg: bearing(a, b) };
+      const keys = new Set([cellKey(a.lat, a.lng), cellKey(b.lat, b.lng), cellKey((a.lat + b.lat) / 2, (a.lng + b.lng) / 2)]);
+      for (const k of keys) { if (!ROADS.grid.has(k)) ROADS.grid.set(k, []); ROADS.grid.get(k).push(seg); }
+      ROADS.segs.push(seg);
+    }
+  }
+  ROADS.loaded = ROADS.segs.length > 0;
+}
+
+function distToSegment(p, a, b) { // metres, flat-earth approximation (fine at street scale)
+  const kx = 111320 * Math.cos(toRad(p.lat)), ky = 110540;
+  const ax = (a.lng - p.lng) * kx, ay = (a.lat - p.lat) * ky, bx = (b.lng - p.lng) * kx, by = (b.lat - p.lat) * ky;
+  const dx = bx - ax, dy = by - ay, len2 = dx * dx + dy * dy;
+  const t = len2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2)) : 0;
+  return Math.hypot(ax + t * dx, ay + t * dy);
+}
+
+function nearestStreet(p, heading) {
+  const r = Math.floor(p.lat / ROADS.CELL), c = Math.floor(p.lng / ROADS.CELL);
+  let best = null;
+  for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) {
+    for (const seg of ROADS.grid.get(`${r + i}:${c + j}`) || []) {
+      const d = distToSegment(p, seg.a, seg.b);
+      if (d > 35) continue;
+      let score = d;
+      if (heading != null) { // prefer roads pointing the way you're driving (helps at junctions)
+        const diff = Math.abs(((heading - seg.brg + 540) % 360) - 180);
+        score += (Math.min(diff, 180 - diff) / 90) * 20;
+      }
+      if (!best || score < best.score) best = { score, seg };
+    }
+  }
+  return best?.seg || null;
+}
+
+function updateStreet(p) {
+  if (!ROADS.loaded) return;
+  const seg = nearestStreet(p, S.heading);
+  if (!seg) { if (Date.now() - (S.streetSeenAt || 0) > 10000) { S.street = null; S.streetLabel = ""; } return; }
+  S.streetSeenAt = Date.now();
+  if (seg.name === S.street) { S.streetPending = null; return; }
+  // switch only after two fixes agree, so junctions don't make it flicker
+  if (S.streetPending === seg.name || !S.street) { S.street = seg.name; S.streetLabel = seg.label; S.streetPending = null; }
+  else S.streetPending = seg.name;
 }
 
 /* ========================== Stopped near a listing ========================== */
@@ -464,16 +528,37 @@ function updateParked(p) {
   }
   if (S.parked || !isStationary(p)) return;
 
-  const hit = LISTINGS.filter(matches)
+  let hit = LISTINGS.filter(matches)
+    .filter(l => !S.street || streetOf(l) === S.street)
     .map(l => ({ l, d: distance(p, l) }))
     .filter(c => c.d <= PARK_RADIUS)
     .sort((a, b) => a.d - b.d)[0];
+  // Pulled over a little short of the home that was just read out? Show that one.
+  if (!hit && S.lastBriefed && Date.now() - S.lastBriefed.at < 90000 && distance(p, S.lastBriefed.l) <= 150) {
+    hit = { l: S.lastBriefed.l, d: distance(p, S.lastBriefed.l) };
+  }
   if (!hit) return;
   S.parked = hit.l; S.parkedAt = p;
   if (!S.parkedSpoken.has(hit.l.id)) {
     S.parkedSpoken.add(hit.l.id);
     speech.say(`You've stopped near ${hit.l.spokenAddress || hit.l.address}. The listing is on screen.`);
   }
+}
+
+function cardPrice(l) {
+  const s = l.saleMethod || {};
+  const when = iso => {
+    if (!iso || isNaN(new Date(iso))) return "";
+    const d = new Date(iso);
+    const day = d.toLocaleDateString("en-NZ", { weekday: "short", day: "numeric", month: "short" });
+    return d.getHours() || d.getMinutes() ? `${day}, ${spokenTime(iso)}` : day;
+  };
+  const label = { auction: "Auction", deadline: "Deadline sale", tender: "Tender" }[s.type];
+  if (label) return [label, when(s.date)].filter(Boolean).join(" · ");
+  if ((s.type === "asking" || s.type === "enquiriesOver") && s.price) {
+    return `${s.type === "enquiriesOver" ? "Enquiries over " : ""}$${s.price.toLocaleString("en-NZ")}`;
+  }
+  return l.priceDisplay || shortSale(s) || "Price on request";
 }
 
 function renderParked() {
@@ -487,8 +572,9 @@ function renderParked() {
   img.hidden = !l.photo;
   if (l.photo) { img.src = l.photo; img.alt = `Photo of ${l.address}`; img.onerror = () => { img.hidden = true; }; }
   $("pkAddr").textContent = l.address + (l.suburb ? `, ${l.suburb}` : "");
+  $("pkPrice").textContent = cardPrice(l);
   $("pkMeta").textContent = [l.bedrooms && `${l.bedrooms} bed`, l.bathrooms && `${l.bathrooms} bath`,
-    l.landArea && `${l.landArea.toLocaleString("en-NZ")} m²`, l.priceDisplay || shortSale(l.saleMethod)].filter(Boolean).join(" · ");
+    l.landArea && `${l.landArea.toLocaleString("en-NZ")} m²`].filter(Boolean).join(" · ");
   $("pkHead").textContent = l.headline || "";
   $("pkHead").hidden = !l.headline;
   const link = $("pkLink");
@@ -501,7 +587,8 @@ function candidates() {
   return LISTINGS.filter(matches).map(l => {
     const d = distance(S.pos, l);
     const rel = S.heading == null ? null : relative(bearing(S.pos, l), S.heading);
-    return { l, d, rel };
+    const sameStreet = !S.street || streetOf(l) === S.street;
+    return { l, d, rel, sameStreet };
   }).sort((a, b) => a.d - b.d);
 }
 
@@ -512,7 +599,9 @@ function evaluate() {
   for (const c of candidates()) {
     if (S.announced.has(c.l.id) || c.d > S.trigger) continue;
     if (c.rel != null && Math.abs(c.rel) > 110) continue; // already behind you
+    if (!c.sameStreet) continue; // on the next road over: you can't get to it from here
     S.announced.add(c.l.id);
+    S.lastBriefed = { l: c.l, at: Date.now() };
     S.lastSaid = briefing(c.l, c.rel, c.d);
     speech.say(S.lastSaid);
     break; // one new briefing per position update
@@ -538,6 +627,7 @@ function render() {
   const live = S.source !== "off";
   $("dot").className = "dot" + (S.source === "gps" ? " live" : S.source === "sim" ? " sim" : "");
   $("srcText").textContent = { off: "Not tracking", gps: "GPS", sim: "Simulating" }[S.source];
+  $("street").textContent = S.source !== "off" && S.streetLabel ? `on ${S.streetLabel}` : "";
   $("acc").textContent = S.pos?.accuracy != null && S.source === "gps" ? `±${Math.round(S.pos.accuracy)} m` : "";
   $("speed").textContent = live && S.pos?.speed != null ? `${Math.round(S.pos.speed * 3.6)} km/h` : "";
 
@@ -635,10 +725,17 @@ function startSim() {
   keepAwake();
 }
 
+setInterval(() => {
+  if (S.source !== "gps" || !S.pos || Date.now() - (S.lastFixAt || 0) < 2500) return;
+  updateParked({ ...S.pos, speed: 0 }); // no new fix lately: the phone thinks we haven't moved
+  render();
+}, 1000);
+
 function stopAll() {
   if (S.watchId != null) navigator.geolocation.clearWatch(S.watchId);
   clearInterval(S.simTimer);
   S.watchId = null; S.simTimer = null; S.source = "off"; S.simPaused = false; S.history = [];
+  S.street = null; S.streetLabel = ""; S.streetPending = null;
   S.wakeLock?.release?.().catch(() => {}); S.wakeLock = null;
 }
 
@@ -682,7 +779,16 @@ async function loadListings() {
   }
   render();
 }
-loadListings();
+async function loadRoads() {
+  try {
+    const res = await fetch("roads.json");
+    if (!res.ok) throw new Error(res.status);
+    indexRoads((await res.json()).ways || []);
+  } catch { /* optional: without it, homes on nearby streets can be read out too */ }
+  const info = $("dataInfo");
+  if (ROADS.loaded && info.textContent) info.textContent += `. Street data © OpenStreetMap contributors.`;
+}
+loadListings().then(loadRoads);
 
 $("voiceSel").onchange = e => { speech.setVoice(+e.target.value); speech.interrupt(previewText()); };
 $("rateSel").value = String(speech.rate);
