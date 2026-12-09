@@ -408,7 +408,7 @@ const speech = {
   },
   unlock() { // must run inside a tap on Android Chrome
     if (this.unlocked) return; this.unlocked = true;
-    speechSynthesis.cancel(); this.say("Ready lets go Clint");
+    speechSynthesis.cancel(); this.say("Ready... lets go Clint");
   },
 };
 
