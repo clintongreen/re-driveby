@@ -345,17 +345,21 @@ function extraSentence(l) {
   if (l.highlight) return l.highlight.charAt(0).toUpperCase() + l.highlight.slice(1) + ".";
   return null;
 }
-function briefing(l, rel, d) {
-  const opener = { left: "Coming up on your left", right: "Coming up on your right", ahead: "Just ahead" }[sideOf(rel, d)] || "Nearby";
+// The listings API uses 0 or 1 m² as a placeholder; anything this small isn't a real land area.
+const landOf = l => (l.landArea >= 50 && l.propertyType !== "apartment") ? l.landArea : null;
+
+function briefing(l, rel, d, side) {
+  const opener = { left: "Coming up on your left", right: "Coming up on your right", ahead: "Coming up" }[side || sideOf(rel, d)] || "Nearby";
+  const land = landOf(l);
   let headline;
   if (l.propertyType === "section" || !l.bedrooms) {
-    headline = l.landArea ? `${l.landArea.toLocaleString("en-NZ")} square metre ${l.propertyType || "property"}` : `${l.propertyType || "property"} for sale`;
+    headline = land ? `${land.toLocaleString("en-NZ")} square metre ${l.propertyType || "property"}` : `${l.propertyType || "property"} for sale`;
     headline = headline.charAt(0).toUpperCase() + headline.slice(1);
   } else {
     headline = `${l.bedrooms}-bedroom`;
     if (l.bathrooms) headline += `, ${l.bathrooms}-bathroom`;
     headline += ` ${l.propertyType || "home"}`;
-    if (l.landArea) headline += ` on ${l.landArea.toLocaleString("en-NZ")} square metres`;
+    if (land) headline += ` on ${land.toLocaleString("en-NZ")} square metres`;
   }
   return [`${opener}, ${l.spokenAddress || l.address}.`, headline + ".", saleSentence(l.saleMethod), extraSentence(l)]
     .filter(Boolean).join(" ");
@@ -408,7 +412,7 @@ const speech = {
   },
   unlock() { // must run inside a tap on Android Chrome
     if (this.unlocked) return; this.unlocked = true;
-    speechSynthesis.cancel(); this.say("Ready... lets go Clint");
+    speechSynthesis.cancel(); this.say("Ready... Let's go Clint");
   },
 };
 
@@ -451,7 +455,7 @@ function onPosition(p) {
 // so only homes on that street are read out, not the ones backing onto it from the next road.
 const normStreet = s => (s || "").toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
 const streetOf = l => normStreet(l.street || l.address.replace(/^.*?\d+[A-Za-z]?\s+/, ""));
-const ROADS = { segs: [], grid: new Map(), CELL: 0.002, loaded: false };
+const ROADS = { segs: [], grid: new Map(), byStreet: {}, CELL: 0.002, loaded: false };
 const cellKey = (lat, lng) => `${Math.floor(lat / ROADS.CELL)}:${Math.floor(lng / ROADS.CELL)}`;
 
 function indexRoads(ways) {
@@ -460,12 +464,54 @@ function indexRoads(ways) {
     for (let i = 1; i < w.c.length; i++) {
       const a = { lat: w.c[i - 1][0], lng: w.c[i - 1][1] }, b = { lat: w.c[i][0], lng: w.c[i][1] };
       const seg = { name, label: w.n, a, b, brg: bearing(a, b) };
+      (ROADS.byStreet[name] ||= []).push(seg);
       const keys = new Set([cellKey(a.lat, a.lng), cellKey(b.lat, b.lng), cellKey((a.lat + b.lat) / 2, (a.lng + b.lng) / 2)]);
       for (const k of keys) { if (!ROADS.grid.has(k)) ROADS.grid.set(k, []); ROADS.grid.get(k).push(seg); }
       ROADS.segs.push(seg);
     }
   }
   ROADS.loaded = ROADS.segs.length > 0;
+}
+
+// Where each home sits relative to its own street: the nearest point on the street (q), the
+// street's direction there (brg), and which side of that direction the home is on.
+function placeOnStreet(l) {
+  const segs = ROADS.byStreet[streetOf(l)];
+  if (!segs) return null;
+  const kx = 111320 * Math.cos(toRad(l.lat)), ky = 110540;
+  let best = null;
+  for (const s of segs) {
+    const ax = (s.a.lng - l.lng) * kx, ay = (s.a.lat - l.lat) * ky;
+    const bx = (s.b.lng - l.lng) * kx, by = (s.b.lat - l.lat) * ky;
+    const dx = bx - ax, dy = by - ay, len2 = dx * dx + dy * dy || 1e-9;
+    const t = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2));
+    const off = Math.hypot(ax + t * dx, ay + t * dy);
+    if (!best || off < best.off) {
+      const cross = dx * -ay - dy * -ax; // > 0: home is to the left of a→b
+      best = { off, brg: s.brg, sideOfSeg: cross > 0 ? "left" : "right",
+               q: { lat: s.a.lat + (s.b.lat - s.a.lat) * t, lng: s.a.lng + (s.b.lng - s.a.lng) * t } };
+    }
+  }
+  return best && best.off <= 80 ? best : null; // further than 80 m: probably not really on this street
+}
+
+function placeListings() { for (const l of LISTINGS) l._place = placeOnStreet(l); }
+
+// Which side the driver will see the home on. Uses the street's shape rather than a straight
+// line from the car, so GPS heading wobble and curving roads don't flip it.
+function roadSide(c) {
+  const p = c.l._place;
+  if (!p) return sideOf(c.rel, c.d); // no street data for this home: fall back to the old estimate
+  if (p.off < 8) return "ahead";    // position is on the road itself: don't guess a side
+  // Direction of travel along the street at the home: the car is driving towards the nearest
+  // point on the road (q), which stays reliable on bends; very close up, use the heading.
+  // Once you've passed that point it's behind you, so fall back to the heading.
+  const toQ = distance(S.pos, p.q), brgQ = bearing(S.pos, p.q);
+  const qAhead = S.heading == null || Math.abs(relative(brgQ, S.heading)) < 90;
+  const travel = toQ > 20 && qAhead ? brgQ : S.heading;
+  if (travel == null) return sideOf(c.rel, c.d);
+  const forward = Math.abs(relative(p.brg, travel)) <= 90;
+  return forward ? p.sideOfSeg : (p.sideOfSeg === "left" ? "right" : "left");
 }
 
 function distToSegment(p, a, b) { // metres, flat-earth approximation (fine at street scale)
@@ -574,7 +620,7 @@ function renderParked() {
   $("pkAddr").textContent = l.address + (l.suburb ? `, ${l.suburb}` : "");
   $("pkPrice").textContent = cardPrice(l);
   $("pkMeta").textContent = [l.bedrooms && `${l.bedrooms} bed`, l.bathrooms && `${l.bathrooms} bath`,
-    l.landArea && `${l.landArea.toLocaleString("en-NZ")} m²`].filter(Boolean).join(" · ");
+    landOf(l) && `${landOf(l).toLocaleString("en-NZ")} m²`].filter(Boolean).join(" · ");
   $("pkHead").textContent = l.headline || "";
   $("pkHead").hidden = !l.headline;
   const link = $("pkLink");
@@ -602,7 +648,8 @@ function evaluate() {
     if (!c.sameStreet) continue; // on the next road over: you can't get to it from here
     S.announced.add(c.l.id);
     S.lastBriefed = { l: c.l, at: Date.now() };
-    S.lastSaid = briefing(c.l, c.rel, c.d);
+    c.side = roadSide(c);
+    S.lastSaid = briefing(c.l, c.rel, c.d, c.side);
     speech.say(S.lastSaid);
     break; // one new briefing per position update
   }
@@ -656,7 +703,7 @@ function render() {
 
   $("nearby").innerHTML = list.length
     ? list.slice(0, 6).map(c => {
-        const side = sideOf(c.rel, c.d);
+        const side = roadSide(c);
         const spoken = S.announced.has(c.l.id);
         return `<li class="${spoken ? "spoken" : ""}"><span>${esc(c.l.address)}${side ? `, ${side}` : ""}${spoken ? " (read out)" : ""}</span><span class="d">${fmtDist(c.d)}</span></li>`;
       }).join("")
@@ -784,6 +831,7 @@ async function loadRoads() {
     const res = await fetch("roads.json");
     if (!res.ok) throw new Error(res.status);
     indexRoads((await res.json()).ways || []);
+    placeListings();
   } catch { /* optional: without it, homes on nearby streets can be read out too */ }
   const info = $("dataInfo");
   if (ROADS.loaded && info.textContent) info.textContent += `. Street data © OpenStreetMap contributors.`;

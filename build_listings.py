@@ -137,7 +137,9 @@ def convert(item):
         "propertyType": (a.get("listing-sub-type") or "home").lower(),
         "bedrooms": a.get("bedroom-count") or 0,
         "bathrooms": a.get("bathroom-count") or 0,
-        "landArea": a.get("land-area") or None,
+        # 0 and 1 are placeholders in the API; apartments don't have a meaningful land area
+        "landArea": a.get("land-area") if (a.get("land-area") or 0) >= 50
+                    and a.get("listing-sub-type") != "Apartment" else None,
         "saleMethod": sale_method(a),
         "listedDate": a.get("published-date"),
         "priceReduced": price_reduced(a.get("price-history")),

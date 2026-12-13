@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T03:13:31+00:00",
+ "generated": "2026-12-13T21:51:21+00:00",
  "suburbs": [
   "Cockle Bay",
   "Howick"
@@ -259,12 +259,6 @@
    },
    "listedDate": "2026-11-12T12:38:23+13:00",
    "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-12-13T14:00:00+13:00",
-     "end": "2026-12-13T14:30:00+13:00"
-    }
-   ],
    "headline": "Ultimate Family Entertainer | Resort-Style Living",
    "priceDisplay": "Asking Price $1,980,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43170451/7abe06881ddb4ab8dc62856230cf25cc.crop.658x493.jpg?options=compress",
@@ -364,6 +358,10 @@
     {
      "start": "2026-12-19T13:00:00+13:00",
      "end": "2026-12-19T13:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T13:00:00+13:00",
+     "end": "2026-12-20T13:30:00+13:00"
     }
    ],
    "headline": "Space, Views & Potential",
@@ -601,6 +599,12 @@
    },
    "listedDate": "2026-11-17T11:43:39+13:00",
    "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-12-20T14:00:00+13:00",
+     "end": "2026-12-20T14:30:00+13:00"
+    }
+   ],
    "headline": "Coastal Sanctuary | Space for Generations",
    "priceDisplay": "Deadline Sale",
    "photo": "https://mediaserver.realestate.co.nz/listings/43173365/2f0972fac0b46f587e96373866781eb1.crop.658x493.jpg?options=compress",
@@ -625,8 +629,8 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-12T13:30:00+13:00",
-     "end": "2026-12-12T14:00:00+13:00"
+     "start": "2026-12-15T18:00:00+13:00",
+     "end": "2026-12-15T18:30:00+13:00"
     }
    ],
    "headline": "Elevated Living, Exceptional Views!",
@@ -945,12 +949,16 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-12T13:00:00+13:00",
-     "end": "2026-12-12T13:30:00+13:00"
-    },
-    {
      "start": "2026-12-13T13:00:00+13:00",
      "end": "2026-12-13T13:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T13:00:00+13:00",
+     "end": "2026-12-19T13:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T13:00:00+13:00",
+     "end": "2026-12-20T13:30:00+13:00"
     }
    ],
    "headline": "Urgent Sale, Present All Offers!",
@@ -1038,6 +1046,35 @@
    "url": "https://www.realestate.co.nz/42935695/residential/sale/2-40-robbies-road-cockle-bay"
   },
   {
+   "id": "43157600",
+   "address": "46A Rodney Street",
+   "spokenAddress": "46 A Rodney Street",
+   "street": "Rodney Street",
+   "suburb": "Howick",
+   "lat": -36.9038432,
+   "lng": 174.9289382,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 3,
+   "landArea": 259,
+   "saleMethod": {
+    "type": "asking",
+    "price": 1120000
+   },
+   "listedDate": "2026-10-27T14:13:48+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-12-05T11:00:00+13:00",
+     "end": "2026-12-05T11:30:00+13:00"
+    }
+   ],
+   "headline": "Vacant and Ready. Your Next Chapter Starts Here",
+   "priceDisplay": "Asking Price $1,120,000",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43157600/91f457a686f48363a97e2a5c4e6a6ff6.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43157600/residential/sale/46a-rodney-street-howick"
+  },
+  {
    "id": "43178117",
    "address": "Lot 5/38 Andrew Road",
    "spokenAddress": "Lot 5, 38 Andrew Road",
@@ -1082,6 +1119,10 @@
     {
      "start": "2026-12-19T15:30:00+13:00",
      "end": "2026-12-19T16:00:00+13:00"
+    },
+    {
+     "start": "2026-12-20T15:30:00+13:00",
+     "end": "2026-12-20T16:00:00+13:00"
     }
    ],
    "headline": "Brand-New Howick Haven, Quiet & Private",
@@ -1134,6 +1175,10 @@
     {
      "start": "2026-12-19T13:30:00+13:00",
      "end": "2026-12-19T14:00:00+13:00"
+    },
+    {
+     "start": "2026-12-20T13:30:00+13:00",
+     "end": "2026-12-20T14:00:00+13:00"
     }
    ],
    "headline": "Location, Lifestyle & Space in the Heart of Howick",
@@ -1566,6 +1611,10 @@
     {
      "start": "2026-12-19T13:15:00+13:00",
      "end": "2026-12-19T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-20T14:00:00+13:00",
+     "end": "2026-12-20T14:30:00+13:00"
     }
    ],
    "headline": "5 Beds (Downstairs Bed & Bath) \u2013 Must Sell!",
@@ -1955,41 +2004,16 @@
     {
      "start": "2026-12-19T13:00:00+13:00",
      "end": "2026-12-19T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-20T13:00:00+13:00",
+     "end": "2026-12-20T13:45:00+13:00"
     }
    ],
    "headline": "Spacious, Stylish & Versatile Family Living",
    "priceDisplay": "Deadline Sale",
    "photo": "https://mediaserver.realestate.co.nz/listings/43180521/df8cd1c0082fde32038914ba49e37392.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43180521/residential/sale/55b-nelson-street-howick"
-  },
-  {
-   "id": "43157600",
-   "address": "46A Rodney Street",
-   "spokenAddress": "46 A Rodney Street",
-   "street": "Rodney Street",
-   "suburb": "Howick",
-   "lat": -36.9038432,
-   "lng": 174.9289382,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "landArea": 259,
-   "saleMethod": {
-    "type": "asking",
-    "price": 1120000
-   },
-   "listedDate": "2026-10-27T14:13:48+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-12-05T11:00:00+13:00",
-     "end": "2026-12-05T11:30:00+13:00"
-    }
-   ],
-   "headline": "Vacant and Ready. Your Next Chapter Starts Here",
-   "priceDisplay": "Asking Price $1,120,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43157600/91f457a686f48363a97e2a5c4e6a6ff6.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43157600/residential/sale/46a-rodney-street-howick"
   },
   {
    "id": "43109853",
@@ -2258,6 +2282,10 @@
     {
      "start": "2026-12-19T15:30:00+13:00",
      "end": "2026-12-19T16:00:00+13:00"
+    },
+    {
+     "start": "2026-12-20T15:30:00+13:00",
+     "end": "2026-12-20T16:00:00+13:00"
     }
    ],
    "headline": "Contemporary Family Living in the Heart of Howick",
@@ -4520,6 +4548,10 @@
     {
      "start": "2026-12-19T14:00:00+13:00",
      "end": "2026-12-19T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T13:45:00+13:00",
+     "end": "2026-12-20T14:15:00+13:00"
     }
    ],
    "headline": "LOT 1 IS THE LAST ONE.",
@@ -6230,16 +6262,6 @@
    },
    "listedDate": "2026-11-16T15:25:28+13:00",
    "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-12-05T13:00:00+13:00",
-     "end": "2026-12-05T13:30:00+13:00"
-    },
-    {
-     "start": "2026-12-06T13:00:00+13:00",
-     "end": "2026-12-06T13:30:00+13:00"
-    }
-   ],
    "headline": "Brand-New Corner Gem in Howick School Zone",
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43172763/798052490b7f99cd873eb2b486244964.crop.658x493.jpg?options=compress",
@@ -6718,7 +6740,6 @@
    "propertyType": "townhouse",
    "bedrooms": 4,
    "bathrooms": 3,
-   "landArea": 1,
    "saleMethod": {
     "type": "negotiation"
    },
@@ -6818,7 +6839,6 @@
    "propertyType": "townhouse",
    "bedrooms": 4,
    "bathrooms": 3,
-   "landArea": 1,
    "saleMethod": {
     "type": "negotiation"
    },
@@ -7193,6 +7213,10 @@
     {
      "start": "2026-12-19T12:00:00+13:00",
      "end": "2026-12-19T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T12:00:00+13:00",
+     "end": "2026-12-20T12:30:00+13:00"
     }
    ],
    "headline": "Unbeatable Value: 4 Beds & Garage in Howick",
@@ -7284,6 +7308,10 @@
     {
      "start": "2026-12-19T12:00:00+13:00",
      "end": "2026-12-19T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T12:00:00+13:00",
+     "end": "2026-12-20T12:30:00+13:00"
     }
    ],
    "headline": "Howick's Best Value 4-Bedroom with Garage",
@@ -7424,6 +7452,10 @@
     {
      "start": "2026-12-19T12:00:00+13:00",
      "end": "2026-12-19T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T12:00:00+13:00",
+     "end": "2026-12-20T12:30:00+13:00"
     }
    ],
    "headline": "Fantastic Value 4-Bedroom Home in Howick",
@@ -7565,6 +7597,10 @@
     {
      "start": "2026-12-19T12:00:00+13:00",
      "end": "2026-12-19T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T12:00:00+13:00",
+     "end": "2026-12-20T12:30:00+13:00"
     }
    ],
    "headline": "Howick's 4-Bedroom Bargain with Garage",
@@ -7785,6 +7821,45 @@
    "url": "https://www.realestate.co.nz/43113920/residential/sale/4-8-baird-street-howick"
   },
   {
+   "id": "43113917",
+   "address": "2/8 Baird Street",
+   "spokenAddress": "Unit 2, 8 Baird Street",
+   "street": "Baird Street",
+   "suburb": "Howick",
+   "lat": -36.901371002197,
+   "lng": 174.9324798584,
+   "propertyType": "apartment",
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-08-25T16:23:23+12:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-09-19T10:00:00+12:00",
+     "end": "2026-09-19T10:30:00+12:00"
+    },
+    {
+     "start": "2026-09-26T10:30:00+12:00",
+     "end": "2026-09-26T11:00:00+12:00"
+    },
+    {
+     "start": "2026-10-03T10:30:00+13:00",
+     "end": "2026-10-03T11:00:00+13:00"
+    },
+    {
+     "start": "2026-10-10T10:30:00+13:00",
+     "end": "2026-10-10T11:00:00+13:00"
+    }
+   ],
+   "headline": "Boutique Development in the Heart of Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43113917/03945508712894a043b8ffb0dc812031.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43113917/residential/sale/2-8-baird-street-howick"
+  },
+  {
    "id": "43113916",
    "address": "1/8 Baird Street",
    "spokenAddress": "Unit 1, 8 Baird Street",
@@ -7825,20 +7900,20 @@
    "url": "https://www.realestate.co.nz/43113916/residential/sale/1-8-baird-street-howick"
   },
   {
-   "id": "43113917",
-   "address": "2/8 Baird Street",
-   "spokenAddress": "Unit 2, 8 Baird Street",
+   "id": "43113921",
+   "address": "5/8 Baird Street",
+   "spokenAddress": "Unit 5, 8 Baird Street",
    "street": "Baird Street",
    "suburb": "Howick",
-   "lat": -36.901371002197,
-   "lng": 174.9324798584,
+   "lat": -36.901359558105,
+   "lng": 174.93251037598,
    "propertyType": "apartment",
    "bedrooms": 1,
    "bathrooms": 1,
    "saleMethod": {
     "type": "negotiation"
    },
-   "listedDate": "2026-08-25T16:23:23+12:00",
+   "listedDate": "2026-08-25T16:24:19+12:00",
    "priceReduced": false,
    "openHomes": [
     {
@@ -7860,8 +7935,8 @@
    ],
    "headline": "Boutique Development in the Heart of Howick",
    "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43113917/03945508712894a043b8ffb0dc812031.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43113917/residential/sale/2-8-baird-street-howick"
+   "photo": "https://mediaserver.realestate.co.nz/listings/43113921/c1fa405d950b1275e02023cd3a616473.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43113921/residential/sale/5-8-baird-street-howick"
   },
   {
    "id": "43113918",
@@ -7901,45 +7976,6 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43113918/c1fa405d950b1275e02023cd3a616473.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43113918/residential/sale/3-8-baird-street-howick"
-  },
-  {
-   "id": "43113921",
-   "address": "5/8 Baird Street",
-   "spokenAddress": "Unit 5, 8 Baird Street",
-   "street": "Baird Street",
-   "suburb": "Howick",
-   "lat": -36.901359558105,
-   "lng": 174.93251037598,
-   "propertyType": "apartment",
-   "bedrooms": 1,
-   "bathrooms": 1,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-08-25T16:24:19+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-09-19T10:00:00+12:00",
-     "end": "2026-09-19T10:30:00+12:00"
-    },
-    {
-     "start": "2026-09-26T10:30:00+12:00",
-     "end": "2026-09-26T11:00:00+12:00"
-    },
-    {
-     "start": "2026-10-03T10:30:00+13:00",
-     "end": "2026-10-03T11:00:00+13:00"
-    },
-    {
-     "start": "2026-10-10T10:30:00+13:00",
-     "end": "2026-10-10T11:00:00+13:00"
-    }
-   ],
-   "headline": "Boutique Development in the Heart of Howick",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43113921/c1fa405d950b1275e02023cd3a616473.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43113921/residential/sale/5-8-baird-street-howick"
   },
   {
    "id": "43110615",
@@ -9533,7 +9569,7 @@
      "end": "2026-12-13T15:30:00+13:00"
     }
    ],
-   "headline": "Fully Fenced, Move-In Ready & All Yours in Howick",
+   "headline": "Three Bedrooms, Two Living Areas & Standalone",
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43097812/0d9fda8efa685e8093cab226e84a8832.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43097812/residential/sale/lot-3-43-o-halloran-road-howick"
@@ -9699,91 +9735,16 @@
     {
      "start": "2026-12-19T15:30:00+13:00",
      "end": "2026-12-19T16:00:00+13:00"
+    },
+    {
+     "start": "2026-12-20T15:30:00+13:00",
+     "end": "2026-12-20T16:00:00+13:00"
     }
    ],
    "headline": "Contemporary Family Living in the Heart of Howick",
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43097276/7c2c9436908541b42f78494115ef4823.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43097276/residential/sale/lot-3-38-andrew-road-howick"
-  },
-  {
-   "id": "43097277",
-   "address": "Lot 4/38 Andrew Road",
-   "spokenAddress": "Lot 4, 38 Andrew Road",
-   "street": "Andrew Road",
-   "suburb": "Howick",
-   "lat": -36.90571975708,
-   "lng": 174.92282104492,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-31T09:23:59+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-08-01T13:45:00+12:00",
-     "end": "2026-08-01T14:30:00+12:00"
-    },
-    {
-     "start": "2026-08-02T13:00:00+12:00",
-     "end": "2026-08-02T13:45:00+12:00"
-    },
-    {
-     "start": "2026-08-08T13:00:00+12:00",
-     "end": "2026-08-08T14:30:00+12:00"
-    },
-    {
-     "start": "2026-08-09T13:00:00+12:00",
-     "end": "2026-08-09T14:30:00+12:00"
-    },
-    {
-     "start": "2026-08-15T13:00:00+12:00",
-     "end": "2026-08-15T14:30:00+12:00"
-    },
-    {
-     "start": "2026-08-16T13:00:00+12:00",
-     "end": "2026-08-16T14:30:00+12:00"
-    },
-    {
-     "start": "2026-08-22T14:15:00+12:00",
-     "end": "2026-08-22T14:45:00+12:00"
-    },
-    {
-     "start": "2026-08-23T14:15:00+12:00",
-     "end": "2026-08-23T14:45:00+12:00"
-    },
-    {
-     "start": "2026-08-29T14:15:00+12:00",
-     "end": "2026-08-29T14:45:00+12:00"
-    },
-    {
-     "start": "2026-08-30T14:15:00+12:00",
-     "end": "2026-08-30T14:45:00+12:00"
-    },
-    {
-     "start": "2026-09-05T14:15:00+12:00",
-     "end": "2026-09-05T14:45:00+12:00"
-    },
-    {
-     "start": "2026-09-06T14:15:00+12:00",
-     "end": "2026-09-06T14:45:00+12:00"
-    },
-    {
-     "start": "2026-11-07T15:30:00+13:00",
-     "end": "2026-11-07T16:00:00+13:00"
-    },
-    {
-     "start": "2026-11-08T15:00:00+13:00",
-     "end": "2026-11-08T15:30:00+13:00"
-    }
-   ],
-   "headline": "Contemporary Family Living in the Heart of Howick",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43097277/7c2c9436908541b42f78494115ef4823.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43097277/residential/sale/lot-4-38-andrew-road-howick"
   },
   {
    "id": "43097275",
@@ -9863,6 +9824,85 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43097275/aa9cf830c0ee64f7f7cf45c22e510a3e.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43097275/residential/sale/lot-2-38-andrew-road-howick"
+  },
+  {
+   "id": "43097277",
+   "address": "Lot 4/38 Andrew Road",
+   "spokenAddress": "Lot 4, 38 Andrew Road",
+   "street": "Andrew Road",
+   "suburb": "Howick",
+   "lat": -36.90571975708,
+   "lng": 174.92282104492,
+   "propertyType": "townhouse",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-07-31T09:23:59+12:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-08-01T13:45:00+12:00",
+     "end": "2026-08-01T14:30:00+12:00"
+    },
+    {
+     "start": "2026-08-02T13:00:00+12:00",
+     "end": "2026-08-02T13:45:00+12:00"
+    },
+    {
+     "start": "2026-08-08T13:00:00+12:00",
+     "end": "2026-08-08T14:30:00+12:00"
+    },
+    {
+     "start": "2026-08-09T13:00:00+12:00",
+     "end": "2026-08-09T14:30:00+12:00"
+    },
+    {
+     "start": "2026-08-15T13:00:00+12:00",
+     "end": "2026-08-15T14:30:00+12:00"
+    },
+    {
+     "start": "2026-08-16T13:00:00+12:00",
+     "end": "2026-08-16T14:30:00+12:00"
+    },
+    {
+     "start": "2026-08-22T14:15:00+12:00",
+     "end": "2026-08-22T14:45:00+12:00"
+    },
+    {
+     "start": "2026-08-23T14:15:00+12:00",
+     "end": "2026-08-23T14:45:00+12:00"
+    },
+    {
+     "start": "2026-08-29T14:15:00+12:00",
+     "end": "2026-08-29T14:45:00+12:00"
+    },
+    {
+     "start": "2026-08-30T14:15:00+12:00",
+     "end": "2026-08-30T14:45:00+12:00"
+    },
+    {
+     "start": "2026-09-05T14:15:00+12:00",
+     "end": "2026-09-05T14:45:00+12:00"
+    },
+    {
+     "start": "2026-09-06T14:15:00+12:00",
+     "end": "2026-09-06T14:45:00+12:00"
+    },
+    {
+     "start": "2026-11-07T15:30:00+13:00",
+     "end": "2026-11-07T16:00:00+13:00"
+    },
+    {
+     "start": "2026-11-08T15:00:00+13:00",
+     "end": "2026-11-08T15:30:00+13:00"
+    }
+   ],
+   "headline": "Contemporary Family Living in the Heart of Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43097277/7c2c9436908541b42f78494115ef4823.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43097277/residential/sale/lot-4-38-andrew-road-howick"
   },
   {
    "id": "43096888",
@@ -10090,6 +10130,10 @@
     {
      "start": "2026-12-13T13:00:00+13:00",
      "end": "2026-12-13T13:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T13:00:00+13:00",
+     "end": "2026-12-20T13:30:00+13:00"
     }
    ],
    "headline": "More Space. Brand New. Right in Howick.",
@@ -10981,6 +11025,10 @@
     {
      "start": "2026-12-19T14:00:00+13:00",
      "end": "2026-12-19T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T13:45:00+13:00",
+     "end": "2026-12-20T14:15:00+13:00"
     }
    ],
    "headline": "LOT 1 IS THE LAST ONE.",
@@ -11209,7 +11257,6 @@
    "propertyType": "apartment",
    "bedrooms": 1,
    "bathrooms": 1,
-   "landArea": 29,
    "saleMethod": {
     "type": "asking",
     "price": 499000
