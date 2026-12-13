@@ -1,11 +1,84 @@
 {
- "generated": "2026-12-09T02:52:00+00:00",
+ "generated": "2026-12-13T03:11:30+00:00",
  "suburbs": [
   "Cockle Bay",
   "Howick"
  ],
- "count": 184,
+ "count": 185,
  "listings": [
+  {
+   "id": "43164665",
+   "address": "67 Cockle Bay Road",
+   "spokenAddress": "67 Cockle Bay Road",
+   "street": "Cockle Bay Road",
+   "suburb": "Cockle Bay",
+   "lat": -36.89758682251,
+   "lng": 174.94772338867,
+   "propertyType": "house",
+   "bedrooms": 3,
+   "bathrooms": 1,
+   "landArea": 951,
+   "saleMethod": {
+    "type": "asking",
+    "price": 995000
+   },
+   "listedDate": "2026-11-05T02:31:57+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-11-05T17:00:00+13:00",
+     "end": "2026-11-05T17:30:00+13:00"
+    },
+    {
+     "start": "2026-11-07T13:00:00+13:00",
+     "end": "2026-11-07T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-08T13:00:00+13:00",
+     "end": "2026-11-08T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-14T13:00:00+13:00",
+     "end": "2026-11-14T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-15T13:00:00+13:00",
+     "end": "2026-11-15T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-21T13:00:00+13:00",
+     "end": "2026-11-21T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-22T13:00:00+13:00",
+     "end": "2026-11-22T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-28T12:00:00+13:00",
+     "end": "2026-11-28T12:30:00+13:00"
+    },
+    {
+     "start": "2026-11-29T12:00:00+13:00",
+     "end": "2026-11-29T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-05T14:00:00+13:00",
+     "end": "2026-12-05T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-12T15:00:00+13:00",
+     "end": "2026-12-12T15:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T15:00:00+13:00",
+     "end": "2026-12-19T15:30:00+13:00"
+    }
+   ],
+   "headline": "Knock Down, Rebuild or Restore! Walk to the Beach!",
+   "priceDisplay": "$995,000",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43164665/c8125548d157235e6bb583588a39d272.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43164665/residential/sale/67-cockle-bay-road-cockle-bay"
+  },
   {
    "id": "43160851",
    "address": "33 Trelawn Place",
@@ -169,75 +242,6 @@
    "url": "https://www.realestate.co.nz/43141608/residential/sale/16-montgomery-crescent-cockle-bay"
   },
   {
-   "id": "43164665",
-   "address": "67 Cockle Bay Road",
-   "spokenAddress": "67 Cockle Bay Road",
-   "street": "Cockle Bay Road",
-   "suburb": "Cockle Bay",
-   "lat": -36.89758682251,
-   "lng": 174.94772338867,
-   "propertyType": "house",
-   "bedrooms": 3,
-   "bathrooms": 1,
-   "landArea": 951,
-   "saleMethod": {
-    "type": "asking",
-    "price": 995000
-   },
-   "listedDate": "2026-11-05T02:31:57+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-05T17:00:00+13:00",
-     "end": "2026-11-05T17:30:00+13:00"
-    },
-    {
-     "start": "2026-11-07T13:00:00+13:00",
-     "end": "2026-11-07T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-08T13:00:00+13:00",
-     "end": "2026-11-08T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-14T13:00:00+13:00",
-     "end": "2026-11-14T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-15T13:00:00+13:00",
-     "end": "2026-11-15T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-21T13:00:00+13:00",
-     "end": "2026-11-21T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-22T13:00:00+13:00",
-     "end": "2026-11-22T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-28T12:00:00+13:00",
-     "end": "2026-11-28T12:30:00+13:00"
-    },
-    {
-     "start": "2026-11-29T12:00:00+13:00",
-     "end": "2026-11-29T12:30:00+13:00"
-    },
-    {
-     "start": "2026-12-05T14:00:00+13:00",
-     "end": "2026-12-05T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-12T15:00:00+13:00",
-     "end": "2026-12-12T15:30:00+13:00"
-    }
-   ],
-   "headline": "Knock Down, Rebuild or Restore! Walk to the Beach!",
-   "priceDisplay": "$995,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43164665/c8125548d157235e6bb583588a39d272.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43164665/residential/sale/67-cockle-bay-road-cockle-bay"
-  },
-  {
    "id": "43170451",
    "address": "19 Judkins Crescent",
    "spokenAddress": "19 Judkins Crescent",
@@ -250,19 +254,19 @@
    "bathrooms": 2,
    "landArea": 999,
    "saleMethod": {
-    "type": "deadline",
-    "date": "2026-12-09T17:00:00+13:00"
+    "type": "asking",
+    "price": 1980000
    },
    "listedDate": "2026-11-12T12:38:23+13:00",
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-06T12:00:00+13:00",
-     "end": "2026-12-06T12:30:00+13:00"
+     "start": "2026-12-13T14:00:00+13:00",
+     "end": "2026-12-13T14:30:00+13:00"
     }
    ],
    "headline": "Ultimate Family Entertainer | Resort-Style Living",
-   "priceDisplay": "Deadline Sale",
+   "priceDisplay": "Asking Price $1,980,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43170451/7abe06881ddb4ab8dc62856230cf25cc.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43170451/residential/sale/19-judkins-crescent-cockle-bay"
   },
@@ -356,6 +360,10 @@
     {
      "start": "2026-12-13T13:00:00+13:00",
      "end": "2026-12-13T13:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T13:00:00+13:00",
+     "end": "2026-12-19T13:30:00+13:00"
     }
    ],
    "headline": "Space, Views & Potential",
@@ -382,8 +390,8 @@
    "priceReduced": true,
    "openHomes": [
     {
-     "start": "2026-11-08T13:00:00+13:00",
-     "end": "2026-11-08T13:30:00+13:00"
+     "start": "2026-12-13T13:00:00+13:00",
+     "end": "2026-12-13T13:30:00+13:00"
     }
    ],
    "headline": "A Truly Special Find In Cockle Bay.",
@@ -884,6 +892,10 @@
     {
      "start": "2026-12-12T13:30:00+13:00",
      "end": "2026-12-12T14:00:00+13:00"
+    },
+    {
+     "start": "2026-12-19T13:30:00+13:00",
+     "end": "2026-12-19T14:00:00+13:00"
     }
    ],
    "headline": "One Home, Multiple Living Options",
@@ -909,12 +921,6 @@
    },
    "listedDate": "2026-09-22T12:50:28+12:00",
    "priceReduced": true,
-   "openHomes": [
-    {
-     "start": "2026-12-12T12:00:00+13:00",
-     "end": "2026-12-12T12:30:00+13:00"
-    }
-   ],
    "headline": "Selling Below CV - Act Now!",
    "priceDisplay": "Asking Price $1,648,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43132483/0874d7407f8c4dd36cfa722a3e63e899.crop.658x493.jpg?options=compress",
@@ -981,174 +987,6 @@
    "url": "https://www.realestate.co.nz/43093257/residential/sale/2-44-judkins-crescent-cockle-bay"
   },
   {
-   "id": "43055235",
-   "address": "83 Advene Road",
-   "spokenAddress": "83 Advene Road",
-   "street": "Advene Road",
-   "suburb": "Cockle Bay",
-   "lat": -36.903480529785,
-   "lng": 174.94665527344,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "landArea": 749,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-05-25T09:29:10+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-05-30T13:00:00+12:00",
-     "end": "2026-05-30T13:30:00+12:00"
-    },
-    {
-     "start": "2026-05-31T13:00:00+12:00",
-     "end": "2026-05-31T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-06T13:00:00+12:00",
-     "end": "2026-06-06T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-07T13:00:00+12:00",
-     "end": "2026-06-07T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-13T13:00:00+12:00",
-     "end": "2026-06-13T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-14T13:00:00+12:00",
-     "end": "2026-06-14T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-20T13:00:00+12:00",
-     "end": "2026-06-20T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-21T13:00:00+12:00",
-     "end": "2026-06-21T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-27T13:00:00+12:00",
-     "end": "2026-06-27T13:30:00+12:00"
-    },
-    {
-     "start": "2026-06-28T13:00:00+12:00",
-     "end": "2026-06-28T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-04T13:00:00+12:00",
-     "end": "2026-07-04T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-05T13:00:00+12:00",
-     "end": "2026-07-05T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-11T13:00:00+12:00",
-     "end": "2026-07-11T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-12T13:00:00+12:00",
-     "end": "2026-07-12T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-18T13:00:00+12:00",
-     "end": "2026-07-18T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-19T13:00:00+12:00",
-     "end": "2026-07-19T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-25T13:00:00+12:00",
-     "end": "2026-07-25T13:30:00+12:00"
-    },
-    {
-     "start": "2026-07-26T13:00:00+12:00",
-     "end": "2026-07-26T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-01T13:00:00+12:00",
-     "end": "2026-08-01T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-02T13:00:00+12:00",
-     "end": "2026-08-02T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-08T13:00:00+12:00",
-     "end": "2026-08-08T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-09T13:00:00+12:00",
-     "end": "2026-08-09T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-15T13:00:00+12:00",
-     "end": "2026-08-15T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-16T13:00:00+12:00",
-     "end": "2026-08-16T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-22T13:00:00+12:00",
-     "end": "2026-08-22T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-23T13:00:00+12:00",
-     "end": "2026-08-23T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-29T13:00:00+12:00",
-     "end": "2026-08-29T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-30T13:00:00+12:00",
-     "end": "2026-08-30T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-05T13:00:00+12:00",
-     "end": "2026-09-05T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-06T13:00:00+12:00",
-     "end": "2026-09-06T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-12T13:00:00+12:00",
-     "end": "2026-09-12T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-13T13:00:00+12:00",
-     "end": "2026-09-13T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-19T13:00:00+12:00",
-     "end": "2026-09-19T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-20T13:00:00+12:00",
-     "end": "2026-09-20T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-26T13:00:00+12:00",
-     "end": "2026-09-26T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-27T13:00:00+13:00",
-     "end": "2026-09-27T13:30:00+13:00"
-    }
-   ],
-   "headline": "Legal Home & Income in Highly Desirable Location",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43055235/69cf1f26b5c2d990bbead6de316c76e4.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43055235/residential/sale/83-advene-road-cockle-bay"
-  },
-  {
    "id": "43008137",
    "address": "1 Rangitoto View Road",
    "spokenAddress": "1 Rangitoto View Road",
@@ -1162,12 +1000,12 @@
    "landArea": 822,
    "saleMethod": {
     "type": "asking",
-    "price": 2725000
+    "price": 2689000
    },
    "listedDate": "2026-03-17T14:10:24+13:00",
-   "priceReduced": false,
+   "priceReduced": true,
    "headline": "The Perfect Next Chapter",
-   "priceDisplay": "Asking Price $2,725,000",
+   "priceDisplay": "Asking Price $2,689,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43008137/6c39fb07fdf5cb4d584f18d492dbfcc2.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43008137/residential/sale/1-rangitoto-view-road-cockle-bay"
   },
@@ -1198,54 +1036,6 @@
    "priceDisplay": "$899,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/42935695/e2f27e49598790bf52392eccb7fb0706.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/42935695/residential/sale/2-40-robbies-road-cockle-bay"
-  },
-  {
-   "id": "43179310",
-   "address": "40B Finnerty Avenue",
-   "spokenAddress": "40 B Finnerty Avenue",
-   "street": "Finnerty Avenue",
-   "suburb": "Howick",
-   "lat": -36.895011901855,
-   "lng": 174.91778564453,
-   "propertyType": "house",
-   "bedrooms": 5,
-   "bathrooms": 3,
-   "landArea": 202,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-11-24T16:39:21+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-28T13:00:00+13:00",
-     "end": "2026-11-28T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-29T14:00:00+13:00",
-     "end": "2026-11-29T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-05T13:00:00+13:00",
-     "end": "2026-12-05T13:30:00+13:00"
-    },
-    {
-     "start": "2026-12-06T14:00:00+13:00",
-     "end": "2026-12-06T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-12T13:15:00+13:00",
-     "end": "2026-12-12T13:45:00+13:00"
-    },
-    {
-     "start": "2026-12-13T14:00:00+13:00",
-     "end": "2026-12-13T14:30:00+13:00"
-    }
-   ],
-   "headline": "5 Beds (Downstairs Bed & Bath) \u2013 Must Sell!",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43179310/ea4cdca7a72a9015610c2136ebb56d1a.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43179310/residential/sale/40b-finnerty-avenue-howick"
   },
   {
    "id": "43178117",
@@ -1288,6 +1078,10 @@
     {
      "start": "2026-12-13T15:30:00+13:00",
      "end": "2026-12-13T16:00:00+13:00"
+    },
+    {
+     "start": "2026-12-19T15:30:00+13:00",
+     "end": "2026-12-19T16:00:00+13:00"
     }
    ],
    "headline": "Brand-New Howick Haven, Quiet & Private",
@@ -1336,12 +1130,72 @@
     {
      "start": "2026-12-13T13:30:00+13:00",
      "end": "2026-12-13T14:00:00+13:00"
+    },
+    {
+     "start": "2026-12-19T13:30:00+13:00",
+     "end": "2026-12-19T14:00:00+13:00"
     }
    ],
    "headline": "Location, Lifestyle & Space in the Heart of Howick",
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43178337/3302df16757981c83a009901352506b0.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43178337/residential/sale/47-gibraltar-street-howick"
+  },
+  {
+   "id": "43175867",
+   "address": "2/21 Rodney Street",
+   "spokenAddress": "Unit 2, 21 Rodney Street",
+   "street": "Rodney Street",
+   "suburb": "Howick",
+   "lat": -36.9039785,
+   "lng": 174.9311366,
+   "propertyType": "townhouse",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "asking",
+    "price": 998000
+   },
+   "listedDate": "2026-11-19T13:10:16+13:00",
+   "priceReduced": true,
+   "openHomes": [
+    {
+     "start": "2026-11-21T14:00:00+13:00",
+     "end": "2026-11-21T14:45:00+13:00"
+    },
+    {
+     "start": "2026-11-22T14:00:00+13:00",
+     "end": "2026-11-22T14:45:00+13:00"
+    },
+    {
+     "start": "2026-11-28T14:00:00+13:00",
+     "end": "2026-11-28T14:30:00+13:00"
+    },
+    {
+     "start": "2026-11-29T14:00:00+13:00",
+     "end": "2026-11-29T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-05T14:00:00+13:00",
+     "end": "2026-12-05T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-06T14:00:00+13:00",
+     "end": "2026-12-06T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-12T13:00:00+13:00",
+     "end": "2026-12-12T13:30:00+13:00"
+    },
+    {
+     "start": "2026-12-13T13:00:00+13:00",
+     "end": "2026-12-13T13:30:00+13:00"
+    }
+   ],
+   "headline": "Exceptional value \u2013 price reduced!",
+   "priceDisplay": "$998,000",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43175867/64a38d153a180a50852a205a4addb92c.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43175867/residential/sale/2-21-rodney-street-howick"
   },
   {
    "id": "43175865",
@@ -1398,6 +1252,77 @@
    "priceDisplay": "$1,099,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43175865/2128bb23a6226cc9f71e1d20aee52e94.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43175865/residential/sale/1-21-rodney-street-howick"
+  },
+  {
+   "id": "43155176",
+   "address": "31B Patons Road",
+   "spokenAddress": "31 B Patons Road",
+   "street": "Patons Road",
+   "suburb": "Howick",
+   "lat": -36.892990112305,
+   "lng": 174.91932678223,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-10-22T13:05:15+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-10-24T13:45:00+13:00",
+     "end": "2026-10-24T14:15:00+13:00"
+    },
+    {
+     "start": "2026-10-25T13:00:00+13:00",
+     "end": "2026-10-25T13:30:00+13:00"
+    },
+    {
+     "start": "2026-10-31T13:45:00+13:00",
+     "end": "2026-10-31T14:15:00+13:00"
+    },
+    {
+     "start": "2026-11-01T13:00:00+13:00",
+     "end": "2026-11-01T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-07T11:00:00+13:00",
+     "end": "2026-11-07T11:30:00+13:00"
+    },
+    {
+     "start": "2026-11-08T14:45:00+13:00",
+     "end": "2026-11-08T15:15:00+13:00"
+    },
+    {
+     "start": "2026-11-14T11:00:00+13:00",
+     "end": "2026-11-14T11:30:00+13:00"
+    },
+    {
+     "start": "2026-11-15T14:45:00+13:00",
+     "end": "2026-11-15T15:15:00+13:00"
+    },
+    {
+     "start": "2026-11-22T14:45:00+13:00",
+     "end": "2026-11-22T15:15:00+13:00"
+    },
+    {
+     "start": "2026-11-29T14:45:00+13:00",
+     "end": "2026-11-29T15:15:00+13:00"
+    },
+    {
+     "start": "2026-12-06T13:45:00+13:00",
+     "end": "2026-12-06T14:15:00+13:00"
+    },
+    {
+     "start": "2026-12-13T13:45:00+13:00",
+     "end": "2026-12-13T14:15:00+13:00"
+    }
+   ],
+   "headline": "Brand-New 4-Bedroom Gem in Prime Howick!",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43155176/8dbdd408b6879d89829416faa4ee96e0.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43155176/residential/sale/31b-patons-road-howick"
   },
   {
    "id": "43154619",
@@ -1478,77 +1403,6 @@
    "priceDisplay": "$999,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43154619/853ad97d7354a48038d09409857a248a.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43154619/residential/sale/1-724-chapel-road-howick"
-  },
-  {
-   "id": "43155176",
-   "address": "31B Patons Road",
-   "spokenAddress": "31 B Patons Road",
-   "street": "Patons Road",
-   "suburb": "Howick",
-   "lat": -36.892990112305,
-   "lng": 174.91932678223,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-10-22T13:05:15+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-10-24T13:45:00+13:00",
-     "end": "2026-10-24T14:15:00+13:00"
-    },
-    {
-     "start": "2026-10-25T13:00:00+13:00",
-     "end": "2026-10-25T13:30:00+13:00"
-    },
-    {
-     "start": "2026-10-31T13:45:00+13:00",
-     "end": "2026-10-31T14:15:00+13:00"
-    },
-    {
-     "start": "2026-11-01T13:00:00+13:00",
-     "end": "2026-11-01T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-07T11:00:00+13:00",
-     "end": "2026-11-07T11:30:00+13:00"
-    },
-    {
-     "start": "2026-11-08T14:45:00+13:00",
-     "end": "2026-11-08T15:15:00+13:00"
-    },
-    {
-     "start": "2026-11-14T11:00:00+13:00",
-     "end": "2026-11-14T11:30:00+13:00"
-    },
-    {
-     "start": "2026-11-15T14:45:00+13:00",
-     "end": "2026-11-15T15:15:00+13:00"
-    },
-    {
-     "start": "2026-11-22T14:45:00+13:00",
-     "end": "2026-11-22T15:15:00+13:00"
-    },
-    {
-     "start": "2026-11-29T14:45:00+13:00",
-     "end": "2026-11-29T15:15:00+13:00"
-    },
-    {
-     "start": "2026-12-06T13:45:00+13:00",
-     "end": "2026-12-06T14:15:00+13:00"
-    },
-    {
-     "start": "2026-12-13T13:45:00+13:00",
-     "end": "2026-12-13T14:15:00+13:00"
-    }
-   ],
-   "headline": "Brand-New 4-Bedroom Gem in Prime Howick!",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43155176/8dbdd408b6879d89829416faa4ee96e0.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43155176/residential/sale/31b-patons-road-howick"
   },
   {
    "id": "43095188",
@@ -1636,28 +1490,6 @@
    "url": "https://www.realestate.co.nz/43095188/residential/sale/3-salas-place-howick"
   },
   {
-   "id": "43187575",
-   "address": "4 Chilton Place",
-   "spokenAddress": "4 Chilton Place",
-   "street": "Chilton Place",
-   "suburb": "Howick",
-   "lat": -36.8912029,
-   "lng": 174.9256124,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "auction",
-    "date": "2027-02-02T18:00:00+13:00"
-   },
-   "listedDate": "2026-12-08T10:29:30+13:00",
-   "priceReduced": false,
-   "headline": "Forthcoming Auction - can be sold prior!",
-   "priceDisplay": "Auction",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43187575/ca266f8ae8ea0192008e6beec5320e07.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43187575/residential/sale/4-chilton-place-howick"
-  },
-  {
    "id": "43180901",
    "address": "14F Cosy Place",
    "spokenAddress": "14 F Cosy Place",
@@ -1690,32 +1522,56 @@
    "url": "https://www.realestate.co.nz/43180901/residential/sale/14f-cosy-place-howick"
   },
   {
-   "id": "43168249",
-   "address": "55A Union Road",
-   "spokenAddress": "55 A Union Road",
-   "street": "Union Road",
+   "id": "43179310",
+   "address": "40B Finnerty Avenue",
+   "spokenAddress": "40 B Finnerty Avenue",
+   "street": "Finnerty Avenue",
    "suburb": "Howick",
-   "lat": -36.9053939,
-   "lng": 174.9267007,
+   "lat": -36.895011901855,
+   "lng": 174.91778564453,
    "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "landArea": 426,
+   "bedrooms": 5,
+   "bathrooms": 3,
+   "landArea": 202,
    "saleMethod": {
     "type": "negotiation"
    },
-   "listedDate": "2026-11-10T12:29:36+13:00",
+   "listedDate": "2026-11-24T16:39:21+13:00",
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-12T13:00:00+13:00",
-     "end": "2026-12-12T13:30:00+13:00"
+     "start": "2026-11-28T13:00:00+13:00",
+     "end": "2026-11-28T13:30:00+13:00"
+    },
+    {
+     "start": "2026-11-29T14:00:00+13:00",
+     "end": "2026-11-29T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-05T13:00:00+13:00",
+     "end": "2026-12-05T13:30:00+13:00"
+    },
+    {
+     "start": "2026-12-06T14:00:00+13:00",
+     "end": "2026-12-06T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-12T13:15:00+13:00",
+     "end": "2026-12-12T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-13T14:00:00+13:00",
+     "end": "2026-12-13T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T13:15:00+13:00",
+     "end": "2026-12-19T13:45:00+13:00"
     }
    ],
-   "headline": "Hard Yards Have Been Done!",
+   "headline": "5 Beds (Downstairs Bed & Bath) \u2013 Must Sell!",
    "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43168249/a8892ead9611bca320e1ff49aaa48230.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43168249/residential/sale/55a-union-road-howick"
+   "photo": "https://mediaserver.realestate.co.nz/listings/43179310/ea4cdca7a72a9015610c2136ebb56d1a.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43179310/residential/sale/40b-finnerty-avenue-howick"
   },
   {
    "id": "43139683",
@@ -1748,6 +1604,415 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43139683/6d221d4d121115ac8dcdc0ceaa0bf474.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43139683/residential/sale/13a-edgar-pearce-place-howick"
+  },
+  {
+   "id": "43187575",
+   "address": "4 Chilton Place",
+   "spokenAddress": "4 Chilton Place",
+   "street": "Chilton Place",
+   "suburb": "Howick",
+   "lat": -36.8912029,
+   "lng": 174.9256124,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "auction",
+    "date": "2027-02-02T16:00:00+13:00"
+   },
+   "listedDate": "2026-12-08T10:29:30+13:00",
+   "priceReduced": false,
+   "headline": "Forthcoming Auction - can be sold prior!",
+   "priceDisplay": "Auction",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43187575/ca266f8ae8ea0192008e6beec5320e07.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43187575/residential/sale/4-chilton-place-howick"
+  },
+  {
+   "id": "43170929",
+   "address": "Lots 1-5/68 Andrew Road",
+   "spokenAddress": "Lots 1 to 5, 68 Andrew Road",
+   "street": "Andrew Road",
+   "suburb": "Howick",
+   "lat": -36.906848907471,
+   "lng": 174.92607116699,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-11-12T16:01:46+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-11-14T14:30:00+13:00",
+     "end": "2026-11-14T15:00:00+13:00"
+    },
+    {
+     "start": "2026-11-15T14:45:00+13:00",
+     "end": "2026-11-15T15:15:00+13:00"
+    },
+    {
+     "start": "2026-11-21T12:00:00+13:00",
+     "end": "2026-11-21T12:45:00+13:00"
+    },
+    {
+     "start": "2026-11-22T13:45:00+13:00",
+     "end": "2026-11-22T14:30:00+13:00"
+    },
+    {
+     "start": "2026-11-28T12:00:00+13:00",
+     "end": "2026-11-28T12:45:00+13:00"
+    },
+    {
+     "start": "2026-11-29T13:45:00+13:00",
+     "end": "2026-11-29T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-05T12:00:00+13:00",
+     "end": "2026-12-05T12:45:00+13:00"
+    },
+    {
+     "start": "2026-12-06T13:45:00+13:00",
+     "end": "2026-12-06T14:30:00+13:00"
+    }
+   ],
+   "headline": "Developer Says Sell - Must Be Sold!",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43170929/92499658e4537c543207f516605919e4.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43170929/residential/sale/lots-1-5-68-andrew-road-howick"
+  },
+  {
+   "id": "43168249",
+   "address": "55A Union Road",
+   "spokenAddress": "55 A Union Road",
+   "street": "Union Road",
+   "suburb": "Howick",
+   "lat": -36.9053939,
+   "lng": 174.9267007,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "landArea": 426,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-11-10T12:29:36+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-12-12T13:00:00+13:00",
+     "end": "2026-12-12T13:30:00+13:00"
+    }
+   ],
+   "headline": "Hard Yards Have Been Done!",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43168249/a8892ead9611bca320e1ff49aaa48230.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43168249/residential/sale/55a-union-road-howick"
+  },
+  {
+   "id": "43159099",
+   "address": "1/543 Pakuranga Road",
+   "spokenAddress": "Unit 1, 543 Pakuranga Road",
+   "street": "Pakuranga Road",
+   "suburb": "Howick",
+   "lat": -36.8990867,
+   "lng": 174.9136073,
+   "propertyType": "house",
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-10-28T16:40:36+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-11-29T13:30:00+13:00",
+     "end": "2026-11-29T14:00:00+13:00"
+    }
+   ],
+   "headline": "Low on Maintenance, High on Practicality.",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43159099/80c11ca7bfc8eb1fdadccfed9b91e1e3.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43159099/residential/sale/1-543-pakuranga-road-howick"
+  },
+  {
+   "id": "43098145",
+   "address": "2/20 Abercrombie Street",
+   "spokenAddress": "Unit 2, 20 Abercrombie Street",
+   "street": "Abercrombie Street",
+   "suburb": "Howick",
+   "lat": -36.8990552,
+   "lng": 174.9322458,
+   "propertyType": "townhouse",
+   "bedrooms": 4,
+   "bathrooms": 3,
+   "landArea": 128,
+   "saleMethod": {
+    "type": "enquiriesOver",
+    "price": 1190000
+   },
+   "listedDate": "2026-08-02T06:41:22+12:00",
+   "priceReduced": true,
+   "openHomes": [
+    {
+     "start": "2026-08-06T12:30:00+12:00",
+     "end": "2026-08-06T13:30:00+12:00"
+    },
+    {
+     "start": "2026-08-08T12:30:00+12:00",
+     "end": "2026-08-08T13:30:00+12:00"
+    },
+    {
+     "start": "2026-08-09T12:30:00+12:00",
+     "end": "2026-08-09T13:30:00+12:00"
+    },
+    {
+     "start": "2026-08-13T12:30:00+12:00",
+     "end": "2026-08-13T13:30:00+12:00"
+    },
+    {
+     "start": "2026-08-15T12:30:00+12:00",
+     "end": "2026-08-15T13:30:00+12:00"
+    },
+    {
+     "start": "2026-08-16T12:30:00+12:00",
+     "end": "2026-08-16T13:30:00+12:00"
+    },
+    {
+     "start": "2026-08-29T12:30:00+12:00",
+     "end": "2026-08-29T13:30:00+12:00"
+    },
+    {
+     "start": "2026-08-30T12:30:00+12:00",
+     "end": "2026-08-30T13:30:00+12:00"
+    },
+    {
+     "start": "2026-09-19T10:30:00+12:00",
+     "end": "2026-09-19T11:30:00+12:00"
+    },
+    {
+     "start": "2026-09-20T10:30:00+12:00",
+     "end": "2026-09-20T11:30:00+12:00"
+    },
+    {
+     "start": "2026-09-24T10:30:00+12:00",
+     "end": "2026-09-24T11:30:00+12:00"
+    },
+    {
+     "start": "2026-09-26T10:30:00+12:00",
+     "end": "2026-09-26T11:30:00+12:00"
+    },
+    {
+     "start": "2026-09-27T10:30:00+13:00",
+     "end": "2026-09-27T11:30:00+13:00"
+    },
+    {
+     "start": "2026-10-01T10:30:00+13:00",
+     "end": "2026-10-01T11:30:00+13:00"
+    },
+    {
+     "start": "2026-10-15T10:30:00+13:00",
+     "end": "2026-10-15T11:30:00+13:00"
+    },
+    {
+     "start": "2026-10-17T10:30:00+13:00",
+     "end": "2026-10-17T11:30:00+13:00"
+    },
+    {
+     "start": "2026-10-18T10:30:00+13:00",
+     "end": "2026-10-18T11:30:00+13:00"
+    },
+    {
+     "start": "2026-10-24T11:30:00+13:00",
+     "end": "2026-10-24T12:15:00+13:00"
+    },
+    {
+     "start": "2026-10-25T11:30:00+13:00",
+     "end": "2026-10-25T12:15:00+13:00"
+    },
+    {
+     "start": "2026-11-01T11:30:00+13:00",
+     "end": "2026-11-01T12:15:00+13:00"
+    },
+    {
+     "start": "2026-11-08T11:30:00+13:00",
+     "end": "2026-11-08T12:15:00+13:00"
+    },
+    {
+     "start": "2026-11-14T11:30:00+13:00",
+     "end": "2026-11-14T12:15:00+13:00"
+    },
+    {
+     "start": "2026-11-15T11:30:00+13:00",
+     "end": "2026-11-15T12:15:00+13:00"
+    },
+    {
+     "start": "2026-11-22T11:30:00+13:00",
+     "end": "2026-11-22T12:15:00+13:00"
+    },
+    {
+     "start": "2026-11-28T13:15:00+13:00",
+     "end": "2026-11-28T14:00:00+13:00"
+    },
+    {
+     "start": "2026-11-29T13:15:00+13:00",
+     "end": "2026-11-29T14:00:00+13:00"
+    },
+    {
+     "start": "2026-12-05T13:15:00+13:00",
+     "end": "2026-12-05T14:00:00+13:00"
+    },
+    {
+     "start": "2026-12-06T13:15:00+13:00",
+     "end": "2026-12-06T14:00:00+13:00"
+    },
+    {
+     "start": "2026-12-12T13:15:00+13:00",
+     "end": "2026-12-12T14:00:00+13:00"
+    }
+   ],
+   "headline": "Premium New Home Near Howick Village",
+   "priceDisplay": "Buyer Enquiry Over $1,190,000",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43098145/4ff50fe917dad2f32b44fe90d00e1ef2.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43098145/residential/sale/2-20-abercrombie-street-howick"
+  },
+  {
+   "id": "43188987",
+   "address": "Lots 2&3/20 Finnerty Avenue",
+   "spokenAddress": "Lots 2 and 3, 20 Finnerty Avenue",
+   "street": "Finnerty Avenue",
+   "suburb": "Howick",
+   "lat": -36.893161773682,
+   "lng": 174.91688537598,
+   "propertyType": "townhouse",
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-12-10T11:05:16+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-12-13T12:00:00+13:00",
+     "end": "2026-12-13T13:00:00+13:00"
+    }
+   ],
+   "headline": "Modern Howick Living, Room to Do More in Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43188987/bb65255ca885594f026f2d78f9960251.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43188987/residential/sale/lots-2-3-20-finnerty-avenue-howick"
+  },
+  {
+   "id": "43180521",
+   "address": "55B Nelson Street",
+   "spokenAddress": "55 B Nelson Street",
+   "street": "Nelson Street",
+   "suburb": "Howick",
+   "lat": -36.897792816162,
+   "lng": 174.92395019531,
+   "propertyType": "house",
+   "bedrooms": 5,
+   "bathrooms": 4,
+   "landArea": 406,
+   "saleMethod": {
+    "type": "deadline",
+    "date": "2026-12-16T16:00:00+13:00"
+   },
+   "listedDate": "2026-11-26T09:30:01+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-11-28T13:00:00+13:00",
+     "end": "2026-11-28T13:45:00+13:00"
+    },
+    {
+     "start": "2026-11-29T13:00:00+13:00",
+     "end": "2026-11-29T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-03T17:30:00+13:00",
+     "end": "2026-12-03T18:00:00+13:00"
+    },
+    {
+     "start": "2026-12-05T13:00:00+13:00",
+     "end": "2026-12-05T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-06T13:00:00+13:00",
+     "end": "2026-12-06T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-12T13:00:00+13:00",
+     "end": "2026-12-12T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-13T13:00:00+13:00",
+     "end": "2026-12-13T13:45:00+13:00"
+    },
+    {
+     "start": "2026-12-19T13:00:00+13:00",
+     "end": "2026-12-19T13:45:00+13:00"
+    }
+   ],
+   "headline": "Spacious, Stylish & Versatile Family Living",
+   "priceDisplay": "Deadline Sale",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43180521/df8cd1c0082fde32038914ba49e37392.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43180521/residential/sale/55b-nelson-street-howick"
+  },
+  {
+   "id": "43157600",
+   "address": "46A Rodney Street",
+   "spokenAddress": "46 A Rodney Street",
+   "street": "Rodney Street",
+   "suburb": "Howick",
+   "lat": -36.9038432,
+   "lng": 174.9289382,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 3,
+   "landArea": 259,
+   "saleMethod": {
+    "type": "asking",
+    "price": 1120000
+   },
+   "listedDate": "2026-10-27T14:13:48+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-12-05T11:00:00+13:00",
+     "end": "2026-12-05T11:30:00+13:00"
+    }
+   ],
+   "headline": "Vacant and Ready. Your Next Chapter Starts Here",
+   "priceDisplay": "Asking Price $1,120,000",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43157600/91f457a686f48363a97e2a5c4e6a6ff6.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43157600/residential/sale/46a-rodney-street-howick"
+  },
+  {
+   "id": "43109853",
+   "address": "19 Willoughby Avenue",
+   "spokenAddress": "19 Willoughby Avenue",
+   "street": "Willoughby Avenue",
+   "suburb": "Howick",
+   "lat": -36.8981563,
+   "lng": 174.9138559,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "landArea": 683,
+   "saleMethod": {
+    "type": "asking",
+    "price": 1139000
+   },
+   "listedDate": "2026-08-19T11:21:15+12:00",
+   "priceReduced": true,
+   "headline": "683m\u00b2 Freehold - Mixed Housing Urban Zone ",
+   "priceDisplay": "Asking Price $1,139,000",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43109853/c3f2e56dee60c3f2b3338a131e848a07.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43109853/residential/sale/19-willoughby-avenue-howick"
   },
   {
    "id": "43097278",
@@ -1989,6 +2254,10 @@
     {
      "start": "2026-12-13T15:30:00+13:00",
      "end": "2026-12-13T16:00:00+13:00"
+    },
+    {
+     "start": "2026-12-19T15:30:00+13:00",
+     "end": "2026-12-19T16:00:00+13:00"
     }
    ],
    "headline": "Contemporary Family Living in the Heart of Howick",
@@ -2178,442 +2447,6 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43097274/c43d0cc0e5312b16f9b6387b0d2a85ac.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43097274/residential/sale/lot-1-38-andrew-road-howick"
-  },
-  {
-   "id": "43170929",
-   "address": "Lots 1-5/68 Andrew Road",
-   "spokenAddress": "Lots 1 to 5, 68 Andrew Road",
-   "street": "Andrew Road",
-   "suburb": "Howick",
-   "lat": -36.906848907471,
-   "lng": 174.92607116699,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-11-12T16:01:46+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-14T14:30:00+13:00",
-     "end": "2026-11-14T15:00:00+13:00"
-    },
-    {
-     "start": "2026-11-15T14:45:00+13:00",
-     "end": "2026-11-15T15:15:00+13:00"
-    },
-    {
-     "start": "2026-11-21T12:00:00+13:00",
-     "end": "2026-11-21T12:45:00+13:00"
-    },
-    {
-     "start": "2026-11-22T13:45:00+13:00",
-     "end": "2026-11-22T14:30:00+13:00"
-    },
-    {
-     "start": "2026-11-28T12:00:00+13:00",
-     "end": "2026-11-28T12:45:00+13:00"
-    },
-    {
-     "start": "2026-11-29T13:45:00+13:00",
-     "end": "2026-11-29T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-05T12:00:00+13:00",
-     "end": "2026-12-05T12:45:00+13:00"
-    },
-    {
-     "start": "2026-12-06T13:45:00+13:00",
-     "end": "2026-12-06T14:30:00+13:00"
-    }
-   ],
-   "headline": "Developer Says Sell - Must Be Sold!",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43170929/92499658e4537c543207f516605919e4.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43170929/residential/sale/lots-1-5-68-andrew-road-howick"
-  },
-  {
-   "id": "43159099",
-   "address": "1/543 Pakuranga Road",
-   "spokenAddress": "Unit 1, 543 Pakuranga Road",
-   "street": "Pakuranga Road",
-   "suburb": "Howick",
-   "lat": -36.8990867,
-   "lng": 174.9136073,
-   "propertyType": "house",
-   "bedrooms": 2,
-   "bathrooms": 1,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-10-28T16:40:36+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-29T13:30:00+13:00",
-     "end": "2026-11-29T14:00:00+13:00"
-    }
-   ],
-   "headline": "Low on Maintenance, High on Practicality.",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43159099/80c11ca7bfc8eb1fdadccfed9b91e1e3.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43159099/residential/sale/1-543-pakuranga-road-howick"
-  },
-  {
-   "id": "43175867",
-   "address": "2/21 Rodney Street",
-   "spokenAddress": "Unit 2, 21 Rodney Street",
-   "street": "Rodney Street",
-   "suburb": "Howick",
-   "lat": -36.9039785,
-   "lng": 174.9311366,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "asking",
-    "price": 998000
-   },
-   "listedDate": "2026-11-19T13:10:16+13:00",
-   "priceReduced": true,
-   "openHomes": [
-    {
-     "start": "2026-11-21T14:00:00+13:00",
-     "end": "2026-11-21T14:45:00+13:00"
-    },
-    {
-     "start": "2026-11-22T14:00:00+13:00",
-     "end": "2026-11-22T14:45:00+13:00"
-    },
-    {
-     "start": "2026-11-28T14:00:00+13:00",
-     "end": "2026-11-28T14:30:00+13:00"
-    },
-    {
-     "start": "2026-11-29T14:00:00+13:00",
-     "end": "2026-11-29T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-05T14:00:00+13:00",
-     "end": "2026-12-05T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-06T14:00:00+13:00",
-     "end": "2026-12-06T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-12T13:00:00+13:00",
-     "end": "2026-12-12T13:30:00+13:00"
-    },
-    {
-     "start": "2026-12-13T13:00:00+13:00",
-     "end": "2026-12-13T13:30:00+13:00"
-    }
-   ],
-   "headline": "Exceptional value \u2013 price reduced!",
-   "priceDisplay": "$998,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43175867/64a38d153a180a50852a205a4addb92c.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43175867/residential/sale/2-21-rodney-street-howick"
-  },
-  {
-   "id": "43158748",
-   "address": "24 Howe Street",
-   "spokenAddress": "24 Howe Street",
-   "street": "Howe Street",
-   "suburb": "Howick",
-   "lat": -36.8942785,
-   "lng": 174.9260452,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "landArea": 1014,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-10-28T13:58:44+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-10-31T13:30:00+13:00",
-     "end": "2026-10-31T14:00:00+13:00"
-    },
-    {
-     "start": "2026-11-01T13:30:00+13:00",
-     "end": "2026-11-01T14:00:00+13:00"
-    },
-    {
-     "start": "2026-11-07T13:30:00+13:00",
-     "end": "2026-11-07T14:00:00+13:00"
-    },
-    {
-     "start": "2026-11-08T13:30:00+13:00",
-     "end": "2026-11-08T14:00:00+13:00"
-    },
-    {
-     "start": "2026-11-15T13:30:00+13:00",
-     "end": "2026-11-15T14:00:00+13:00"
-    },
-    {
-     "start": "2026-11-21T11:00:00+13:00",
-     "end": "2026-11-21T11:30:00+13:00"
-    },
-    {
-     "start": "2026-11-22T11:00:00+13:00",
-     "end": "2026-11-22T11:30:00+13:00"
-    }
-   ],
-   "headline": "Lifestyle block-like grounds, Howick central",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43158748/c42e81426e1018021d340b6ccc7b640e.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43158748/residential/sale/24-howe-street-howick"
-  },
-  {
-   "id": "43157600",
-   "address": "46A Rodney Street",
-   "spokenAddress": "46 A Rodney Street",
-   "street": "Rodney Street",
-   "suburb": "Howick",
-   "lat": -36.9038432,
-   "lng": 174.9289382,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "landArea": 259,
-   "saleMethod": {
-    "type": "asking",
-    "price": 1120000
-   },
-   "listedDate": "2026-10-27T14:13:48+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-12-05T11:00:00+13:00",
-     "end": "2026-12-05T11:30:00+13:00"
-    }
-   ],
-   "headline": "Vacant and Ready. Your Next Chapter Starts Here",
-   "priceDisplay": "Asking Price $1,120,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43157600/91f457a686f48363a97e2a5c4e6a6ff6.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43157600/residential/sale/46a-rodney-street-howick"
-  },
-  {
-   "id": "43098145",
-   "address": "2/20 Abercrombie Street",
-   "spokenAddress": "Unit 2, 20 Abercrombie Street",
-   "street": "Abercrombie Street",
-   "suburb": "Howick",
-   "lat": -36.8990552,
-   "lng": 174.9322458,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "landArea": 128,
-   "saleMethod": {
-    "type": "enquiriesOver",
-    "price": 1190000
-   },
-   "listedDate": "2026-08-02T06:41:22+12:00",
-   "priceReduced": true,
-   "openHomes": [
-    {
-     "start": "2026-08-06T12:30:00+12:00",
-     "end": "2026-08-06T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-08T12:30:00+12:00",
-     "end": "2026-08-08T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-09T12:30:00+12:00",
-     "end": "2026-08-09T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-13T12:30:00+12:00",
-     "end": "2026-08-13T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-15T12:30:00+12:00",
-     "end": "2026-08-15T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-16T12:30:00+12:00",
-     "end": "2026-08-16T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-29T12:30:00+12:00",
-     "end": "2026-08-29T13:30:00+12:00"
-    },
-    {
-     "start": "2026-08-30T12:30:00+12:00",
-     "end": "2026-08-30T13:30:00+12:00"
-    },
-    {
-     "start": "2026-09-19T10:30:00+12:00",
-     "end": "2026-09-19T11:30:00+12:00"
-    },
-    {
-     "start": "2026-09-20T10:30:00+12:00",
-     "end": "2026-09-20T11:30:00+12:00"
-    },
-    {
-     "start": "2026-09-24T10:30:00+12:00",
-     "end": "2026-09-24T11:30:00+12:00"
-    },
-    {
-     "start": "2026-09-26T10:30:00+12:00",
-     "end": "2026-09-26T11:30:00+12:00"
-    },
-    {
-     "start": "2026-09-27T10:30:00+13:00",
-     "end": "2026-09-27T11:30:00+13:00"
-    },
-    {
-     "start": "2026-10-01T10:30:00+13:00",
-     "end": "2026-10-01T11:30:00+13:00"
-    },
-    {
-     "start": "2026-10-15T10:30:00+13:00",
-     "end": "2026-10-15T11:30:00+13:00"
-    },
-    {
-     "start": "2026-10-17T10:30:00+13:00",
-     "end": "2026-10-17T11:30:00+13:00"
-    },
-    {
-     "start": "2026-10-18T10:30:00+13:00",
-     "end": "2026-10-18T11:30:00+13:00"
-    },
-    {
-     "start": "2026-10-24T11:30:00+13:00",
-     "end": "2026-10-24T12:15:00+13:00"
-    },
-    {
-     "start": "2026-10-25T11:30:00+13:00",
-     "end": "2026-10-25T12:15:00+13:00"
-    },
-    {
-     "start": "2026-11-01T11:30:00+13:00",
-     "end": "2026-11-01T12:15:00+13:00"
-    },
-    {
-     "start": "2026-11-08T11:30:00+13:00",
-     "end": "2026-11-08T12:15:00+13:00"
-    },
-    {
-     "start": "2026-11-14T11:30:00+13:00",
-     "end": "2026-11-14T12:15:00+13:00"
-    },
-    {
-     "start": "2026-11-15T11:30:00+13:00",
-     "end": "2026-11-15T12:15:00+13:00"
-    },
-    {
-     "start": "2026-11-22T11:30:00+13:00",
-     "end": "2026-11-22T12:15:00+13:00"
-    },
-    {
-     "start": "2026-11-28T13:15:00+13:00",
-     "end": "2026-11-28T14:00:00+13:00"
-    },
-    {
-     "start": "2026-11-29T13:15:00+13:00",
-     "end": "2026-11-29T14:00:00+13:00"
-    },
-    {
-     "start": "2026-12-05T13:15:00+13:00",
-     "end": "2026-12-05T14:00:00+13:00"
-    },
-    {
-     "start": "2026-12-06T13:15:00+13:00",
-     "end": "2026-12-06T14:00:00+13:00"
-    },
-    {
-     "start": "2026-12-12T13:15:00+13:00",
-     "end": "2026-12-12T14:00:00+13:00"
-    }
-   ],
-   "headline": "Premium New Home Near Howick Village",
-   "priceDisplay": "Buyer Enquiry Over $1,190,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43098145/4ff50fe917dad2f32b44fe90d00e1ef2.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43098145/residential/sale/2-20-abercrombie-street-howick"
-  },
-  {
-   "id": "43180521",
-   "address": "55B Nelson Street",
-   "spokenAddress": "55 B Nelson Street",
-   "street": "Nelson Street",
-   "suburb": "Howick",
-   "lat": -36.897792816162,
-   "lng": 174.92395019531,
-   "propertyType": "house",
-   "bedrooms": 5,
-   "bathrooms": 4,
-   "landArea": 406,
-   "saleMethod": {
-    "type": "deadline",
-    "date": "2026-12-16T16:00:00+13:00"
-   },
-   "listedDate": "2026-11-26T09:30:01+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-28T13:00:00+13:00",
-     "end": "2026-11-28T13:45:00+13:00"
-    },
-    {
-     "start": "2026-11-29T13:00:00+13:00",
-     "end": "2026-11-29T13:45:00+13:00"
-    },
-    {
-     "start": "2026-12-03T17:30:00+13:00",
-     "end": "2026-12-03T18:00:00+13:00"
-    },
-    {
-     "start": "2026-12-05T13:00:00+13:00",
-     "end": "2026-12-05T13:45:00+13:00"
-    },
-    {
-     "start": "2026-12-06T13:00:00+13:00",
-     "end": "2026-12-06T13:45:00+13:00"
-    },
-    {
-     "start": "2026-12-12T13:00:00+13:00",
-     "end": "2026-12-12T13:45:00+13:00"
-    },
-    {
-     "start": "2026-12-13T13:00:00+13:00",
-     "end": "2026-12-13T13:45:00+13:00"
-    }
-   ],
-   "headline": "Spacious, Stylish & Versatile Family Living",
-   "priceDisplay": "Deadline Sale",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43180521/df8cd1c0082fde32038914ba49e37392.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43180521/residential/sale/55b-nelson-street-howick"
-  },
-  {
-   "id": "43109853",
-   "address": "19 Willoughby Avenue",
-   "spokenAddress": "19 Willoughby Avenue",
-   "street": "Willoughby Avenue",
-   "suburb": "Howick",
-   "lat": -36.8981563,
-   "lng": 174.9138559,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "landArea": 683,
-   "saleMethod": {
-    "type": "asking",
-    "price": 1139000
-   },
-   "listedDate": "2026-08-19T11:21:15+12:00",
-   "priceReduced": true,
-   "headline": "683m\u00b2 Freehold - Mixed Housing Urban Zone ",
-   "priceDisplay": "Asking Price $1,139,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43109853/c3f2e56dee60c3f2b3338a131e848a07.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43109853/residential/sale/19-willoughby-avenue-howick"
   },
   {
    "id": "43119644",
@@ -3484,6 +3317,26 @@
     {
      "start": "2026-12-13T12:00:00+13:00",
      "end": "2026-12-13T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-16T12:00:00+13:00",
+     "end": "2026-12-16T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-17T12:00:00+13:00",
+     "end": "2026-12-17T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-18T12:00:00+13:00",
+     "end": "2026-12-18T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T12:00:00+13:00",
+     "end": "2026-12-19T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T12:00:00+13:00",
+     "end": "2026-12-20T12:30:00+13:00"
     }
    ],
    "headline": "Elevated living with private lift access",
@@ -3511,6 +3364,58 @@
    "priceDisplay": "POA",
    "photo": "https://mediaserver.realestate.co.nz/listings/42984058/af1e7970f50ba42fb54fdb8662e59db8.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/42984058/residential/sale/25-wellington-street-howick"
+  },
+  {
+   "id": "43158748",
+   "address": "24 Howe Street",
+   "spokenAddress": "24 Howe Street",
+   "street": "Howe Street",
+   "suburb": "Howick",
+   "lat": -36.8942785,
+   "lng": 174.9260452,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 2,
+   "landArea": 1014,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-10-28T13:58:44+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-10-31T13:30:00+13:00",
+     "end": "2026-10-31T14:00:00+13:00"
+    },
+    {
+     "start": "2026-11-01T13:30:00+13:00",
+     "end": "2026-11-01T14:00:00+13:00"
+    },
+    {
+     "start": "2026-11-07T13:30:00+13:00",
+     "end": "2026-11-07T14:00:00+13:00"
+    },
+    {
+     "start": "2026-11-08T13:30:00+13:00",
+     "end": "2026-11-08T14:00:00+13:00"
+    },
+    {
+     "start": "2026-11-15T13:30:00+13:00",
+     "end": "2026-11-15T14:00:00+13:00"
+    },
+    {
+     "start": "2026-11-21T11:00:00+13:00",
+     "end": "2026-11-21T11:30:00+13:00"
+    },
+    {
+     "start": "2026-11-22T11:00:00+13:00",
+     "end": "2026-11-22T11:30:00+13:00"
+    }
+   ],
+   "headline": "Lifestyle block-like grounds, Howick central",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43158748/c42e81426e1018021d340b6ccc7b640e.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43158748/residential/sale/24-howe-street-howick"
   },
   {
    "id": "43141492",
@@ -3543,27 +3448,6 @@
    "priceDisplay": "POA",
    "photo": "https://mediaserver.realestate.co.nz/listings/43141492/3f39816acb87183d5a802c92b22c6f2a.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43141492/residential/sale/38-juliet-avenue-howick"
-  },
-  {
-   "id": "43176291",
-   "address": "Lot 4/39 Ridge Road",
-   "spokenAddress": "Lot 4, 39 Ridge Road",
-   "street": "Ridge Road",
-   "suburb": "Howick",
-   "lat": -36.8923625,
-   "lng": 174.9254006,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 4,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-11-19T16:31:52+13:00",
-   "priceReduced": false,
-   "headline": "Macleans Zone & Elevated Sea Views!",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43176291/9b0e20da8ca83b4036dbe36880623b83.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43176291/residential/sale/lot-4-39-ridge-road-howick"
   },
   {
    "id": "43154653",
@@ -3787,22 +3671,6 @@
     {
      "start": "2026-12-06T11:00:00+13:00",
      "end": "2026-12-06T11:30:00+13:00"
-    },
-    {
-     "start": "2026-12-12T11:00:00+13:00",
-     "end": "2026-12-12T11:30:00+13:00"
-    },
-    {
-     "start": "2026-12-13T11:00:00+13:00",
-     "end": "2026-12-13T11:30:00+13:00"
-    },
-    {
-     "start": "2026-12-19T14:00:00+13:00",
-     "end": "2026-12-19T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-20T14:00:00+13:00",
-     "end": "2026-12-20T14:30:00+13:00"
     }
    ],
    "headline": "Urgent Sale - Unlock the Potential",
@@ -3983,12 +3851,12 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-05T11:00:00+13:00",
-     "end": "2026-12-05T11:30:00+13:00"
+     "start": "2026-12-12T11:00:00+13:00",
+     "end": "2026-12-12T11:30:00+13:00"
     },
     {
-     "start": "2026-12-06T11:00:00+13:00",
-     "end": "2026-12-06T11:30:00+13:00"
+     "start": "2026-12-13T11:00:00+13:00",
+     "end": "2026-12-13T11:30:00+13:00"
     }
    ],
    "headline": "Brand-New in the Heart of Howick",
@@ -4130,6 +3998,22 @@
     {
      "start": "2026-12-06T14:00:00+13:00",
      "end": "2026-12-06T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-12T14:00:00+13:00",
+     "end": "2026-12-12T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-13T14:00:00+13:00",
+     "end": "2026-12-13T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T14:00:00+13:00",
+     "end": "2026-12-19T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-20T14:00:00+13:00",
+     "end": "2026-12-20T14:30:00+13:00"
     }
    ],
    "headline": "Spacious Family Home in Central Howick, Must Sell",
@@ -4632,6 +4516,10 @@
     {
      "start": "2026-12-13T13:45:00+13:00",
      "end": "2026-12-13T14:15:00+13:00"
+    },
+    {
+     "start": "2026-12-19T14:00:00+13:00",
+     "end": "2026-12-19T14:30:00+13:00"
     }
    ],
    "headline": "LOT 1 IS THE LAST ONE.",
@@ -5791,6 +5679,81 @@
    "url": "https://www.realestate.co.nz/42863980/residential/sale/34a-moore-street-howick"
   },
   {
+   "id": "43188936",
+   "address": "Lot 3/39 Ridge Road",
+   "spokenAddress": "Lot 3, 39 Ridge Road",
+   "street": "Ridge Road",
+   "suburb": "Howick",
+   "lat": -36.8923625,
+   "lng": 174.9254006,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-12-10T10:35:29+13:00",
+   "priceReduced": false,
+   "headline": "Macleans Zone! Brand New Luxury Across 3 Levels ",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43188936/720fd2953c160fcefc8c86a689d7afc5.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43188936/residential/sale/lot-3-39-ridge-road-howick"
+  },
+  {
+   "id": "43188678",
+   "address": "Lot 3/20 Finnerty Avenue",
+   "spokenAddress": "Lot 3, 20 Finnerty Avenue",
+   "street": "Finnerty Avenue",
+   "suburb": "Howick",
+   "lat": -36.893161773682,
+   "lng": 174.91688537598,
+   "propertyType": "townhouse",
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-12-09T16:01:26+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-12-13T12:00:00+13:00",
+     "end": "2026-12-13T13:00:00+13:00"
+    }
+   ],
+   "headline": "Modern Howick Living, Room To Do More in Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43188678/a82a86f23b67c23d93f1d9ca5ec6569b.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43188678/residential/sale/lot-3-20-finnerty-avenue-howick"
+  },
+  {
+   "id": "43188671",
+   "address": "Lot 2/20 Finnerty Avenue",
+   "spokenAddress": "Lot 2, 20 Finnerty Avenue",
+   "street": "Finnerty Avenue",
+   "suburb": "Howick",
+   "lat": -36.893161773682,
+   "lng": 174.91688537598,
+   "propertyType": "townhouse",
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-12-09T15:57:01+13:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-12-13T12:00:00+13:00",
+     "end": "2026-12-13T13:00:00+13:00"
+    }
+   ],
+   "headline": "Modern Howick Living, Room to Do More in Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43188671/3122167e3faf5b7b3485c2ebf5e25ecf.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43188671/residential/sale/lot-2-20-finnerty-avenue-howick"
+  },
+  {
    "id": "43187897",
    "address": "15 Juliet Avenue",
    "spokenAddress": "15 Juliet Avenue",
@@ -6098,6 +6061,10 @@
     {
      "start": "2026-12-13T14:00:00+13:00",
      "end": "2026-12-13T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T13:15:00+13:00",
+     "end": "2026-12-19T13:45:00+13:00"
     }
    ],
    "headline": "No Shared Driveway, No Parking Hassles \u2013 Space...",
@@ -6147,12 +6114,41 @@
     {
      "start": "2026-12-06T12:15:00+13:00",
      "end": "2026-12-06T12:45:00+13:00"
+    },
+    {
+     "start": "2026-12-12T14:00:00+13:00",
+     "end": "2026-12-12T14:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T14:00:00+13:00",
+     "end": "2026-12-19T14:30:00+13:00"
     }
    ],
    "headline": "The invitation is open. What's your offer?",
    "priceDisplay": "Deadline Sale",
    "photo": "https://mediaserver.realestate.co.nz/listings/43176181/9c574cb102f11c0f4a71550421df169a.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43176181/residential/sale/22b-finnerty-avenue-howick"
+  },
+  {
+   "id": "43176291",
+   "address": "Lot 4/39 Ridge Road",
+   "spokenAddress": "Lot 4, 39 Ridge Road",
+   "street": "Ridge Road",
+   "suburb": "Howick",
+   "lat": -36.8923625,
+   "lng": 174.9254006,
+   "propertyType": "house",
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-11-19T16:31:52+13:00",
+   "priceReduced": false,
+   "headline": "Macleans Zone & Elevated Sea Views!",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43176291/9b0e20da8ca83b4036dbe36880623b83.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43176291/residential/sale/lot-4-39-ridge-road-howick"
   },
   {
    "id": "43175642",
@@ -6168,18 +6164,18 @@
    "landArea": 303,
    "saleMethod": {
     "type": "asking",
-    "price": 950000
+    "price": 995000
    },
    "listedDate": "2026-11-19T11:14:42+13:00",
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-12T12:00:00+13:00",
-     "end": "2026-12-12T12:30:00+13:00"
+     "start": "2026-12-20T11:00:00+13:00",
+     "end": "2026-12-20T11:30:00+13:00"
     }
    ],
    "headline": "Moore Room for Everyone | 219m2 of Family Living",
-   "priceDisplay": "Asking Price $950,000",
+   "priceDisplay": "Asking Price $995,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43175642/4672db00bb9a21765bcf1d5945e0a44c.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43175642/residential/sale/52b-moore-street-howick"
   },
@@ -6608,29 +6604,6 @@
    "url": "https://www.realestate.co.nz/43170934/residential/sale/lot-1-68-andrew-road-howick"
   },
   {
-   "id": "43169157",
-   "address": "10C Vincent Street",
-   "spokenAddress": "10 C Vincent Street",
-   "street": "Vincent Street",
-   "suburb": "Howick",
-   "lat": -36.8987457,
-   "lng": 174.9212061,
-   "propertyType": "house",
-   "bedrooms": 3,
-   "bathrooms": 3,
-   "landArea": 138,
-   "saleMethod": {
-    "type": "asking",
-    "price": 859000
-   },
-   "listedDate": "2026-11-11T10:27:26+13:00",
-   "priceReduced": false,
-   "headline": "LAST ONE LEFT - Make your offer!",
-   "priceDisplay": "Asking Price $859,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43169157/41fc35b82e0f6be72c24a5261daba41a.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43169157/residential/sale/10c-vincent-street-howick"
-  },
-  {
    "id": "43168297",
    "address": "7 Angelo Avenue",
    "spokenAddress": "7 Angelo Avenue",
@@ -7047,8 +7020,8 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-06T10:00:00+13:00",
-     "end": "2026-12-06T10:30:00+13:00"
+     "start": "2026-12-13T11:00:00+13:00",
+     "end": "2026-12-13T11:30:00+13:00"
     }
    ],
    "headline": "Yesteryear Charm in the Village",
@@ -7188,7 +7161,7 @@
    "priceReduced": false,
    "headline": "Modern Comfort & Prime Howick Living",
    "priceDisplay": "$669,000",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43130016/48ce8b20b2cd52e195dbc1dbdcb3d3a1.crop.658x493.jpg?options=compress",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43130016/66dc6518342baf5870b82b0f262f97f7.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43130016/residential/sale/2-112-moore-street-howick"
   },
   {
@@ -7341,6 +7314,10 @@
     {
      "start": "2026-12-13T12:00:00+13:00",
      "end": "2026-12-13T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T12:00:00+13:00",
+     "end": "2026-12-19T12:30:00+13:00"
     }
    ],
    "headline": "Unbeatable Value: 4 Beds & Garage in Howick",
@@ -7428,6 +7405,10 @@
     {
      "start": "2026-12-13T12:00:00+13:00",
      "end": "2026-12-13T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T12:00:00+13:00",
+     "end": "2026-12-19T12:30:00+13:00"
     }
    ],
    "headline": "Howick's Best Value 4-Bedroom with Garage",
@@ -7564,6 +7545,10 @@
     {
      "start": "2026-12-13T12:00:00+13:00",
      "end": "2026-12-13T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T12:00:00+13:00",
+     "end": "2026-12-19T12:30:00+13:00"
     }
    ],
    "headline": "Fantastic Value 4-Bedroom Home in Howick",
@@ -7701,6 +7686,10 @@
     {
      "start": "2026-12-13T12:00:00+13:00",
      "end": "2026-12-13T12:30:00+13:00"
+    },
+    {
+     "start": "2026-12-19T12:00:00+13:00",
+     "end": "2026-12-19T12:30:00+13:00"
     }
    ],
    "headline": "Howick's 4-Bedroom Bargain with Garage",
@@ -8214,38 +8203,6 @@
    "url": "https://www.realestate.co.nz/43110489/residential/sale/26c-finnerty-avenue-howick"
   },
   {
-   "id": "43110432",
-   "address": "70A Patons Road",
-   "spokenAddress": "70 A Patons Road",
-   "street": "Patons Road",
-   "suburb": "Howick",
-   "lat": -36.8949999,
-   "lng": 174.9177152,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "landArea": 194,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-08-19T16:39:40+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-12-05T15:30:00+13:00",
-     "end": "2026-12-05T16:00:00+13:00"
-    },
-    {
-     "start": "2026-12-06T15:30:00+13:00",
-     "end": "2026-12-06T16:00:00+13:00"
-    }
-   ],
-   "headline": "Price Reduced - Motivated Owners Want It Sold!",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43110432/c04ca96a60a9013c2a7cad7b395cc945.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43110432/residential/sale/70a-patons-road-howick"
-  },
-  {
    "id": "43109558",
    "address": "26D Finnerty Avenue",
    "spokenAddress": "26 D Finnerty Avenue",
@@ -8504,12 +8461,12 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-05T11:00:00+13:00",
-     "end": "2026-12-05T11:30:00+13:00"
+     "start": "2026-12-12T11:00:00+13:00",
+     "end": "2026-12-12T11:30:00+13:00"
     },
     {
-     "start": "2026-12-06T11:00:00+13:00",
-     "end": "2026-12-06T11:30:00+13:00"
+     "start": "2026-12-13T11:00:00+13:00",
+     "end": "2026-12-13T11:30:00+13:00"
     }
    ],
    "headline": "Brand-New in the Heart of Howick",
@@ -8657,16 +8614,6 @@
    },
    "listedDate": "2026-08-03T16:41:05+12:00",
    "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-12-12T12:00:00+13:00",
-     "end": "2026-12-12T12:30:00+13:00"
-    },
-    {
-     "start": "2026-12-13T12:00:00+13:00",
-     "end": "2026-12-13T12:30:00+13:00"
-    }
-   ],
    "headline": "Brand New - Macleans College Zone",
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43098922/d339a0b27b11d871d5396391054c0783.crop.658x493.jpg?options=compress",
@@ -9233,8 +9180,7 @@
    "bathrooms": 2,
    "landArea": 166,
    "saleMethod": {
-    "type": "asking",
-    "price": 1068000
+    "type": "negotiation"
    },
    "listedDate": "2026-07-31T15:32:36+12:00",
    "priceReduced": false,
@@ -9688,12 +9634,20 @@
      "end": "2026-12-06T15:30:00+13:00"
     },
     {
+     "start": "2026-12-12T13:00:00+13:00",
+     "end": "2026-12-12T13:30:00+13:00"
+    },
+    {
      "start": "2026-12-12T14:00:00+13:00",
      "end": "2026-12-12T14:30:00+13:00"
     },
     {
      "start": "2026-12-12T15:00:00+13:00",
      "end": "2026-12-12T15:30:00+13:00"
+    },
+    {
+     "start": "2026-12-13T13:00:00+13:00",
+     "end": "2026-12-13T13:30:00+13:00"
     },
     {
      "start": "2026-12-13T14:00:00+13:00",
@@ -9705,7 +9659,7 @@
     }
    ],
    "headline": "Fully Fenced, Move-In Ready & All Yours in Howick",
-   "priceDisplay": "$1,068,000",
+   "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43097812/0d9fda8efa685e8093cab226e84a8832.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43097812/residential/sale/lot-3-43-o-halloran-road-howick"
   },
@@ -9866,6 +9820,10 @@
     {
      "start": "2026-12-13T15:30:00+13:00",
      "end": "2026-12-13T16:00:00+13:00"
+    },
+    {
+     "start": "2026-12-19T15:30:00+13:00",
+     "end": "2026-12-19T16:00:00+13:00"
     }
    ],
    "headline": "Contemporary Family Living in the Heart of Howick",
@@ -11524,6 +11482,10 @@
     {
      "start": "2026-12-13T13:45:00+13:00",
      "end": "2026-12-13T14:15:00+13:00"
+    },
+    {
+     "start": "2026-12-19T14:00:00+13:00",
+     "end": "2026-12-19T14:30:00+13:00"
     }
    ],
    "headline": "LOT 1 IS THE LAST ONE.",
@@ -11601,8 +11563,8 @@
    "priceReduced": false,
    "openHomes": [
     {
-     "start": "2026-12-06T12:00:00+13:00",
-     "end": "2026-12-06T12:30:00+13:00"
+     "start": "2026-12-13T11:30:00+13:00",
+     "end": "2026-12-13T12:00:00+13:00"
     }
    ],
    "headline": "BUY NEW. BUY LOCAL. BUY WITH CONFIDENCE",
