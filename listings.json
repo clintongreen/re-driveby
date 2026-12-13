@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-13T03:11:30+00:00",
+ "generated": "2026-12-13T03:13:31+00:00",
  "suburbs": [
   "Cockle Bay",
   "Howick"
  ],
- "count": 185,
+ "count": 173,
  "listings": [
   {
    "id": "43164665",
@@ -6021,58 +6021,6 @@
    "url": "https://www.realestate.co.nz/43179717/residential/sale/40a-finnerty-avenue-howick"
   },
   {
-   "id": "43179309",
-   "address": "40A Finnerty Avenue",
-   "spokenAddress": "40 A Finnerty Avenue",
-   "street": "Finnerty Avenue",
-   "suburb": "Howick",
-   "lat": -36.895042419434,
-   "lng": 174.91772460938,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 2,
-   "landArea": 174,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-11-24T16:39:07+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-11-28T13:00:00+13:00",
-     "end": "2026-11-28T13:30:00+13:00"
-    },
-    {
-     "start": "2026-11-29T14:00:00+13:00",
-     "end": "2026-11-29T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-05T13:00:00+13:00",
-     "end": "2026-12-05T13:30:00+13:00"
-    },
-    {
-     "start": "2026-12-06T14:00:00+13:00",
-     "end": "2026-12-06T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-12T13:15:00+13:00",
-     "end": "2026-12-12T13:45:00+13:00"
-    },
-    {
-     "start": "2026-12-13T14:00:00+13:00",
-     "end": "2026-12-13T14:30:00+13:00"
-    },
-    {
-     "start": "2026-12-19T13:15:00+13:00",
-     "end": "2026-12-19T13:45:00+13:00"
-    }
-   ],
-   "headline": "No Shared Driveway, No Parking Hassles \u2013 Space...",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43179309/a118739dcad28f57b063283ad96f0bec.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43179309/residential/sale/40a-finnerty-avenue-howick"
-  },
-  {
    "id": "43176181",
    "address": "22B Finnerty Avenue",
    "spokenAddress": "22 B Finnerty Avenue",
@@ -6652,27 +6600,6 @@
    "url": "https://www.realestate.co.nz/43168297/residential/sale/7-angelo-avenue-howick"
   },
   {
-   "id": "43166898",
-   "address": "Lot 4/39 Ridge Road",
-   "spokenAddress": "Lot 4, 39 Ridge Road",
-   "street": "Ridge Road",
-   "suburb": "Howick",
-   "lat": -36.8923625,
-   "lng": 174.9254006,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-11-07T22:38:02+13:00",
-   "priceReduced": false,
-   "headline": "New 4-Bed Home, Double Garage, Macleans Zone",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43166898/52c3b111bb3ba91dbc738ce71e875722.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43166898/residential/sale/lot-4-39-ridge-road-howick"
-  },
-  {
    "id": "43166897",
    "address": "Lot 2-3/39 Ridge Road",
    "spokenAddress": "Lot 2 to 3, 39 Ridge Road",
@@ -6723,27 +6650,6 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43163772/55786ddcb8a7f51671f81e8e2ea2a978.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43163772/residential/sale/1-54-rodney-street-howick"
-  },
-  {
-   "id": "43160321",
-   "address": "1/54 Rodney Street",
-   "spokenAddress": "Unit 1, 54 Rodney Street",
-   "street": "Rodney Street",
-   "suburb": "Howick",
-   "lat": -36.9037383,
-   "lng": 174.9283024,
-   "propertyType": "house",
-   "bedrooms": 3,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-10-29T17:10:05+13:00",
-   "priceReduced": false,
-   "headline": "Freehold 3-Bedroom Gem in the Heart of Howick!",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43160321/223fcfd4defe5eb48f0d9f82eda02e2c.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43160321/residential/sale/1-54-rodney-street-howick"
   },
   {
    "id": "43157440",
@@ -6968,37 +6874,6 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43152440/571170681ea7228fb77e5168005b61db.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43152440/residential/sale/129-cook-street-howick"
-  },
-  {
-   "id": "43149718",
-   "address": "3/10 Vincent Street",
-   "spokenAddress": "Unit 3, 10 Vincent Street",
-   "street": "Vincent Street",
-   "suburb": "Howick",
-   "lat": -36.898746490479,
-   "lng": 174.92120361328,
-   "propertyType": "townhouse",
-   "bedrooms": 3,
-   "bathrooms": 2,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-10-15T11:02:36+13:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-10-17T11:00:00+13:00",
-     "end": "2026-10-17T11:30:00+13:00"
-    },
-    {
-     "start": "2026-10-18T11:00:00+13:00",
-     "end": "2026-10-18T11:30:00+13:00"
-    }
-   ],
-   "headline": "LAST ONE LEFT \u2013 VENDOR READY TO SELL!",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43149718/80b5f0d0f047fd1ffa0daa0a99d1994a.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43149718/residential/sale/3-10-vincent-street-howick"
   },
   {
    "id": "43146984",
@@ -7910,45 +7785,6 @@
    "url": "https://www.realestate.co.nz/43113920/residential/sale/4-8-baird-street-howick"
   },
   {
-   "id": "43113917",
-   "address": "2/8 Baird Street",
-   "spokenAddress": "Unit 2, 8 Baird Street",
-   "street": "Baird Street",
-   "suburb": "Howick",
-   "lat": -36.901371002197,
-   "lng": 174.9324798584,
-   "propertyType": "apartment",
-   "bedrooms": 1,
-   "bathrooms": 1,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-08-25T16:23:23+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-09-19T10:00:00+12:00",
-     "end": "2026-09-19T10:30:00+12:00"
-    },
-    {
-     "start": "2026-09-26T10:30:00+12:00",
-     "end": "2026-09-26T11:00:00+12:00"
-    },
-    {
-     "start": "2026-10-03T10:30:00+13:00",
-     "end": "2026-10-03T11:00:00+13:00"
-    },
-    {
-     "start": "2026-10-10T10:30:00+13:00",
-     "end": "2026-10-10T11:00:00+13:00"
-    }
-   ],
-   "headline": "Boutique Development in the Heart of Howick",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43113917/03945508712894a043b8ffb0dc812031.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43113917/residential/sale/2-8-baird-street-howick"
-  },
-  {
    "id": "43113916",
    "address": "1/8 Baird Street",
    "spokenAddress": "Unit 1, 8 Baird Street",
@@ -7987,6 +7823,45 @@
    "priceDisplay": "$428,000",
    "photo": "https://mediaserver.realestate.co.nz/listings/43113916/1382bd579352d94d48c0b06960c9bd85.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43113916/residential/sale/1-8-baird-street-howick"
+  },
+  {
+   "id": "43113917",
+   "address": "2/8 Baird Street",
+   "spokenAddress": "Unit 2, 8 Baird Street",
+   "street": "Baird Street",
+   "suburb": "Howick",
+   "lat": -36.901371002197,
+   "lng": 174.9324798584,
+   "propertyType": "apartment",
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "saleMethod": {
+    "type": "negotiation"
+   },
+   "listedDate": "2026-08-25T16:23:23+12:00",
+   "priceReduced": false,
+   "openHomes": [
+    {
+     "start": "2026-09-19T10:00:00+12:00",
+     "end": "2026-09-19T10:30:00+12:00"
+    },
+    {
+     "start": "2026-09-26T10:30:00+12:00",
+     "end": "2026-09-26T11:00:00+12:00"
+    },
+    {
+     "start": "2026-10-03T10:30:00+13:00",
+     "end": "2026-10-03T11:00:00+13:00"
+    },
+    {
+     "start": "2026-10-10T10:30:00+13:00",
+     "end": "2026-10-10T11:00:00+13:00"
+    }
+   ],
+   "headline": "Boutique Development in the Heart of Howick",
+   "priceDisplay": "Negotiation",
+   "photo": "https://mediaserver.realestate.co.nz/listings/43113917/03945508712894a043b8ffb0dc812031.crop.658x493.jpg?options=compress",
+   "url": "https://www.realestate.co.nz/43113917/residential/sale/2-8-baird-street-howick"
   },
   {
    "id": "43113918",
@@ -10358,27 +10233,6 @@
    "url": "https://www.realestate.co.nz/43089158/residential/sale/125-ridge-road-howick"
   },
   {
-   "id": "43088199",
-   "address": "Lot 3/39 Ridge Road",
-   "spokenAddress": "Lot 3, 39 Ridge Road",
-   "street": "Ridge Road",
-   "suburb": "Howick",
-   "lat": -36.892360687256,
-   "lng": 174.92539978027,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-16T15:45:30+12:00",
-   "priceReduced": false,
-   "headline": "Rare Opportunity in the Macleans College Zone",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43088199/61def2bfbe5f10fbfe4942e78fe52796.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43088199/residential/sale/lot-3-39-ridge-road-howick"
-  },
-  {
    "id": "43087527",
    "address": "7/78 Cook Street",
    "spokenAddress": "Unit 7, 78 Cook Street",
@@ -10629,48 +10483,6 @@
    "url": "https://www.realestate.co.nz/43082642/residential/sale/lot-7-129-cook-street-howick"
   },
   {
-   "id": "43082638",
-   "address": "Lot 6/129 Cook Street",
-   "spokenAddress": "Lot 6, 129 Cook Street",
-   "street": "Cook Street",
-   "suburb": "Howick",
-   "lat": -36.9027732,
-   "lng": 174.9335474,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 4,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-07T12:53:36+12:00",
-   "priceReduced": false,
-   "headline": "Modern Family Living with Flexible Space",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43082638/a7a44739d619a22bfeae89b7db944ef8.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43082638/residential/sale/lot-6-129-cook-street-howick"
-  },
-  {
-   "id": "43082635",
-   "address": "Lot 5/129 Cook Street",
-   "spokenAddress": "Lot 5, 129 Cook Street",
-   "street": "Cook Street",
-   "suburb": "Howick",
-   "lat": -36.9027732,
-   "lng": 174.9335474,
-   "propertyType": "house",
-   "bedrooms": 3,
-   "bathrooms": 4,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-07T12:52:27+12:00",
-   "priceReduced": false,
-   "headline": "Live Boldly. Live Beautifully.",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43082635/103cc6441a0725989296e3275f6b90d9.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43082635/residential/sale/lot-5-129-cook-street-howick"
-  },
-  {
    "id": "43082633",
    "address": "Lot 4/129 Cook Street",
    "spokenAddress": "Lot 4, 129 Cook Street",
@@ -10690,48 +10502,6 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43082633/a7a44739d619a22bfeae89b7db944ef8.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43082633/residential/sale/lot-4-129-cook-street-howick"
-  },
-  {
-   "id": "43082631",
-   "address": "Lot 3/129 Cook Street",
-   "spokenAddress": "Lot 3, 129 Cook Street",
-   "street": "Cook Street",
-   "suburb": "Howick",
-   "lat": -36.9027732,
-   "lng": 174.9335474,
-   "propertyType": "house",
-   "bedrooms": 4,
-   "bathrooms": 5,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-07T12:50:43+12:00",
-   "priceReduced": false,
-   "headline": "A Fresh Start in a Brand-New Home",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43082631/a7a44739d619a22bfeae89b7db944ef8.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43082631/residential/sale/lot-3-129-cook-street-howick"
-  },
-  {
-   "id": "43082630",
-   "address": "Lot 2/129 Cook Street",
-   "spokenAddress": "Lot 2, 129 Cook Street",
-   "street": "Cook Street",
-   "suburb": "Howick",
-   "lat": -36.9027732,
-   "lng": 174.9335474,
-   "propertyType": "house",
-   "bedrooms": 3,
-   "bathrooms": 4,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-07T12:48:30+12:00",
-   "priceReduced": false,
-   "headline": "Elevate Your Everyday Living",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43082630/db54fbaa895bbb69dc54d1d20c02f89a.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43082630/residential/sale/lot-2-129-cook-street-howick"
   },
   {
    "id": "43082627",
@@ -10755,260 +10525,6 @@
    "url": "https://www.realestate.co.nz/43082627/residential/sale/lot-1-129-cook-street-howick"
   },
   {
-   "id": "43081221",
-   "address": "Lot 7/129 Cook Street",
-   "spokenAddress": "Lot 7, 129 Cook Street",
-   "street": "Cook Street",
-   "suburb": "Howick",
-   "lat": -36.902774810791,
-   "lng": 174.93354797363,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-03T16:18:12+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-07-04T11:00:00+12:00",
-     "end": "2026-07-04T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-05T11:00:00+12:00",
-     "end": "2026-07-05T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-11T11:00:00+12:00",
-     "end": "2026-07-11T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-12T11:00:00+12:00",
-     "end": "2026-07-12T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-18T11:00:00+12:00",
-     "end": "2026-07-18T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-19T11:00:00+12:00",
-     "end": "2026-07-19T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-25T11:00:00+12:00",
-     "end": "2026-07-25T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-26T11:00:00+12:00",
-     "end": "2026-07-26T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-01T11:00:00+12:00",
-     "end": "2026-08-01T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-02T11:00:00+12:00",
-     "end": "2026-08-02T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-08T11:00:00+12:00",
-     "end": "2026-08-08T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-09T11:00:00+12:00",
-     "end": "2026-08-09T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-15T11:00:00+12:00",
-     "end": "2026-08-15T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-16T11:00:00+12:00",
-     "end": "2026-08-16T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-22T15:00:00+12:00",
-     "end": "2026-08-22T15:30:00+12:00"
-    },
-    {
-     "start": "2026-08-23T15:45:00+12:00",
-     "end": "2026-08-23T16:15:00+12:00"
-    },
-    {
-     "start": "2026-08-29T15:00:00+12:00",
-     "end": "2026-08-29T15:30:00+12:00"
-    },
-    {
-     "start": "2026-08-30T15:00:00+12:00",
-     "end": "2026-08-30T15:30:00+12:00"
-    },
-    {
-     "start": "2026-09-05T12:30:00+12:00",
-     "end": "2026-09-05T13:00:00+12:00"
-    },
-    {
-     "start": "2026-09-12T12:30:00+12:00",
-     "end": "2026-09-12T13:00:00+12:00"
-    },
-    {
-     "start": "2026-09-19T12:30:00+12:00",
-     "end": "2026-09-19T13:00:00+12:00"
-    },
-    {
-     "start": "2026-09-26T12:30:00+12:00",
-     "end": "2026-09-26T13:00:00+12:00"
-    },
-    {
-     "start": "2026-10-03T12:00:00+13:00",
-     "end": "2026-10-03T12:30:00+13:00"
-    },
-    {
-     "start": "2026-10-10T12:00:00+13:00",
-     "end": "2026-10-10T12:30:00+13:00"
-    },
-    {
-     "start": "2026-10-17T12:00:00+13:00",
-     "end": "2026-10-17T12:30:00+13:00"
-    },
-    {
-     "start": "2026-10-24T12:00:00+13:00",
-     "end": "2026-10-24T12:30:00+13:00"
-    },
-    {
-     "start": "2026-10-31T12:00:00+13:00",
-     "end": "2026-10-31T12:30:00+13:00"
-    },
-    {
-     "start": "2026-11-07T11:00:00+13:00",
-     "end": "2026-11-07T11:30:00+13:00"
-    },
-    {
-     "start": "2026-11-13T12:30:00+13:00",
-     "end": "2026-11-13T13:00:00+13:00"
-    }
-   ],
-   "headline": "Spacious 2 level New Home with Wide Views",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43081221/258b2eee02d8e673b4f9c873824d791f.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43081221/residential/sale/lot-7-129-cook-street-howick"
-  },
-  {
-   "id": "43081220",
-   "address": "Lot 1/129 Cook Street",
-   "spokenAddress": "Lot 1, 129 Cook Street",
-   "street": "Cook Street",
-   "suburb": "Howick",
-   "lat": -36.902774810791,
-   "lng": 174.93354797363,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-03T16:17:56+12:00",
-   "priceReduced": false,
-   "openHomes": [
-    {
-     "start": "2026-07-04T11:00:00+12:00",
-     "end": "2026-07-04T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-05T11:00:00+12:00",
-     "end": "2026-07-05T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-11T11:00:00+12:00",
-     "end": "2026-07-11T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-12T11:00:00+12:00",
-     "end": "2026-07-12T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-18T11:00:00+12:00",
-     "end": "2026-07-18T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-19T11:00:00+12:00",
-     "end": "2026-07-19T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-25T11:00:00+12:00",
-     "end": "2026-07-25T11:30:00+12:00"
-    },
-    {
-     "start": "2026-07-26T11:00:00+12:00",
-     "end": "2026-07-26T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-01T11:00:00+12:00",
-     "end": "2026-08-01T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-02T11:00:00+12:00",
-     "end": "2026-08-02T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-08T11:00:00+12:00",
-     "end": "2026-08-08T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-09T11:00:00+12:00",
-     "end": "2026-08-09T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-15T11:00:00+12:00",
-     "end": "2026-08-15T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-16T11:00:00+12:00",
-     "end": "2026-08-16T11:30:00+12:00"
-    },
-    {
-     "start": "2026-08-22T15:00:00+12:00",
-     "end": "2026-08-22T15:30:00+12:00"
-    },
-    {
-     "start": "2026-08-23T15:45:00+12:00",
-     "end": "2026-08-23T16:15:00+12:00"
-    },
-    {
-     "start": "2026-08-29T15:00:00+12:00",
-     "end": "2026-08-29T15:30:00+12:00"
-    },
-    {
-     "start": "2026-08-30T15:00:00+12:00",
-     "end": "2026-08-30T15:30:00+12:00"
-    },
-    {
-     "start": "2026-09-05T12:30:00+12:00",
-     "end": "2026-09-05T13:00:00+12:00"
-    },
-    {
-     "start": "2026-09-12T12:30:00+12:00",
-     "end": "2026-09-12T13:00:00+12:00"
-    },
-    {
-     "start": "2026-09-19T12:30:00+12:00",
-     "end": "2026-09-19T13:00:00+12:00"
-    },
-    {
-     "start": "2026-09-26T12:30:00+12:00",
-     "end": "2026-09-26T13:00:00+12:00"
-    },
-    {
-     "start": "2026-10-03T12:00:00+13:00",
-     "end": "2026-10-03T12:30:00+13:00"
-    }
-   ],
-   "headline": "Walk to Howick Villiage with Sea view",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43081220/00c884b045ef5f8e3ac5cfa381ab7d22.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43081220/residential/sale/lot-1-129-cook-street-howick"
-  },
-  {
    "id": "43080632",
    "address": "10/53 Drake Street",
    "spokenAddress": "Unit 10, 53 Drake Street",
@@ -11028,27 +10544,6 @@
    "priceDisplay": "Negotiation",
    "photo": "https://mediaserver.realestate.co.nz/listings/43080632/73ca234d4e973475ea8a71db085c7f98.crop.658x493.jpg?options=compress",
    "url": "https://www.realestate.co.nz/43080632/residential/sale/10-53-drake-street-howick"
-  },
-  {
-   "id": "43079914",
-   "address": "Lot 4/39 Ridge Road",
-   "spokenAddress": "Lot 4, 39 Ridge Road",
-   "street": "Ridge Road",
-   "suburb": "Howick",
-   "lat": -36.892360687256,
-   "lng": 174.92539978027,
-   "propertyType": "townhouse",
-   "bedrooms": 4,
-   "bathrooms": 3,
-   "saleMethod": {
-    "type": "negotiation"
-   },
-   "listedDate": "2026-07-02T12:37:48+12:00",
-   "priceReduced": false,
-   "headline": "Macleans Zoned, Spacious Living & Sea Views",
-   "priceDisplay": "Negotiation",
-   "photo": "https://mediaserver.realestate.co.nz/listings/43079914/7fb8601c50e67e80a7dc9e644d439ffb.crop.658x493.jpg?options=compress",
-   "url": "https://www.realestate.co.nz/43079914/residential/sale/lot-4-39-ridge-road-howick"
   },
   {
    "id": "43075701",

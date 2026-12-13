@@ -167,6 +167,14 @@ def main():
             if offset >= page["meta"]["totalResults"] or not page["data"]:
                 break
             time.sleep(0.5)
+    # The same home is sometimes listed twice (e.g. by two agents): keep the newest listing.
+    newest = {}
+    for row in listings:
+        key = row["address"].lower()
+        if key not in newest or row.get("listedDate", "") > newest[key].get("listedDate", ""):
+            newest[key] = row
+    skipped += len(listings) - len(newest)
+    listings = list(newest.values())
     out = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "suburbs": [SUBURBS.get(i, str(i)) for i in ids],
@@ -175,7 +183,7 @@ def main():
     }
     with open("listings.json", "w") as f:
         json.dump(out, f, indent=1)
-    print(f"Wrote {len(listings)} listings to listings.json ({skipped} skipped: no position or excluded type)")
+    print(f"Wrote {len(listings)} listings to listings.json ({skipped} skipped: no position, excluded type or duplicate)")
 
 
 if __name__ == "__main__":
